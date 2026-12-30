@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build the HTML report (v2) from the generated JSON graph.
+"""Build the HTML report from the generated JSON graph.
 
 Refactored for reusability: report content is assembled from small builders
 (product_table / component_table / supplier_table / concentration / summary_section
@@ -11,7 +11,7 @@ field dictionary) lives in docs/ rather than the web report — docs_section() p
 国际化：所有面向用户的静态文案均通过 i18n() 包裹为 <span data-i18n="report.*">，
 运行时由 dist/i18n.js（window.I18n）替换为对应语言；zh.json 作为中文默认值兜底。
 """
-import json, os, sys, datetime
+import json, os, sys
 from collections import defaultdict, Counter
 
 # Repo root: this script lives in <repo>/scripts/, so two dirname levels up.
@@ -427,12 +427,12 @@ def limits_section():
     ])
 
 
-def footer_html(today):
-    return "<footer><span data-i18n='report.footer'>%s</span> · 生成日期：%s</footer>" % (
-        esc(ZH.get("report.footer", "由 WorkBuddy 生成 · 苹果供应链图谱 v2")), today)
+def footer_html():
+    return "<footer><span data-i18n='report.footer'>%s</span></footer>" % (
+        esc(ZH.get("report.footer", "苹果供应链图谱 · 数据来源与口径见项目文档")))
 
 
-def build_report_inner(G, jump=False, mode="spa", today=""):
+def build_report_inner(G, jump=False, mode="spa"):
     """Assemble the full report body (no <html>/<head> wrapper)."""
     s = []
     s.append("<section>%s</section>" % report_kpi(G))
@@ -454,14 +454,12 @@ def build_report_inner(G, jump=False, mode="spa", today=""):
     s.append("</section>")
     s.append(risk_section())
     s.append(limits_section())
-    s.append(footer_html(today))
+    s.append(footer_html())
     return "".join(s)
 
 
-def build_report_full(G, jump=False, mode="web", today=None):
+def build_report_full(G, jump=False, mode="web"):
     """Standalone full HTML document with the unified cross-page nav bar."""
-    if today is None:
-        today = datetime.date.today().strftime("%Y-%m-%d")
     nav = topnav("../", "report")
     prefix = ("<!DOCTYPE html><html lang='zh-CN'><head><meta charset='utf-8'>"
               "<meta name='viewport' content='width=device-width,initial-scale=1'>"
@@ -470,18 +468,15 @@ def build_report_full(G, jump=False, mode="web", today=None):
               "<header><h1>%s</h1>" % i18n("report.header.title") +
               "<p>%s</p>" % i18n("report.header.subtitle") +
               "<p>%s</p>" % i18n("report.header.source") +
-              "<p><span>生成日期：<b>%s</b></span> · <span data-i18n='report.header.generated'>%s</span></p>"
-              % (today, esc(ZH.get("report.header.generated", "结构化数据（CSV / JSON）已随附"))) +
               "</header>"
               "<div class='wrap'>")
-    return prefix + build_report_inner(G, jump, mode, today) + "</div></body></html>"
+    return prefix + build_report_inner(G, jump, mode) + "</div></body></html>"
 
 
 def main():
     G = load_graph()
     # 多页模式下，报告实体点击 -> 跳转到独立图谱(聚焦节点)/地图(定位供应商)
-    today = datetime.date.today().strftime("%Y-%m-%d")
-    out = build_report_full(G, jump=True, mode="web", today=today)
+    out = build_report_full(G, jump=True, mode="web")
     dst = os.path.join(ROOT, "dist", "apple_supply_chain_report.html")
     open(dst, "w", encoding="utf-8").write(out)
     print("Report written:", dst, "bytes:", len(out))

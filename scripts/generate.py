@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Apple Supply Chain Graph Generator  (v2 - attribute-rich)
+Apple Supply Chain Graph Generator
 Produces Neo4j-importable CSV + Cypher + JSON and an HTML report.
 
 Data-model principles (per user requirement):
@@ -883,7 +883,7 @@ DATA_DICT = {
 SOURCES.update(BASE_SOURCES)   # 合并生产基地来源注册表，使 MANUFACTURED_AT / OPERATED_BY 边可溯源
 graph = {
  "meta": {
-   "title": "Apple Product Supply Chain Graph (v2)",
+   "title": "Apple Product Supply Chain Graph",
    "generated": "2026-12-30",
    "source": "Public supply-chain reports 2024-2026 + Apple 2024 Supplier List (187 core suppliers, ~98% of direct spend) + Apple 官网/Newsroom 2026-03、2026-09、2026-10 官方新闻稿与技术规格页 + Apple Store（美国）2026-12-30 在售型号与起售价",
    "sources_accessed": "2026-12-30",
