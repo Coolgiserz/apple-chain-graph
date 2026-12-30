@@ -15,11 +15,11 @@ zero-dependency interactive visualizations.
 >
 > 📊 **研究用途（参考性）**：本图谱可作为供应链图分析、脆弱性建模与图神经网络（GNN）教学的**参考性实验数据**（尚非成熟基准，MIT 许可，详见下方「作为研究 / 分析用实验数据集」）。
 
-[![Nodes](https://img.shields.io/badge/nodes-160-blue)](data/neo4j)
-[![Products](https://img.shields.io/badge/products-46-green)](data/neo4j)
+[![Nodes](https://img.shields.io/badge/nodes-172-blue)](data/neo4j)
+[![Products](https://img.shields.io/badge/products-58-green)](data/neo4j)
 [![Components](https://img.shields.io/badge/components-31-green)](data/neo4j)
 [![Suppliers](https://img.shields.io/badge/suppliers-66-green)](data/neo4j)
-[![Relationships](https://img.shields.io/badge/relationships-894-orange)](data/neo4j)
+[![Relationships](https://img.shields.io/badge/relationships-1081-orange)](data/neo4j)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue?logo=python)](scripts/generate.py)
 [![Zero deps](https://img.shields.io/badge/dependencies-none-success)](scripts)
 [![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
@@ -75,7 +75,7 @@ zero-dependency interactive visualizations.
 
 ## 功能特性
 
-- **精确到型号**：覆盖 iPhone / Mac / iPad / Apple Watch / Vision Pro / AirPods·HomePod 六大产品线，精确到具体型号（如 `iPhone 17 Pro`、`MacBook Pro 14" (M4)`、`Apple Vision Pro (M5)`）。
+- **精确到型号**：覆盖 iPhone / Mac / iPad / Apple Watch / Vision Pro / AirPods / 智能家居七大产品线，精确到具体型号（如 `iPhone 17 Pro`、`MacBook Pro 14" (M6)`、`Apple Vision Pro (M5)`）。
 - **属性增强**：供应商节点拆分 `全称 / 英文名称 / 简称`；产品节点含 `英文名称、别名、发布时间、状态、起售价、主芯片、显示规格`。
 - **图数据库就绪**：6 个 Neo4j 官方批量导入格式 CSV（`:ID` / `:LABEL` / `:START_ID` / `:END_ID` / `:TYPE` 表头），离线 / 在线两种导入方式任选。
 - **零依赖可视化**：报告、看板等网页数据内嵌，双击即开（看板图表依赖 CDN 上的 Chart.js，首次打开需联网）；首页供应链图谱（`index.html`）在浏览器端 `fetch` `data/apple_supply_chain.json`，需经 HTTP 服务访问（如 `python3 -m http.server`），直接 `file://` 双击会被 CORS 拦截，无法加载数据。
@@ -287,7 +287,7 @@ python3 tools/geo_build.py      # 生成 tools/visualizations/supplier_geo.html�
 ## 作为研究 / 分析用实验数据集
 
 > ⚠️ **谨慎使用**：本图谱目前仍是**探索性、参考性的实验数据**，**尚不是一个经校验、标准化的成熟数据集 / 基准**。
-> 它规模有限（约 160 节点 / 894 关系）、由 AI 联网检索公开资料二手整合、属单点时点快照，存在口径不一致与模型幻觉风险。
+> 它规模有限（约 172 节点 / 1081 关系）、由 AI 联网检索公开资料二手整合、属单点时点快照，存在口径不一致与模型幻觉风险。
 > 下文仅说明「如何把它当作实验数据来用」，不代表它已具备基准数据的质量。
 
 本仓库的全部产出（图数据、Neo4j 导入 CSV、脆弱性分析结果、可视化）可作为一份
@@ -373,7 +373,7 @@ python3 tools/run_sentiment.py --id qualcomm    # 只看某一家
 在图谱上直接做经典图分析，**纯前端实时计算、无后端**：类型感知度中心性、断供波及（反向可达 BFS）、PageRank 网络核心度。
 
 - **产品化包装**：独家供应 / 断供影响模拟 / 网络核心度；红 / 琥珀 / 绿语义色；排行点击聚焦到图谱节点。
-- **第 2 跳下游高亮**：选中供应商 / 零部件时，图谱高亮其第 2 跳下游产品，直观看到「断供波及 N 款」（如歌尔股份断供波及 46 款产品）。
+- **第 2 跳下游高亮**：选中供应商 / 零部件时，图谱高亮其第 2 跳下游产品，直观看到「断供波及 N 款」（如歌尔股份断供波及 58 款产品）。
 - **文案防误读**：「波及」≠「停产」——无替代将真正停产的产品数用独立绿 / 红 callout 单独标出。
 
 算法、口径与局限见 **[docs/bottleneck-analytics.md](docs/bottleneck-analytics.md)**。

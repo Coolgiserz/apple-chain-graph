@@ -29,7 +29,7 @@ sys.path.insert(0, ROOT)
 SEO_BASE = "https://coolgiserz.github.io/apple-chain-graph/"
 
 LINE_ZH = {"iPhone": "iPhone", "Mac": "Mac", "iPad": "iPad", "Wearable": "Apple Watch",
-           "Spatial": "Vision Pro", "Audio": "AirPods"}
+           "Spatial": "Vision Pro", "Audio": "AirPods", "Home": "智能家居"}
 
 
 def load(name):

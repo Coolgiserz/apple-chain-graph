@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Apple Product Supply Chain Graph (v2)",
-    "generated": "2026-09-15",
-    "source": "Public supply-chain reports 2024-2026 + Apple 2024 Supplier List (187 core suppliers, ~98% of direct spend) + Apple 官网 2026-09 技术规格页、产品列表页（在售价与在售机型）与 Newsroom",
-    "sources_accessed": "2026-09-15",
+    "generated": "2026-12-30",
+    "source": "Public supply-chain reports 2024-2026 + Apple 2024 Supplier List (187 core suppliers, ~98% of direct spend) + Apple 官网/Newsroom 2026-03、2026-09、2026-10 官方新闻稿与技术规格页 + Apple Store（美国）2026-12-30 在售型号与起售价",
+    "sources_accessed": "2026-12-30",
     "schema": {
       "nodes": [
         "Product",
@@ -96,6 +96,24 @@
         "title": "UBI Research — OLED 面板供需与厂商出货追踪",
         "publisher": "UBI Research",
         "url": "https://www.ubiresearch.com/",
+        "kind": "analyst"
+      },
+      "apple_newsroom_2026": {
+        "title": "Apple Newsroom 官方新闻稿（2026-03 春季发布、2026-10 Welcome Home 与 Mac/iPad 更新）",
+        "publisher": "Apple Inc.",
+        "url": "https://www.apple.com.cn/newsroom/2026/10/",
+        "kind": "official"
+      },
+      "apple_store_us": {
+        "title": "Apple Store（美国）在售产品型号与起售价（2026-12-30 核）",
+        "publisher": "Apple Inc.",
+        "url": "https://www.apple.com/shop/gifts",
+        "kind": "official"
+      },
+      "home_2026_media": {
+        "title": "经济日报/证券日报、财经、格隆汇 — 2026-10 苹果智能家居新品供应链报道（组装与零部件归属为产业链消息，苹果未官宣）",
+        "publisher": "中国经济网 / 《财经》 / 格隆汇",
+        "url": "https://www.jingjiribao.cn/static/detail.jsp?id=689936",
         "kind": "analyst"
       },
       "base_appleinsider": {
@@ -205,6 +223,12 @@
         "publisher": "爱企查 (commercial registry)",
         "url": "https://aiqicha.baidu.com/details/rankList?query=d5c361cfcc0aae78b0cfa191c811ecd4&type=20",
         "kind": "commercial"
+      },
+      "base_home_media": {
+        "title": "经济日报 — 全球智能家居赛道加速转型 国内产业链迎增量机会（2026-10，HomePod/家居硬件组装归属）",
+        "publisher": "经济日报 / 中国经济网",
+        "url": "https://www.jingjiribao.cn/static/detail.jsp?id=689936",
+        "kind": "state"
       }
     },
     "data_dictionary": {
@@ -221,7 +245,7 @@
         },
         {
           "field": "product_line",
-          "desc": "产品线大类（iPhone/Mac/iPad/Wearable/Spatial/Audio）",
+          "desc": "产品线大类（iPhone/Mac/iPad/Wearable/Spatial/Audio/Home，与 Apple Store 分类对齐）",
           "obtainable": "苹果产品分类，公开可得"
         },
         {
@@ -367,7 +391,7 @@
         },
         {
           "field": "products",
-          "desc": "负责的产品线枚举（iPhone/Mac/iPad/Wearable/Spatial/Audio）",
+          "desc": "负责的产品线枚举（iPhone/Mac/iPad/Wearable/Spatial/Audio/Home）",
           "obtainable": "EMS+所在地推断，非官方逐厂清单，见 confidence"
         },
         {
@@ -565,6 +589,49 @@
         "soc": "A19",
         "display": "6.3\" OLED (SDC/LGD/BOE)",
         "price_usd": 799,
+        "assembly": [
+          "foxconn",
+          "luxshare",
+          "pegatron"
+        ],
+        "components": [
+          "soc",
+          "display_panel",
+          "cover_glass",
+          "cis",
+          "lens",
+          "ois",
+          "dram",
+          "nand",
+          "modem",
+          "connectivity",
+          "audio_codec",
+          "pmic",
+          "battery",
+          "enclosure",
+          "fpc",
+          "pcb",
+          "substrate",
+          "osat",
+          "speaker",
+          "mic",
+          "sensor_motion",
+          "optical_filter",
+          "uwb"
+        ]
+      },
+      {
+        "id": "iphone_17e",
+        "name": "iPhone 17e",
+        "product_line": "iPhone",
+        "english_name": "iPhone 17e",
+        "alias": "2026-03 首发价 $599；Apple Store 美国 2026-12-30 现价 From $699",
+        "release_date": "2026-03-02",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "A19 / C1X",
+        "display": "6.1\" 超视网膜 XDR OLED (Ceramic Shield 2)",
+        "price_usd": 699,
         "assembly": [
           "foxconn",
           "luxshare",
@@ -899,14 +966,118 @@
         ]
       },
       {
+        "id": "imac_24_m6",
+        "name": "iMac 24\" (M6)",
+        "product_line": "Mac",
+        "english_name": "iMac 24-inch (M6)",
+        "alias": "10 核 M6 $1499 起；12 核 $1699；替代 iMac 24\" (M4)",
+        "release_date": "2026-10-27",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "M6",
+        "display": "24\" 4.5K Retina 500 尼特",
+        "price_usd": 1499,
+        "assembly": [
+          "foxconn"
+        ],
+        "components": [
+          "soc",
+          "display_panel",
+          "cover_glass",
+          "dram",
+          "nand",
+          "connectivity",
+          "pmic",
+          "battery",
+          "enclosure",
+          "fpc",
+          "pcb",
+          "substrate",
+          "osat",
+          "speaker",
+          "mic",
+          "sensor_motion"
+        ]
+      },
+      {
+        "id": "mbp_14_m6",
+        "name": "MacBook Pro 14\" (M6)",
+        "product_line": "Mac",
+        "english_name": "MacBook Pro 14-inch (M6)",
+        "alias": "12 核 CPU / 12 核 GPU，续航最长 24 小时；Apple Store 美国 From $1999",
+        "release_date": "2026-10-27",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "M6",
+        "display": "14.2\" Liquid Retina XDR（可选纳米纹理）",
+        "price_usd": 1999,
+        "assembly": [
+          "foxconn",
+          "wistron"
+        ],
+        "components": [
+          "soc",
+          "display_panel",
+          "cover_glass",
+          "dram",
+          "nand",
+          "connectivity",
+          "pmic",
+          "battery",
+          "enclosure",
+          "fpc",
+          "pcb",
+          "substrate",
+          "osat",
+          "speaker",
+          "mic",
+          "sensor_motion"
+        ]
+      },
+      {
+        "id": "mbp_proled_xdr",
+        "name": "MacBook Pro (PROLED XDR 显示屏)",
+        "product_line": "Mac",
+        "english_name": "MacBook Pro with PROLED XDR Display",
+        "alias": "14\"/16\"，M5 Pro/M5 Max；Apple Store 美国 From $2899（14\" M5 Pro 起）",
+        "release_date": "2026-10-28",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "M5 Pro/M5 Max",
+        "display": "14.2\"/16.2\" 双层串联 OLED PROLED XDR 2000 尼特 120Hz",
+        "price_usd": 2899,
+        "assembly": [
+          "foxconn",
+          "wistron"
+        ],
+        "components": [
+          "soc",
+          "display_panel",
+          "cover_glass",
+          "dram",
+          "nand",
+          "connectivity",
+          "pmic",
+          "battery",
+          "enclosure",
+          "fpc",
+          "pcb",
+          "substrate",
+          "osat",
+          "speaker",
+          "mic",
+          "sensor_motion"
+        ]
+      },
+      {
         "id": "imac_24_m4",
         "name": "iMac 24\" (M4)",
         "product_line": "Mac",
         "english_name": "iMac 24-inch (M4)",
-        "alias": "",
+        "alias": "已被 iMac 24\" (M6) 取代下架（Apple Store 美国 2026-12-30 核）",
         "release_date": "2024-10-30",
         "release_year": 2024,
-        "status": "在售",
+        "status": "停产",
         "soc": "M4",
         "display": "24\" 4.5K LCD 500 尼特（可选纳米纹理玻璃）",
         "price_usd": 1499,
@@ -937,11 +1108,11 @@
         "name": "Mac mini (2026)",
         "product_line": "Mac",
         "english_name": "Mac mini (2026)",
-        "alias": "Apple 官网 Mac 产品页已确认「M6 chip or M5 Pro chip」（2026-09-15 核）；当前为预售 Pre-order",
+        "alias": "2026-08-25 官方新闻稿确认 M6 或 M5 Pro；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $899）",
         "release_date": "2026-08-25",
         "release_year": 2026,
         "status": "在售",
-        "soc": "M5 Pro/M6",
+        "soc": "M6/M5 Pro",
         "display": "-",
         "price_usd": 899,
         "assembly": [
@@ -971,11 +1142,11 @@
         "name": "Mac Studio (2026)",
         "product_line": "Mac",
         "english_name": "Mac Studio (2026)",
-        "alias": "当前为预售 Pre-order（Apple 官网 2026-09-15 核）；芯片型号待官方确认",
-        "release_date": "2026-08-26",
+        "alias": "2026-08-25 官方新闻稿确认 M5 Max / M5 Ultra；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $2499）",
+        "release_date": "2026-08-25",
         "release_year": 2026,
         "status": "在售",
-        "soc": "M5 Max/M5 Ultra/M6",
+        "soc": "M5 Max/M5 Ultra",
         "display": "-",
         "price_usd": 2499,
         "assembly": [
@@ -998,6 +1169,62 @@
           "speaker",
           "mic",
           "sensor_motion"
+        ]
+      },
+      {
+        "id": "studiodisplay_2026",
+        "name": "Studio Display (2026)",
+        "product_line": "Mac",
+        "english_name": "Studio Display",
+        "alias": "27\" 5K 600 尼特、12MP Center Stage 摄像头、雷雳 5；组装按 Apple 显示器代工体系沿用推断",
+        "release_date": "2026-03-03",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "-",
+        "display": "27\" 5K Liquid Retina LCD 600 尼特",
+        "price_usd": 1599,
+        "assembly": [
+          "foxconn"
+        ],
+        "components": [
+          "display_panel",
+          "cover_glass",
+          "cis",
+          "lens",
+          "speaker",
+          "mic",
+          "pmic",
+          "enclosure",
+          "fpc",
+          "pcb"
+        ]
+      },
+      {
+        "id": "studiodisplay_xdr",
+        "name": "Studio Display XDR",
+        "product_line": "Mac",
+        "english_name": "Studio Display XDR",
+        "alias": "取代 Pro Display XDR；$3299 为含可调倾斜/高度支架配置（VESA 版 $2899）；组装按 Apple 显示器代工体系沿用推断",
+        "release_date": "2026-03-03",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "-",
+        "display": "27\" 5K mini-LED 2304 分区 2000 尼特 HDR 120Hz",
+        "price_usd": 3299,
+        "assembly": [
+          "foxconn"
+        ],
+        "components": [
+          "display_panel",
+          "cover_glass",
+          "cis",
+          "lens",
+          "speaker",
+          "mic",
+          "pmic",
+          "enclosure",
+          "fpc",
+          "pcb"
         ]
       },
       {
@@ -1491,14 +1718,45 @@
         ]
       },
       {
+        "id": "ipadmini_a20pro",
+        "name": "iPad mini (A20 Pro)",
+        "product_line": "iPad",
+        "english_name": "iPad mini (A20 Pro)",
+        "alias": "第 8 代大改款；Apple Store 美国 2026-12-30 From $699",
+        "release_date": "2026-10-26",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "A20 Pro",
+        "display": "8.5\" 超视网膜 XDR OLED 1200 尼特",
+        "price_usd": 699,
+        "assembly": [
+          "foxconn"
+        ],
+        "components": [
+          "soc",
+          "display_panel",
+          "cover_glass",
+          "dram",
+          "nand",
+          "pmic",
+          "battery",
+          "enclosure",
+          "fpc",
+          "touch",
+          "speaker",
+          "mic",
+          "sensor_motion"
+        ]
+      },
+      {
         "id": "ipadmini_a17",
         "name": "iPad mini (A17 Pro)",
         "product_line": "iPad",
         "english_name": "iPad mini (A17 Pro)",
-        "alias": "官网在售价 From $599（2026-09-15 核）",
+        "alias": "已被 iPad mini (A20 Pro) 取代下架（Apple Store 美国 2026-12-30 核）",
         "release_date": "2024-10-15",
         "release_year": 2024,
-        "status": "在售",
+        "status": "停产",
         "soc": "A17 Pro",
         "display": "8.3\" LCD",
         "price_usd": 599,
@@ -1557,7 +1815,7 @@
         "name": "Apple Watch Series 12",
         "product_line": "Wearable",
         "english_name": "Apple Watch Series 12",
-        "alias": "当前为预售 Pre-order，非在售（Apple 官网 2026-09-15 核）",
+        "alias": "2026-09-18 发售（Apple Store 美国 2026-12-30 现价 From $399）",
         "release_date": "2026-09-09",
         "release_year": 2026,
         "status": "在售",
@@ -1589,7 +1847,7 @@
         "name": "Apple Watch Ultra 4",
         "product_line": "Wearable",
         "english_name": "Apple Watch Ultra 4",
-        "alias": "当前为预售 Pre-order，非在售（Apple 官网 2026-09-15 核）",
+        "alias": "2026-09-18 发售（Apple Store 美国 2026-12-30 现价 From $799）",
         "release_date": "2026-09-09",
         "release_year": 2026,
         "status": "在售",
@@ -1864,10 +2122,10 @@
         "name": "AirPods 4",
         "product_line": "Audio",
         "english_name": "AirPods 4",
-        "alias": "",
+        "alias": "Apple Store 美国 2026-12-30 AirPods 分类仅列 AirPods Pro 3 / AirPods 5 / AirPods Max 2",
         "release_date": "2024-09-09",
         "release_year": 2024,
-        "status": "在售",
+        "status": "停产",
         "soc": "H2",
         "display": "-",
         "price_usd": 129,
@@ -1891,10 +2149,10 @@
         "name": "AirPods Max (USB-C)",
         "product_line": "Audio",
         "english_name": "AirPods Max (USB-C)",
-        "alias": "",
+        "alias": "已被 AirPods Max 2 取代下架（Apple Store 美国 2026-12-30 核）",
         "release_date": "2024-09-09",
         "release_year": 2024,
-        "status": "在售",
+        "status": "停产",
         "soc": "-",
         "display": "-",
         "price_usd": 549,
@@ -1911,50 +2169,205 @@
         ]
       },
       {
-        "id": "homepod_2",
-        "name": "HomePod (2nd gen)",
+        "id": "airpodsmax_2",
+        "name": "AirPods Max 2",
         "product_line": "Audio",
-        "english_name": "HomePod (2nd generation)",
-        "alias": "",
-        "release_date": "2023-01-18",
-        "release_year": 2023,
+        "english_name": "AirPods Max 2",
+        "alias": "H2 芯片；Apple Store 美国 $549",
+        "release_date": "2026-03-16",
+        "release_year": 2026,
         "status": "在售",
-        "soc": "-",
+        "soc": "H2",
         "display": "-",
-        "price_usd": 299,
+        "price_usd": 549,
         "assembly": [
           "luxshare",
           "goertek"
         ],
         "components": [
+          "soc",
           "speaker",
-          "enclosure",
+          "mic",
+          "battery",
           "pmic",
           "connectivity",
+          "enclosure",
+          "sensor_motion"
+        ]
+      },
+      {
+        "id": "homeview_desktop",
+        "name": "Apple HomeView (桌面版)",
+        "product_line": "Home",
+        "english_name": "Apple HomeView (Tabletop)",
+        "alias": "型号 A3218；7\" Liquid Retina IPS 1088×1088、A18、12MP Center Stage、双全频+下射低音+双被动辐射器；桌面版/壁挂版同价 $299；欧盟及中国大陆暂不销售；组装据产业链报道为比亚迪电子等，未官宣",
+        "release_date": "2026-10-13",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "A18",
+        "display": "7\" Liquid Retina IPS 1088×1088 500 尼特",
+        "price_usd": 299,
+        "assembly": [
+          "byd_e",
+          "luxshare"
+        ],
+        "components": [
+          "soc",
+          "display_panel",
+          "cover_glass",
+          "cis",
+          "lens",
+          "optical_filter",
+          "dram",
+          "nand",
+          "connectivity",
+          "pmic",
+          "enclosure",
+          "fpc",
+          "pcb",
+          "speaker",
+          "mic",
+          "sensor_motion"
+        ]
+      },
+      {
+        "id": "homeview_wall",
+        "name": "Apple HomeView (壁挂版)",
+        "product_line": "Home",
+        "english_name": "Apple HomeView (Wall-mounted)",
+        "alias": "型号 A3300；7\" Liquid Retina IPS、A18、双全频扬声器；支持 USB-C/交流/PoE（施耐德 Home 支架另购）；$299；组装据产业链报道为比亚迪电子等，未官宣",
+        "release_date": "2026-10-13",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "A18",
+        "display": "7\" Liquid Retina IPS 1088×1088 500 尼特",
+        "price_usd": 299,
+        "assembly": [
+          "byd_e",
+          "luxshare"
+        ],
+        "components": [
+          "soc",
+          "display_panel",
+          "cover_glass",
+          "cis",
+          "lens",
+          "optical_filter",
+          "dram",
+          "nand",
+          "connectivity",
+          "pmic",
+          "enclosure",
+          "fpc",
+          "pcb",
+          "speaker",
+          "mic",
+          "sensor_motion"
+        ]
+      },
+      {
+        "id": "appletv_4k_4",
+        "name": "Apple TV 4K (第 4 代)",
+        "product_line": "Home",
+        "english_name": "Apple TV 4K (4th generation)",
+        "alias": "A19（新增 AV1 解码器）、首次内置远场三麦克风、Wi-Fi 7/Thread、Home Hub；可配 4 台 HomePod 组成四扬声器环绕；$299；组装据产业链报道为立讯精密等，未官宣",
+        "release_date": "2026-10-13",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "A19",
+        "display": "-",
+        "price_usd": 299,
+        "assembly": [
+          "luxshare",
+          "byd_e"
+        ],
+        "components": [
+          "soc",
+          "dram",
+          "nand",
+          "connectivity",
+          "pmic",
+          "enclosure",
+          "fpc",
+          "pcb",
           "mic"
+        ]
+      },
+      {
+        "id": "homepod_mini_2",
+        "name": "HomePod mini 2",
+        "product_line": "Home",
+        "english_name": "HomePod mini 2",
+        "alias": "S10 芯片、Sound Glow 灯效、Wi-Fi 6E/Thread/UWB、5 色；$149（国行 ¥1099）；组装/声学据产业链报道为歌尔股份与立讯精密，未官宣",
+        "release_date": "2026-10-13",
+        "release_year": 2026,
+        "status": "在售",
+        "soc": "S10",
+        "display": "-",
+        "price_usd": 149,
+        "assembly": [
+          "goertek",
+          "luxshare"
+        ],
+        "components": [
+          "soc",
+          "speaker",
+          "mic",
+          "pmic",
+          "connectivity",
+          "enclosure",
+          "uwb"
+        ]
+      },
+      {
+        "id": "homepod_2",
+        "name": "HomePod (2nd gen)",
+        "product_line": "Home",
+        "english_name": "HomePod (2nd generation)",
+        "alias": "Apple Store 美国 2026-12-30 现价 $349",
+        "release_date": "2023-01-18",
+        "release_year": 2023,
+        "status": "在售",
+        "soc": "S5",
+        "display": "-",
+        "price_usd": 349,
+        "assembly": [
+          "luxshare",
+          "goertek"
+        ],
+        "components": [
+          "soc",
+          "speaker",
+          "mic",
+          "pmic",
+          "connectivity",
+          "enclosure",
+          "uwb"
         ]
       },
       {
         "id": "homepod_mini",
         "name": "HomePod mini",
-        "product_line": "Audio",
+        "product_line": "Home",
         "english_name": "HomePod mini",
-        "alias": "",
+        "alias": "已被 HomePod mini 2 取代下架（Apple Store 美国 2026-12-30 核）",
         "release_date": "2020-10-13",
         "release_year": 2020,
-        "status": "在售",
-        "soc": "-",
+        "status": "停产",
+        "soc": "S5",
         "display": "-",
         "price_usd": 99,
         "assembly": [
           "luxshare"
         ],
         "components": [
+          "soc",
           "speaker",
-          "enclosure",
+          "mic",
           "pmic",
           "connectivity",
-          "mic"
+          "enclosure",
+          "uwb"
         ]
       }
     ],
@@ -3026,16 +3439,18 @@
           "Wearable",
           "Spatial",
           "Mac",
-          "iPad"
+          "iPad",
+          "Home"
         ],
-        "role": "越南北部消费电子聚集带核心；AirPods/Watch/VR 头显与 MacBook/iPad 模块",
+        "role": "越南北部消费电子聚集带核心；AirPods/Watch/VR 头显与 MacBook/iPad 模块；2026-10 报道称歌尔等承接智能家居声学/组装",
         "confidence": "medium",
         "sources": [
           "base_sav",
           "base_itpc",
-          "base_itpc_goertek"
+          "base_itpc_goertek",
+          "base_home_media"
         ],
-        "notes": ""
+        "notes": "Home 归属仅据 2026-10 经济日报/证券日报产业链报道，未逐厂确认，置信度低于其他产品线。"
       },
       {
         "id": "base_bacgiang_vn",
@@ -3047,16 +3462,18 @@
         "products": [
           "Audio",
           "Wearable",
-          "iPad"
+          "iPad",
+          "Home"
         ],
-        "role": "Luxshare 北江厂为 AirPods Pro / AirPods 4 主力；亦扩产 Apple Watch；Foxconn 同省有 iPad/MacBook 线",
+        "role": "Luxshare 北江厂为 AirPods Pro / AirPods 4 主力；亦扩产 Apple Watch；Foxconn 同省有 iPad/MacBook 线；2026-10 报道称立讯承担部分家居硬件组装",
         "confidence": "medium",
         "sources": [
           "base_deluair",
           "base_itpc",
-          "base_aiqicha"
+          "base_aiqicha",
+          "base_home_media"
         ],
-        "notes": ""
+        "notes": "Home 归属仅据 2026-10 经济日报/证券日报产业链报道，未逐厂确认。"
       },
       {
         "id": "base_nghean_vn",
@@ -3940,6 +4357,190 @@
         ]
       },
       {
+        "from": "iphone_17e",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "cis",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "lens",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "ois",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "dram",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "nand",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "modem",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "audio_codec",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "battery",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "pcb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "substrate",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "osat",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "optical_filter",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "uwb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
         "from": "iphone_17_air",
         "to": "soc",
         "source": [
@@ -5132,6 +5733,390 @@
         ]
       },
       {
+        "from": "imac_24_m6",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "dram",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "nand",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "battery",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "pcb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "substrate",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "osat",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "imac_24_m6",
+        "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "dram",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "nand",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "battery",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "pcb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "substrate",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "osat",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "dram",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "nand",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "battery",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "pcb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "substrate",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "osat",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
         "from": "imac_24_m4",
         "to": "soc",
         "source": [
@@ -5510,6 +6495,166 @@
       {
         "from": "macstudio_2026",
         "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "cis",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "lens",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "pcb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "cis",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "lens",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
+        "to": "pcb",
         "source": [
           "techinsights",
           "ifixit"
@@ -7237,6 +8382,110 @@
       },
       {
         "from": "ipadair_13_m4",
+        "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "dram",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "nand",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "battery",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "touch",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
         "to": "sensor_motion",
         "source": [
           "techinsights",
@@ -8508,6 +9757,462 @@
         ]
       },
       {
+        "from": "airpodsmax_2",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "airpodsmax_2",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "airpodsmax_2",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "airpodsmax_2",
+        "to": "battery",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "airpodsmax_2",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "airpodsmax_2",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "airpodsmax_2",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "airpodsmax_2",
+        "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "cis",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "lens",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "optical_filter",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "dram",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "nand",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "pcb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "display_panel",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "cover_glass",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "cis",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "lens",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "optical_filter",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "dram",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "nand",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "pcb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "sensor_motion",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "dram",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "nand",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "fpc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "pcb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "speaker",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "mic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "pmic",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "connectivity",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "uwb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_2",
+        "to": "soc",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
         "from": "homepod_2",
         "to": "speaker",
         "source": [
@@ -8517,7 +10222,7 @@
       },
       {
         "from": "homepod_2",
-        "to": "enclosure",
+        "to": "mic",
         "source": [
           "techinsights",
           "ifixit"
@@ -8541,7 +10246,23 @@
       },
       {
         "from": "homepod_2",
-        "to": "mic",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_2",
+        "to": "uwb",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini",
+        "to": "soc",
         "source": [
           "techinsights",
           "ifixit"
@@ -8557,7 +10278,7 @@
       },
       {
         "from": "homepod_mini",
-        "to": "enclosure",
+        "to": "mic",
         "source": [
           "techinsights",
           "ifixit"
@@ -8581,7 +10302,15 @@
       },
       {
         "from": "homepod_mini",
-        "to": "mic",
+        "to": "enclosure",
+        "source": [
+          "techinsights",
+          "ifixit"
+        ]
+      },
+      {
+        "from": "homepod_mini",
+        "to": "uwb",
         "source": [
           "techinsights",
           "ifixit"
@@ -9587,6 +11316,30 @@
         ]
       },
       {
+        "from": "iphone_17e",
+        "to": "foxconn",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "luxshare",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "iphone_17e",
+        "to": "pegatron",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
         "from": "iphone_17_air",
         "to": "foxconn",
         "source": [
@@ -9723,6 +11476,46 @@
         ]
       },
       {
+        "from": "imac_24_m6",
+        "to": "foxconn",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "foxconn",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "mbp_14_m6",
+        "to": "wistron",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "foxconn",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "mbp_proled_xdr",
+        "to": "wistron",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
         "from": "imac_24_m4",
         "to": "foxconn",
         "source": [
@@ -9740,6 +11533,22 @@
       },
       {
         "from": "macstudio_2026",
+        "to": "foxconn",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "studiodisplay_2026",
+        "to": "foxconn",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "studiodisplay_xdr",
         "to": "foxconn",
         "source": [
           "apple_supplier_list",
@@ -9892,6 +11701,14 @@
       },
       {
         "from": "ipadair_13_m4",
+        "to": "foxconn",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "ipadmini_a20pro",
         "to": "foxconn",
         "source": [
           "apple_supplier_list",
@@ -10091,6 +11908,78 @@
         ]
       },
       {
+        "from": "airpodsmax_2",
+        "to": "luxshare",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "airpodsmax_2",
+        "to": "goertek",
+        "source": [
+          "apple_supplier_list",
+          "nikkei"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "byd_e",
+        "source": [
+          "home_2026_media"
+        ]
+      },
+      {
+        "from": "homeview_desktop",
+        "to": "luxshare",
+        "source": [
+          "home_2026_media"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "byd_e",
+        "source": [
+          "home_2026_media"
+        ]
+      },
+      {
+        "from": "homeview_wall",
+        "to": "luxshare",
+        "source": [
+          "home_2026_media"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "luxshare",
+        "source": [
+          "home_2026_media"
+        ]
+      },
+      {
+        "from": "appletv_4k_4",
+        "to": "byd_e",
+        "source": [
+          "home_2026_media"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "goertek",
+        "source": [
+          "home_2026_media"
+        ]
+      },
+      {
+        "from": "homepod_mini_2",
+        "to": "luxshare",
+        "source": [
+          "home_2026_media"
+        ]
+      },
+      {
         "from": "homepod_2",
         "to": "luxshare",
         "source": [
@@ -10267,7 +12156,8 @@
         "source": [
           "base_sav",
           "base_itpc",
-          "base_itpc_goertek"
+          "base_itpc_goertek",
+          "base_home_media"
         ]
       },
       {
@@ -10276,7 +12166,8 @@
         "source": [
           "base_sav",
           "base_itpc",
-          "base_itpc_goertek"
+          "base_itpc_goertek",
+          "base_home_media"
         ]
       },
       {
@@ -10285,7 +12176,8 @@
         "source": [
           "base_sav",
           "base_itpc",
-          "base_itpc_goertek"
+          "base_itpc_goertek",
+          "base_home_media"
         ]
       },
       {
@@ -10294,7 +12186,8 @@
         "source": [
           "base_sav",
           "base_itpc",
-          "base_itpc_goertek"
+          "base_itpc_goertek",
+          "base_home_media"
         ]
       },
       {
@@ -10303,7 +12196,18 @@
         "source": [
           "base_sav",
           "base_itpc",
-          "base_itpc_goertek"
+          "base_itpc_goertek",
+          "base_home_media"
+        ]
+      },
+      {
+        "from": "Home",
+        "to": "base_bacninh_vn",
+        "source": [
+          "base_sav",
+          "base_itpc",
+          "base_itpc_goertek",
+          "base_home_media"
         ]
       },
       {
@@ -10312,7 +12216,8 @@
         "source": [
           "base_deluair",
           "base_itpc",
-          "base_aiqicha"
+          "base_aiqicha",
+          "base_home_media"
         ]
       },
       {
@@ -10321,7 +12226,8 @@
         "source": [
           "base_deluair",
           "base_itpc",
-          "base_aiqicha"
+          "base_aiqicha",
+          "base_home_media"
         ]
       },
       {
@@ -10330,7 +12236,18 @@
         "source": [
           "base_deluair",
           "base_itpc",
-          "base_aiqicha"
+          "base_aiqicha",
+          "base_home_media"
+        ]
+      },
+      {
+        "from": "Home",
+        "to": "base_bacgiang_vn",
+        "source": [
+          "base_deluair",
+          "base_itpc",
+          "base_aiqicha",
+          "base_home_media"
         ]
       },
       {
@@ -10479,7 +12396,8 @@
         "source": [
           "base_sav",
           "base_itpc",
-          "base_itpc_goertek"
+          "base_itpc_goertek",
+          "base_home_media"
         ]
       },
       {
@@ -10488,7 +12406,8 @@
         "source": [
           "base_deluair",
           "base_itpc",
-          "base_aiqicha"
+          "base_aiqicha",
+          "base_home_media"
         ]
       },
       {

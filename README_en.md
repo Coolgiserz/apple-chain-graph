@@ -10,11 +10,11 @@
 
 > 📊 **Research use (illustrative)**: this graph can also serve as an **illustrative experimental dataset** for supply-chain graph analysis, vulnerability modeling, and **graph neural network (GNN) teaching** — *not a mature benchmark* (MIT license; see "As a research / analytical experimental dataset" below).
 
-[![Nodes](https://img.shields.io/badge/nodes-160-blue)](data/neo4j)
-[![Products](https://img.shields.io/badge/products-46-green)](data/neo4j)
+[![Nodes](https://img.shields.io/badge/nodes-172-blue)](data/neo4j)
+[![Products](https://img.shields.io/badge/products-58-green)](data/neo4j)
 [![Components](https://img.shields.io/badge/components-31-green)](data/neo4j)
 [![Suppliers](https://img.shields.io/badge/suppliers-66-green)](data/neo4j)
-[![Relationships](https://img.shields.io/badge/relationships-894-orange)](data/neo4j)
+[![Relationships](https://img.shields.io/badge/relationships-1081-orange)](data/neo4j)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue?logo=python)](scripts/generate.py)
 [![Zero deps](https://img.shields.io/badge/dependencies-none-success)](scripts)
 [![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)

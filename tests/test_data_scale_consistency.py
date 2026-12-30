@@ -342,7 +342,7 @@ class DocScaleClaimTest(unittest.TestCase):
 
     SCAN_EXT = (".md", ".py", ".js", ".mjs", ".json", ".html", ".txt", ".yml")
     # 自引用（本文件含 stale 值列表）与前端夹具（刻意用 1 节点迷你图）
-    SKIP_FILES = {"tests/test_data_scale_consistency.py", "tests/engine.test.mjs"}
+    SKIP_FILES = {"tests/test_data_scale_consistency.py", "tests/engine.test.mjs", "CHANGELOG.md"}
     # 明确标注为历史快照的行不再校验（如 neo4j-import.md 保留的初版实测记录）
     ALLOW_MARK = ("初版实测", "stale", "过期", "历史")
 

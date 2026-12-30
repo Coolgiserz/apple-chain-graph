@@ -27,7 +27,7 @@ Product ──ASSEMBLED_BY──▶ Supplier(代工)
 |------|------|----------|
 | `product_id` | 节点唯一 ID（图数据库主键） | 内部生成，稳定唯一 |
 | `name` | 官方型号全称（节点名称，如 iPhone 17 Pro） | 苹果官方发布名称，公开可得 |
-| `product_line` | 产品线大类（iPhone / Mac / iPad / Wearable / Spatial / Audio） | 苹果产品分类，公开可得 |
+| `product_line` | 产品线大类（iPhone / Mac / iPad / Wearable / Spatial / Audio / Home） | 苹果产品分类，公开可得 |
 | `english_name` | 英文名称 | 苹果全球统一命名，公开可得 |
 | `alias` | 别名 / 内部代号（如 iPhone 17 Slim、Apple Watch X） | 发布前代号或别称，部分公开可得，无则空 |
 | `release_date` | 发布时间（发布/发售日期，ISO 格式；未确认者标注年份） | 发布会与发售日期，公开可得 |

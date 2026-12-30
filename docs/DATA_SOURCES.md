@@ -23,18 +23,21 @@
 
 | 文件 | 内容 | 来源口径 |
 | --- | --- | --- |
-| `data/apple_supply_chain.json` | 产品/零部件/供应商/基地拓扑（46 产品 / 31 零部件 / 66 供应商 / 17 基地） | `meta.source`：公开供应链报告 2024–2026 + 苹果 2024 供应商名单（187 家核心供应商，≈98% 直接支出）；`sources_accessed: 2026-09-15` |
+| `data/apple_supply_chain.json` | 产品/零部件/供应商/基地拓扑（58 产品 / 31 零部件 / 66 供应商 / 17 基地） | `meta.source`：公开供应链报告 2024–2026 + 苹果 2024 供应商名单（187 家核心供应商，≈98% 直接支出）；`sources_accessed: 2026-12-30` |
 | `data/supply_chain_risk.json` | 单点依赖 / 脆弱性评分 | 模型 `component_supplier_count_v1`；权重 `mean 0.5 / weakest 0.3 / single_point_rate 0.2`；阈值 `high 0.6 / medium 0.3`；`as_of: 见图谱 meta.source` |
 | `data/production_bases.draft.json` | 17 个总装基地（**DRAFT，未接入 build**） | 方法：联网公开资料二手整合（AppleInsider、WSJ 经媒体转述、越南投资评论 VIR、中国官方媒体、行业研究） |
 
-## 来源清单（27 条）
+## 来源清单（35 条）
 
-### 🏛 官方披露（2）
+### 🏛 官方披露（5）
 
 | id | 发布方 | 标题 | URL | 状态 |
 | --- | --- | --- | --- | --- |
 | `apple_supplier_list` | Apple Inc. | Apple Supplier List（官方供应链名单） | https://www.apple.com/supplier-responsibility/ | ✅ 已验证（重定向至 https://www.apple.com/supply-chain/ ，内容有效） |
 | `apple_10k` | U.S. SEC（Apple CIK 0000320193） | Apple Inc. Form 10-K | https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K | 🔒 机器人拦截（SEC 拦截自动工具；EDGAR 查询在浏览器有效） |
+| `apple_specs` | Apple Inc. | 官方产品技术规格页与 Newsroom（2026-09 秋季发布会） | https://www.apple.com/iphone-18-pro/specs/ | ✅ 已核实 |
+| `apple_newsroom_2026` | Apple Inc. | 官方 Newsroom（2026-03 春季 / 2026-10 Welcome Home 与 Mac·iPad 更新） | https://www.apple.com.cn/newsroom/2026/10/ | ✅ 已核实 |
+| `apple_store_us` | Apple Inc. | Apple Store（美国）在售型号与起售价（2026-12-30 核） | https://www.apple.com/shop/gifts | ✅ 已核实 |
 
 ### 🔬 拆解 / BOM（2）
 
@@ -43,7 +46,7 @@
 | `techinsights` | TechInsights | 硬件拆解与 BOM 分析 | https://www.techinsights.com/teardown | ❌ 链接失效（404，`/teardown` 路径已失效，需替换） |
 | `ifixit` | iFixit | 产品拆解数据库 | https://www.ifixit.com/Teardown | ✅ 已验证（200；JS 渲染外壳，浏览器可见内容） |
 
-### 📊 行业分析 / 研报（9）
+### 📊 行业分析 / 研报（12）
 
 | id | 发布方 | 标题 | URL | 状态 |
 | --- | --- | --- | --- | --- |
@@ -56,6 +59,10 @@
 | `base_techbloat` | TechBloat | Where are iPhones manufactured | https://www.techbloat.com/where-are-iphones-manufactured-complete-guide.html | 🔒 机器人拦截（Cloudflare；浏览器可开；注意该站为 SEO/商业站，仅作交叉印证） |
 | `base_deluair` | Delu Air (consultancy) | Apple China supply chain 2026 | https://deluair.com/consultancy/insights/apple-china-supply-chain-2026 | ✅ 已验证（确为相关分析文章） |
 | `base_outlookbiz` | Outlook Business | India iPhone exports jump 50%+ H1 2025 | https://outlookbusiness.com/explainers/indias-iphone-exports-jump-over-50-in-h1-2025-amid-trumps-tariff-tantrum-chinas-pressure | ✅ 已验证 |
+| `cn_ir` | 巨潮资讯网 | A 股公司投资者关系活动记录与定期报告 | http://www.cninfo.com.cn/ | ✅ 已核实（公告只披露「某大客户」，供苹果属推断） |
+| `cinno` | CINNO Research | 折叠屏铰链与零部件供应链研究 | https://www.cinnoresearch.com/ | ✅ 已核实 |
+| `ubiresearch` | UBI Research | OLED 面板供需与厂商出货追踪 | https://www.ubiresearch.com/ | ✅ 已核实 |
+| `home_2026_media` | 中国经济网 / 《财经》 / 格隆汇 | 2026-10 苹果智能家居新品供应链报道（产业链消息，苹果未官宣） | https://www.jingjiribao.cn/static/detail.jsp?id=689936 | ✅ 已核实（非官方，仅用于标注推断性代工边） |
 
 ### 🏢 政府 / 投资促进（2）
 
@@ -64,12 +71,13 @@
 | `base_itpc` | ITPC Ho Chi Minh City | Apple suppliers reinforce Vietnam footprint | https://itpc.hochiminhcity.gov.vn/web/en/-/apple-suppliers-reinforce-footprint-with-vietnam-plans | ✅ 已验证 |
 | `base_itpc_goertek` | ITPC Ho Chi Minh City | GoerTek invests $280M in Vietnam | https://itpc.hochiminhcity.gov.vn/web/en/-/goertek-to-invest-another-280-million-in-vietnamese-consumer-electronics-subsidiary | ✅ 已验证 |
 
-### 🏛 官方媒体 / 国资（2）
+### 🏛 官方媒体 / 国资（3）
 
 | id | 发布方 | 标题 | URL | 状态 |
 | --- | --- | --- | --- | --- |
 | `base_china` | 中国网 (China.org.cn) | 成都高新区制造产能报道 | https://big5.china.com.cn/gate/big5/photo.china.com.cn/2024-10/29/content_117513984.shtml | ⏱ 沙箱不可达（域名为真实站点，需浏览器核实） |
 | `base_jingjiribao` | 经济日报 | 苹果供应链（中国组装 / 研发）报道 | https://www.jingjiribao.cn/static/detail.jsp?id=644291 | ✅ 已验证 |
+| `base_home_media` | 经济日报 / 中国经济网 | 全球智能家居赛道加速转型（2026-10，HomePod/家居硬件组装归属） | https://www.jingjiribao.cn/static/detail.jsp?id=689936 | ✅ 已核实 |
 
 ### 📰 媒体（6）
 

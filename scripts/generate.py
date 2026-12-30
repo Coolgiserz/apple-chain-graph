@@ -92,6 +92,22 @@ SOURCES = {
    "publisher": "UBI Research",
    "url": "https://www.ubiresearch.com/",
    "kind": "analyst"},
+ # ---- 2026-12 数据更新新增来源 ----
+ "apple_newsroom_2026": {
+   "title": "Apple Newsroom 官方新闻稿（2026-03 春季发布、2026-10 Welcome Home 与 Mac/iPad 更新）",
+   "publisher": "Apple Inc.",
+   "url": "https://www.apple.com.cn/newsroom/2026/10/",
+   "kind": "official"},
+ "apple_store_us": {
+   "title": "Apple Store（美国）在售产品型号与起售价（2026-12-30 核）",
+   "publisher": "Apple Inc.",
+   "url": "https://www.apple.com/shop/gifts",
+   "kind": "official"},
+ "home_2026_media": {
+   "title": "经济日报/证券日报、财经、格隆汇 — 2026-10 苹果智能家居新品供应链报道（组装与零部件归属为产业链消息，苹果未官宣）",
+   "publisher": "中国经济网 / 《财经》 / 格隆汇",
+   "url": "https://www.jingjiribao.cn/static/detail.jsp?id=689936",
+   "kind": "analyst"},
 }
 # ---------------------------------------------------------------------------
 # 生产基地来源注册表（BASE_SOURCES） —— 产品线×生产基地关系溯源
@@ -192,6 +208,11 @@ BASE_SOURCES = {
    "publisher": "爱企查 (commercial registry)",
    "url": "https://aiqicha.baidu.com/details/rankList?query=d5c361cfcc0aae78b0cfa191c811ecd4&type=20",
    "kind": "commercial"},
+ "base_home_media": {
+   "title": "经济日报 — 全球智能家居赛道加速转型 国内产业链迎增量机会（2026-10，HomePod/家居硬件组装归属）",
+   "publisher": "经济日报 / 中国经济网",
+   "url": "https://www.jingjiribao.cn/static/detail.jsp?id=689936",
+   "kind": "state"},
 }
 # 组件 -> 该组件供应商关系的默认来源集合（每条 SUPPLIED_BY 边继承所属组件的来源）
 COMP_SOURCE = {
@@ -410,7 +431,7 @@ COMP_SUP = {
 # PRODUCTION_BASES  (苹果产品生产基地 / 总装厂 — 研究中台新增的「第 3.5 层」)
 # 字段：
 #   id, name, city, province, country, operator(既有 Supplier id),
-#   products(归一化到产品线枚举 iPhone/Mac/iPad/Wearable/Spatial/Audio),
+#   products(归一化到产品线枚举 iPhone/Mac/iPad/Wearable/Spatial/Audio/Home),
 #   role, confidence(high/medium/low), sources(BASE_SOURCES 的 id 列表), notes?
 # 重要：Apple 不逐厂披露产量与型号分配，下方 base→product 归属为「EMS + 所在地」推断，
 # 非官方逐厂清单；置信度见 confidence_legend。每条边均带 sources 以便追溯。
@@ -450,11 +471,13 @@ PRODUCTION_BASES = [
   "country": "印度", "operator": "foxconn", "products": ["Audio"], "role": "自 2025-03 起总装 AirPods 4 与 AirPods Pro 3；亦规划 iPhone/组件", "confidence": "high",
   "sources": ["base_appleinsider", "base_deluair"]},
  {"id": "base_bacninh_vn", "name": "北宁省（Foxconn/Luxshare/Goertek）", "city": "Bac Ninh", "province": "Bac Ninh",
-  "country": "越南", "operator": "foxconn", "products": ["Audio", "Wearable", "Spatial", "Mac", "iPad"], "role": "越南北部消费电子聚集带核心；AirPods/Watch/VR 头显与 MacBook/iPad 模块", "confidence": "medium",
-  "sources": ["base_sav", "base_itpc", "base_itpc_goertek"]},
+  "country": "越南", "operator": "foxconn", "products": ["Audio", "Wearable", "Spatial", "Mac", "iPad", "Home"], "role": "越南北部消费电子聚集带核心；AirPods/Watch/VR 头显与 MacBook/iPad 模块；2026-10 报道称歌尔等承接智能家居声学/组装", "confidence": "medium",
+  "sources": ["base_sav", "base_itpc", "base_itpc_goertek", "base_home_media"],
+  "notes": "Home 归属仅据 2026-10 经济日报/证券日报产业链报道，未逐厂确认，置信度低于其他产品线。"},
  {"id": "base_bacgiang_vn", "name": "北江省（立讯 Quang Chau；Foxconn Dinh Tram）", "city": "Bac Giang", "province": "Bac Giang",
-  "country": "越南", "operator": "luxshare", "products": ["Audio", "Wearable", "iPad"], "role": "Luxshare 北江厂为 AirPods Pro / AirPods 4 主力；亦扩产 Apple Watch；Foxconn 同省有 iPad/MacBook 线", "confidence": "medium",
-  "sources": ["base_deluair", "base_itpc", "base_aiqicha"]},
+  "country": "越南", "operator": "luxshare", "products": ["Audio", "Wearable", "iPad", "Home"], "role": "Luxshare 北江厂为 AirPods Pro / AirPods 4 主力；亦扩产 Apple Watch；Foxconn 同省有 iPad/MacBook 线；2026-10 报道称立讯承担部分家居硬件组装", "confidence": "medium",
+  "sources": ["base_deluair", "base_itpc", "base_aiqicha", "base_home_media"],
+  "notes": "Home 归属仅据 2026-10 经济日报/证券日报产业链报道，未逐厂确认。"},
  {"id": "base_nghean_vn", "name": "义安省（立讯 Luxshare）", "city": "Nghe An", "province": "Nghe An",
   "country": "越南", "operator": "luxshare", "products": ["Wearable"], "role": "Luxshare 规划 1.5 亿美元建 Apple Watch 产线（2026 中投产）", "confidence": "low",
   "sources": ["base_itpc"], "notes": "多为扩产规划，实际量产时间以前瞻为主。"},
@@ -482,7 +505,13 @@ PRODUCTION_BASES = [
 # release_date(发布时间), release_year, status, soc, display, price_usd,
 # assembly[list], components[list]
 # ---------------------------------------------------------------------------
-def P(pid, name, line, en, alias, rdate, yr, status, soc, disp, price, assembly, comps):
+# 特定产品的代工关系来源（默认 SRC_ASSEMBLY，见下方）；仅用于媒体爆料级的新品代工归属，
+# 避免把未经 Apple Supplier List / Nikkei 直接证实的组装边误标为这两者。
+ASSEMBLY_SOURCE = {}
+
+def P(pid, name, line, en, alias, rdate, yr, status, soc, disp, price, assembly, comps, asrc=None):
+    if asrc:
+        ASSEMBLY_SOURCE[pid] = asrc
     return {"id": pid, "name": name, "product_line": line, "english_name": en,
             "alias": alias, "release_date": rdate, "release_year": yr, "status": status,
             "soc": soc, "display": disp, "price_usd": price,
@@ -500,6 +529,13 @@ PAD_COMP   = ["soc","display_panel","cover_glass","dram","nand","pmic","battery"
 # 保留 display_panel / cover_glass —— 它们代表 5.4" 外屏及其盖板；
 # foldable_panel / utg 专指 7.6" 可折叠内屏与超薄柔性玻璃。
 DUO_COMP   = PHONE_COMP + ["foldable_panel", "utg", "hinge", "esim_module"]
+# 2026-12 新增 BOM 模板（按官方规格中明确存在的部件归纳，仍属模板套用，非逐型号拆解）
+HOME_HUB_COMP = ["soc","display_panel","cover_glass","cis","lens","optical_filter","dram","nand",
+                 "connectivity","pmic","enclosure","fpc","pcb","speaker","mic","sensor_motion"]
+TV_BOX_COMP   = ["soc","dram","nand","connectivity","pmic","enclosure","fpc","pcb","mic"]
+SPEAKER_COMP  = ["soc","speaker","mic","pmic","connectivity","enclosure","uwb"]
+DISPLAY_COMP  = ["display_panel","cover_glass","cis","lens","speaker","mic","pmic","enclosure","fpc","pcb"]
+AIRPODS_MAX_COMP = ["soc","speaker","mic","battery","pmic","connectivity","enclosure","sensor_motion"]
 
 PRODUCTS = [
  # ---- iPhone ----
@@ -509,6 +545,9 @@ PRODUCTS = [
  P("iphone_18_pmax", "iPhone 18 Pro Max",    "iPhone", "iPhone 18 Pro Max", "", "2026-09-09", 2026, "在售", "A20 Pro", "6.9\" LTPO OLED (SDC/LGD)", 1299, ["foxconn","luxshare","pegatron"], PHONE_COMP),
  P("iphone_duo",     "iPhone Duo",           "iPhone", "iPhone Duo", "苹果首款折叠屏（书本式内折）；2026-09-09 发布，10-16 预购、10-23 发售（Apple 官网）。iPhone Ultra / iPhone Fold 为发布前传闻名", "2026-09-09", 2026, "在售", "A20 Pro", "7.6\" 可折叠 OLED(内) + 5.4\" OLED(外) (SDC)", 1999, ["foxconn"], DUO_COMP),
  P("iphone_17",      "iPhone 17",            "iPhone", "iPhone 17", "", "2025-09-09", 2025, "在售", "A19",      "6.3\" OLED (SDC/LGD/BOE)", 799, ["foxconn","luxshare","pegatron"], PHONE_COMP),
+ # 2026-03-02 发布、03-11 发售（Apple 官方 Newsroom）；A19 + C1X 自研基带，256GB 起步。
+ # 价格：首发 $599，Apple Store 美国 2026-12-30 现价 From $699。
+ P("iphone_17e",     "iPhone 17e",           "iPhone", "iPhone 17e", "2026-03 首发价 $599；Apple Store 美国 2026-12-30 现价 From $699", "2026-03-02", 2026, "在售", "A19 / C1X", "6.1\" 超视网膜 XDR OLED (Ceramic Shield 2)", 699, ["foxconn","luxshare","pegatron"], PHONE_COMP),
  P("iphone_17_air",  "iPhone 17 Air",        "iPhone", "iPhone 17 Air", "iPhone 17 Slim (发布前代号)", "2025-09-09", 2025, "在售", "A19", "6.6\" OLED 超薄 (SDC/LGD/BOE)", 999, ["foxconn","luxshare","pegatron"], PHONE_COMP),
  P("iphone_17_pro",  "iPhone 17 Pro",        "iPhone", "iPhone 17 Pro", "", "2025-09-09", 2025, "停产", "A19 Pro", "6.3\" LTPO OLED (SDC/LGD/BOE)", 1099, ["foxconn","luxshare","pegatron"], PHONE_COMP),
  P("iphone_17_pmax", "iPhone 17 Pro Max",    "iPhone", "iPhone 17 Pro Max", "", "2025-09-09", 2025, "停产", "A19 Pro", "6.9\" LTPO OLED (SDC/LGD)", 1199, ["foxconn","pegatron"], PHONE_COMP),
@@ -523,9 +562,20 @@ P("macbook_neo",    "MacBook Neo",            "Mac", "MacBook Neo (A18 Pro)", ""
  P("mba_15_m5",      "MacBook Air 15\" (M5)",  "Mac", "MacBook Air 15-inch (M5)", "", "2026-03-04", 2026, "在售", "M5", "15.3\" LCD (BOE)", 1499, ["foxconn","wistron"], MAC_COMP),
  P("mbp_14_m5",      "MacBook Pro 14\" (M5)",  "Mac", "MacBook Pro 14-inch (M5)", "", "2025-10-15", 2025, "在售", "M5/M5 Pro/M5 Max", "14.2\" Mini-LED (Sharp/LGD)", 1999, ["foxconn","wistron"], MAC_COMP),
  P("mbp_16_m5",      "MacBook Pro 16\" (M5)",  "Mac", "MacBook Pro 16-inch (M5)", "", "2026-03-04", 2026, "在售", "M5 Pro/M5 Max", "16.2\" Mini-LED (Sharp/LGD)", 2699, ["foxconn","wistron"], MAC_COMP),
- P("imac_24_m4",     "iMac 24\" (M4)",        "Mac", "iMac 24-inch (M4)", "", "2024-10-30", 2024, "在售", "M4", "24\" 4.5K LCD 500 尼特（可选纳米纹理玻璃）", 1499, ["foxconn"], MAC_COMP),
- P("macmini_2026",   "Mac mini (2026)",        "Mac", "Mac mini (2026)", "Apple 官网 Mac 产品页已确认「M6 chip or M5 Pro chip」（2026-09-15 核）；当前为预售 Pre-order", "2026-08-25", 2026, "在售", "M5 Pro/M6", "-", 899, ["foxconn"], MAC_COMP),
- P("macstudio_2026", "Mac Studio (2026)",      "Mac", "Mac Studio (2026)", "当前为预售 Pre-order（Apple 官网 2026-09-15 核）；芯片型号待官方确认", "2026-08-26", 2026, "在售", "M5 Max/M5 Ultra/M6", "-", 2499, ["foxconn"], MAC_COMP),
+ # 2026-10-27 发布、11-06 发售（Apple 官方 Newsroom；Apple Store 美国 2026-12-30 核价）
+ P("imac_24_m6",     "iMac 24\" (M6)",        "Mac", "iMac 24-inch (M6)", "10 核 M6 $1499 起；12 核 $1699；替代 iMac 24\" (M4)", "2026-10-27", 2026, "在售", "M6", "24\" 4.5K Retina 500 尼特", 1499, ["foxconn"], MAC_COMP),
+ P("mbp_14_m6",      "MacBook Pro 14\" (M6)", "Mac", "MacBook Pro 14-inch (M6)", "12 核 CPU / 12 核 GPU，续航最长 24 小时；Apple Store 美国 From $1999", "2026-10-27", 2026, "在售", "M6", "14.2\" Liquid Retina XDR（可选纳米纹理）", 1999, ["foxconn","wistron"], MAC_COMP),
+ # 2026-10-28 发布、11-06 发售：官方名称 MacBook Pro with PROLED XDR Display；
+ # 14\"/16\" 两种尺寸，配 M5 Pro / M5 Max，并非 M6；双层串联 OLED、触控、2000 尼特峰值、10,000,000:1 对比度。
+ P("mbp_proled_xdr", "MacBook Pro (PROLED XDR 显示屏)", "Mac", "MacBook Pro with PROLED XDR Display", "14\"/16\"，M5 Pro/M5 Max；Apple Store 美国 From $2899（14\" M5 Pro 起）", "2026-10-28", 2026, "在售", "M5 Pro/M5 Max", "14.2\"/16.2\" 双层串联 OLED PROLED XDR 2000 尼特 120Hz", 2899, ["foxconn","wistron"], MAC_COMP),
+ P("imac_24_m4",     "iMac 24\" (M4)",        "Mac", "iMac 24-inch (M4)", "已被 iMac 24\" (M6) 取代下架（Apple Store 美国 2026-12-30 核）", "2024-10-30", 2024, "停产", "M4", "24\" 4.5K LCD 500 尼特（可选纳米纹理玻璃）", 1499, ["foxconn"], MAC_COMP),
+ P("macmini_2026",   "Mac mini (2026)",        "Mac", "Mac mini (2026)", "2026-08-25 官方新闻稿确认 M6 或 M5 Pro；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $899）", "2026-08-25", 2026, "在售", "M6/M5 Pro", "-", 899, ["foxconn"], MAC_COMP),
+ P("macstudio_2026", "Mac Studio (2026)",      "Mac", "Mac Studio (2026)", "2026-08-25 官方新闻稿确认 M5 Max / M5 Ultra；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $2499）", "2026-08-25", 2026, "在售", "M5 Max/M5 Ultra", "-", 2499, ["foxconn"], MAC_COMP),
+ # 2026-03-03 发布、03-11 发售（Apple 官方 Newsroom）：Studio Display 升级雷电 5 与 12MP Center Stage；
+ # 全新 Studio Display XDR 采用 27" 5K mini-LED 2304 分区 / 120Hz / 2000 尼特 HDR 峰值，替代 Pro Display XDR。
+ # 组装沿用 Apple 显示器代工体系（推断，未逐型号核实）。
+ P("studiodisplay_2026","Studio Display (2026)","Mac", "Studio Display", "27\" 5K 600 尼特、12MP Center Stage 摄像头、雷雳 5；组装按 Apple 显示器代工体系沿用推断", "2026-03-03", 2026, "在售", "-", "27\" 5K Liquid Retina LCD 600 尼特", 1599, ["foxconn"], DISPLAY_COMP),
+ P("studiodisplay_xdr","Studio Display XDR",   "Mac", "Studio Display XDR", "取代 Pro Display XDR；$3299 为含可调倾斜/高度支架配置（VESA 版 $2899）；组装按 Apple 显示器代工体系沿用推断", "2026-03-03", 2026, "在售", "-", "27\" 5K mini-LED 2304 分区 2000 尼特 HDR 120Hz", 3299, ["foxconn"], DISPLAY_COMP),
  # 以下 M4 世代机型随 M5 上市下架；Mac Pro 已从 Apple 官网产品线移除（无继任机型）。
  P("mba_13_m4",      "MacBook Air 13\" (M4)", "Mac", "MacBook Air 13-inch (M4)", "", "2025-03-05", 2025, "停产", "M4", "13.6\" LCD (BOE)", 999, ["foxconn","wistron"], MAC_COMP),
  P("mba_15_m4",      "MacBook Air 15\" (M4)", "Mac", "MacBook Air 15-inch (M4)", "", "2025-03-05", 2025, "停产", "M4", "15.3\" LCD (BOE)", 1199, ["foxconn","wistron"], MAC_COMP),
@@ -551,13 +601,16 @@ P("macbook_neo",    "MacBook Neo",            "Mac", "MacBook Neo (A18 Pro)", ""
  # 价格：官网 2026-09-15「From $749」为 11 英寸硬证据；13 英寸按 M3 世代 $200 价差结构推为 $949（推断值）。
  P("ipadair_11_m4",  "iPad Air 11\" (M4)",    "iPad", "iPad Air 11-inch (M4)", "官网在售价 From $749（2026-09-15 核）", "2026-03-11", 2026, "在售", "M4", "11\" Liquid Retina LCD", 749, ["foxconn"], PAD_COMP),
  P("ipadair_13_m4",  "iPad Air 13\" (M4)",    "iPad", "iPad Air 13-inch (M4)", "价格按 11 到 13 英寸价差结构推断，待官网单列价核实", "2026-03-11", 2026, "在售", "M4", "13\" Liquid Retina LCD", 949, ["foxconn"], PAD_COMP),
- P("ipadmini_a17",   "iPad mini (A17 Pro)",   "iPad", "iPad mini (A17 Pro)", "官网在售价 From $599（2026-09-15 核）", "2024-10-15", 2024, "在售", "A17 Pro", "8.3\" LCD", 599, ["foxconn"], PAD_COMP),
+ # 2026-10-26 发布、10-28 预购、11-06 发售（Apple 官方 Newsroom）：A20 Pro 2nm + N1/C2；
+ # 8.5" 超视网膜 XDR OLED 1200 尼特、横向 12MP Center Stage、60Hz；$699 Wi-Fi 128GB / $849 蜂窝版。
+ P("ipadmini_a20pro","iPad mini (A20 Pro)",   "iPad", "iPad mini (A20 Pro)", "第 8 代大改款；Apple Store 美国 2026-12-30 From $699", "2026-10-26", 2026, "在售", "A20 Pro", "8.5\" 超视网膜 XDR OLED 1200 尼特", 699, ["foxconn"], PAD_COMP),
+ P("ipadmini_a17",   "iPad mini (A17 Pro)",   "iPad", "iPad mini (A17 Pro)", "已被 iPad mini (A20 Pro) 取代下架（Apple Store 美国 2026-12-30 核）", "2024-10-15", 2024, "停产", "A17 Pro", "8.3\" LCD", 599, ["foxconn"], PAD_COMP),
  P("ipad_11_a16",    "iPad (A16)",            "iPad", "iPad (11-inch, 2025)", "官网在售价 From $449（2026-09-15 核）；首发价为 $349", "2025-03-04", 2025, "在售", "A16", "11\" Liquid Retina LCD", 449, ["foxconn"], PAD_COMP),
  # ---- Apple Watch ----
  # 2026-09-09 发布。注意：Series 12 与 Ultra 4 搭载的都是 S11 SiP，芯片代次与产品代次不同步（官网规格页确认）。
- P("watch_s12",      "Apple Watch Series 12","Wearable", "Apple Watch Series 12", "当前为预售 Pre-order，非在售（Apple 官网 2026-09-15 核）", "2026-09-09", 2026, "在售", "S11 SiP", "LTPO3 OLED 全天候视网膜屏 2000 尼特 (LGD)", 399, ["luxshare","quanta","foxconn"],
+ P("watch_s12",      "Apple Watch Series 12","Wearable", "Apple Watch Series 12", "2026-09-18 发售（Apple Store 美国 2026-12-30 现价 From $399）", "2026-09-09", 2026, "在售", "S11 SiP", "LTPO3 OLED 全天候视网膜屏 2000 尼特 (LGD)", 399, ["luxshare","quanta","foxconn"],
    ["soc","display_panel","cover_glass","battery","enclosure","speaker","mic","sensor_bio","sensor_motion","pmic","wireless_charging","connectivity"]),
- P("watch_ultra4",   "Apple Watch Ultra 4",  "Wearable", "Apple Watch Ultra 4", "当前为预售 Pre-order，非在售（Apple 官网 2026-09-15 核）", "2026-09-09", 2026, "在售", "S11 SiP", "LTPO3 OLED 3000 尼特 (LGD)", 799, ["luxshare"],
+ P("watch_ultra4",   "Apple Watch Ultra 4",  "Wearable", "Apple Watch Ultra 4", "2026-09-18 发售（Apple Store 美国 2026-12-30 现价 From $799）", "2026-09-09", 2026, "在售", "S11 SiP", "LTPO3 OLED 3000 尼特 (LGD)", 799, ["luxshare"],
    ["soc","display_panel","cover_glass","battery","enclosure","speaker","mic","sensor_bio","sensor_motion","pmic","wireless_charging","connectivity"]),
  # 2025-09-09 发布（9/19 发售）。芯片仍为 S10 SiP —— 与 Series 10 同款，代次不同步；
  # 新增睡眠评分与高血压通知、5G RedCap、Ion-X 玻璃抗刮提升 2 倍。官方 Newsroom + 支持页规格确认。
@@ -582,14 +635,22 @@ P("macbook_neo",    "MacBook Neo",            "Mac", "MacBook Neo (A18 Pro)", ""
    ["soc","speaker","mic","battery","pmic","connectivity","enclosure","wireless_charging"]),
  P("airpods_pro3",   "AirPods Pro 3",        "Audio", "AirPods Pro 3", "", "2025-09-09", 2025, "在售", "H2", "-", 249, ["luxshare","goertek"],
    ["soc","speaker","mic","battery","pmic","connectivity","enclosure","wireless_charging","uwb"]),
- P("airpods_4",      "AirPods 4",            "Audio", "AirPods 4", "", "2024-09-09", 2024, "在售", "H2", "-", 129, ["luxshare","goertek"],
+ P("airpods_4",      "AirPods 4",            "Audio", "AirPods 4", "Apple Store 美国 2026-12-30 AirPods 分类仅列 AirPods Pro 3 / AirPods 5 / AirPods Max 2", "2024-09-09", 2024, "停产", "H2", "-", 129, ["luxshare","goertek"],
    ["soc","speaker","mic","battery","pmic","connectivity","enclosure","wireless_charging"]),
- P("airpodsmax_usbc","AirPods Max (USB-C)",  "Audio", "AirPods Max (USB-C)", "", "2024-09-09", 2024, "在售", "-", "-", 549, ["luxshare","goertek"],
+ P("airpodsmax_usbc","AirPods Max (USB-C)",  "Audio", "AirPods Max (USB-C)", "已被 AirPods Max 2 取代下架（Apple Store 美国 2026-12-30 核）", "2024-09-09", 2024, "停产", "-", "-", 549, ["luxshare","goertek"],
    ["speaker","enclosure","battery","pmic","connectivity"]),
- P("homepod_2",      "HomePod (2nd gen)",     "Audio", "HomePod (2nd generation)", "", "2023-01-18", 2023, "在售", "-", "-", 299, ["luxshare","goertek"],
-   ["speaker","enclosure","pmic","connectivity","mic"]),
- P("homepod_mini",   "HomePod mini",          "Audio", "HomePod mini", "", "2020-10-13", 2020, "在售", "-", "-", 99, ["luxshare"],
-   ["speaker","enclosure","pmic","connectivity","mic"]),
+ # 2026-03-16 发布、03-25 预购、4 月初发售（Apple 官方 Newsroom）：H2 芯片、ANC 提升 1.5 倍、
+ # 自适应音频/对话感知/语音突显、USB-C 24-bit/48kHz 无损音频；$549。
+ P("airpodsmax_2",   "AirPods Max 2",        "Audio", "AirPods Max 2", "H2 芯片；Apple Store 美国 $549", "2026-03-16", 2026, "在售", "H2", "-", 549, ["luxshare","goertek"], AIRPODS_MAX_COMP),
+ # ---- Home（与 Apple Store「Home」分类对齐：HomeView / Apple TV / HomePod）----
+ # 代工归属来自 2026-10 经济日报/证券日报、《财经》、格隆汇援引产业链消息，苹果未官宣；
+ # 故 ASSEMBLED_BY 边单独标注 home_2026_media 来源，不从属于 Apple Supplier List 实证。
+ P("homeview_desktop","Apple HomeView (桌面版)","Home", "Apple HomeView (Tabletop)", "型号 A3218；7\" Liquid Retina IPS 1088×1088、A18、12MP Center Stage、双全频+下射低音+双被动辐射器；桌面版/壁挂版同价 $299；欧盟及中国大陆暂不销售；组装据产业链报道为比亚迪电子等，未官宣", "2026-10-13", 2026, "在售", "A18", "7\" Liquid Retina IPS 1088×1088 500 尼特", 299, ["byd_e","luxshare"], HOME_HUB_COMP, ["home_2026_media"]),
+ P("homeview_wall",  "Apple HomeView (壁挂版)","Home", "Apple HomeView (Wall-mounted)", "型号 A3300；7\" Liquid Retina IPS、A18、双全频扬声器；支持 USB-C/交流/PoE（施耐德 Home 支架另购）；$299；组装据产业链报道为比亚迪电子等，未官宣", "2026-10-13", 2026, "在售", "A18", "7\" Liquid Retina IPS 1088×1088 500 尼特", 299, ["byd_e","luxshare"], HOME_HUB_COMP, ["home_2026_media"]),
+ P("appletv_4k_4",   "Apple TV 4K (第 4 代)",  "Home", "Apple TV 4K (4th generation)", "A19（新增 AV1 解码器）、首次内置远场三麦克风、Wi-Fi 7/Thread、Home Hub；可配 4 台 HomePod 组成四扬声器环绕；$299；组装据产业链报道为立讯精密等，未官宣", "2026-10-13", 2026, "在售", "A19", "-", 299, ["luxshare","byd_e"], TV_BOX_COMP, ["home_2026_media"]),
+ P("homepod_mini_2", "HomePod mini 2",        "Home", "HomePod mini 2", "S10 芯片、Sound Glow 灯效、Wi-Fi 6E/Thread/UWB、5 色；$149（国行 ¥1099）；组装/声学据产业链报道为歌尔股份与立讯精密，未官宣", "2026-10-13", 2026, "在售", "S10", "-", 149, ["goertek","luxshare"], SPEAKER_COMP, ["home_2026_media"]),
+ P("homepod_2",      "HomePod (2nd gen)",     "Home", "HomePod (2nd generation)", "Apple Store 美国 2026-12-30 现价 $349", "2023-01-18", 2023, "在售", "S5", "-", 349, ["luxshare","goertek"], SPEAKER_COMP),
+ P("homepod_mini",   "HomePod mini",          "Home", "HomePod mini", "已被 HomePod mini 2 取代下架（Apple Store 美国 2026-12-30 核）", "2020-10-13", 2020, "停产", "S5", "-", 99, ["luxshare"], SPEAKER_COMP),
 ]
 
 # ===========================================================================
@@ -639,14 +700,15 @@ write_csv(os.path.join(NEO, "rel_component_supplier.csv"),
 # relationships: product -[:ASSEMBLED_BY]-> supplier
 rel_pa = []
 for p in PRODUCTS:
+    asrc = ASSEMBLY_SOURCE.get(p["id"], SRC_ASSEMBLY)
     for sid in p["assembly"]:
-        rel_pa.append([p["id"], sid, "ASSEMBLED_BY", ";".join(SRC_ASSEMBLY)])
+        rel_pa.append([p["id"], sid, "ASSEMBLED_BY", ";".join(asrc)])
 write_csv(os.path.join(NEO, "rel_product_assembly.csv"),
           [":START_ID(Product)", ":END_ID(Supplier)", ":TYPE", "source"], rel_pa)
 
 # ---- 生产基地（ProductionBase）CSV + 关系 ----
 # 产品线虚拟节点（与图引擎的 Line 节点对应），供 Neo4j 导入 manufactured_at 边
-BASE_LINES = ["iPhone", "Mac", "iPad", "Wearable", "Spatial", "Audio"]
+BASE_LINES = ["iPhone", "Mac", "iPad", "Wearable", "Spatial", "Audio", "Home"]
 write_csv(os.path.join(NEO, "product_lines.csv"),
           ["line_id:ID(ProductLine)", "name", ":LABEL"],
           [[ln, ln, "ProductLine"] for ln in BASE_LINES])
@@ -688,7 +750,7 @@ DATA_DICT = {
  "Product": [
    {"field": "product_id", "desc": "节点唯一 ID（图数据库主键）", "obtainable": "内部生成，稳定唯一"},
    {"field": "name", "desc": "官方型号全称（节点名称，如 iPhone 17 Pro）", "obtainable": "苹果官方发布名称，公开可得"},
-   {"field": "product_line", "desc": "产品线大类（iPhone/Mac/iPad/Wearable/Spatial/Audio）", "obtainable": "苹果产品分类，公开可得"},
+   {"field": "product_line", "desc": "产品线大类（iPhone/Mac/iPad/Wearable/Spatial/Audio/Home，与 Apple Store 分类对齐）", "obtainable": "苹果产品分类，公开可得"},
    {"field": "english_name", "desc": "英文名称", "obtainable": "苹果全球统一命名，公开可得"},
    {"field": "alias", "desc": "别名/内部代号（如 iPhone 17 Slim、Apple Watch X）", "obtainable": "发布前代号或别称，部分公开可得，无则空"},
    {"field": "release_date", "desc": "发布时间（发布/发售日期，ISO 格式；未确认者标注年份）", "obtainable": "发布会与发售日期公开可得"},
@@ -722,7 +784,7 @@ DATA_DICT = {
    {"field": "province", "desc": "所在省/邦/州", "obtainable": "公开可得"},
    {"field": "country", "desc": "所在国家/地区", "obtainable": "公开可得"},
    {"field": "operator", "desc": "运营方（代工主体，引用既有 Supplier id）", "obtainable": "苹果供应链名单 + 工厂报道，公开可得"},
-   {"field": "products", "desc": "负责的产品线枚举（iPhone/Mac/iPad/Wearable/Spatial/Audio）", "obtainable": "EMS+所在地推断，非官方逐厂清单，见 confidence"},
+   {"field": "products", "desc": "负责的产品线枚举（iPhone/Mac/iPad/Wearable/Spatial/Audio/Home）", "obtainable": "EMS+所在地推断，非官方逐厂清单，见 confidence"},
    {"field": "role", "desc": "该基地在对应产品线中的角色/产能定位", "obtainable": "公开报道整合"},
    {"field": "confidence", "desc": "归属置信度（high/medium/low）", "obtainable": "高=多源强证据；中=单一可靠源或 EMS+地区推断；低=单一弱源或前瞻"},
  ],
@@ -740,9 +802,9 @@ SOURCES.update(BASE_SOURCES)   # 合并生产基地来源注册表，使 MANUFAC
 graph = {
  "meta": {
    "title": "Apple Product Supply Chain Graph (v2)",
-   "generated": "2026-09-15",
-   "source": "Public supply-chain reports 2024-2026 + Apple 2024 Supplier List (187 core suppliers, ~98% of direct spend) + Apple 官网 2026-09 技术规格页、产品列表页（在售价与在售机型）与 Newsroom",
-   "sources_accessed": "2026-09-15",
+   "generated": "2026-12-30",
+   "source": "Public supply-chain reports 2024-2026 + Apple 2024 Supplier List (187 core suppliers, ~98% of direct spend) + Apple 官网/Newsroom 2026-03、2026-09、2026-10 官方新闻稿与技术规格页 + Apple Store（美国）2026-12-30 在售型号与起售价",
+   "sources_accessed": "2026-12-30",
    "schema": {
      "nodes": ["Product", "Component", "Supplier", "ProductionBase"],
      "relationships": [
