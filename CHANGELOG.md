@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.0](https://github.com/Coolgiserz/apple-chain-graph/compare/v1.15.0...v1.16.0) (2026-12-30)
+
+
+### Features
+
+* **data:** refresh components, suppliers and production bases to 202… ([37d38fd](https://github.com/Coolgiserz/apple-chain-graph/commit/37d38fdd3a547a4a5a83f2cfe56d2c9e6943bf71))
+
 ## [1.15.0](https://github.com/Coolgiserz/apple-chain-graph/compare/v1.14.0...v1.15.0) (2026-12-30)
 
 
