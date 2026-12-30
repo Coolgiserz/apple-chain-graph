@@ -4,7 +4,7 @@
 >
 > This project builds a **three-layer directed graph** — from a **specific product model** up to its key components and their suppliers / contract manufacturers — covering "Product → Component → Supplier", and exports structured data importable into **Neo4j**. It ships zero-dependency interactive visualizations plus supplier fundamentals / valuation / sentiment analysis.
 >
-> Data is compiled from public supply-chain reports, teardown analyses, and vendor disclosures with cross-checking; structural data is as of 2026-12-30, while valuation and sentiment time-series data are as of 2026-09-02. All artifacts can be regenerated from a single source by the build scripts (see "Data sources & conventions").
+> Data is compiled from public supply-chain reports, teardown analyses, and vendor disclosures with cross-checking; structural data is as of 2026-12-30, while valuation and sentiment time-series data are as of 2026-12-30. All artifacts can be regenerated from a single source by the build scripts (see "Data sources & conventions").
 
 **An open, reproducible map of Apple's product supply chain** — from finished product models down to components and suppliers, exportable to Neo4j, with zero-dependency interactive visualizations.
 
