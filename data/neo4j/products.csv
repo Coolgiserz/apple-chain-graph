@@ -1,7 +1,7 @@
 product_id:ID(Product),name,product_line,english_name,alias,release_date,release_year:int,status,soc,display,price_usd:int,:LABEL
-iphone_18_pro,iPhone 18 Pro,iPhone,iPhone 18 Pro,,2026-09-09,2026,在售,A20 Pro,"6.3"" LTPO OLED (SDC/LGD)",1199,Product
-iphone_18_pmax,iPhone 18 Pro Max,iPhone,iPhone 18 Pro Max,,2026-09-09,2026,在售,A20 Pro,"6.9"" LTPO OLED (SDC/LGD)",1299,Product
-iphone_duo,iPhone Duo,iPhone,iPhone Duo,苹果首款折叠屏（书本式内折）；2026-09-09 发布，10-16 预购、10-23 发售（Apple 官网）。iPhone Ultra / iPhone Fold 为发布前传闻名,2026-09-09,2026,在售,A20 Pro,"7.6"" 可折叠 OLED(内) + 5.4"" OLED(外) (SDC)",1999,Product
+iphone_18_pro,iPhone 18 Pro,iPhone,iPhone 18 Pro,A20 Pro 2nm + C2 自研基带 + N1；可变光圈 48MP Fusion Main；印度首发日由 Foxconn/Tata 生产并出口（Economic Times/India Today）,2026-09-09,2026,在售,A20 Pro,"6.3"" LTPO OLED (SDC/LGD)",1199,Product
+iphone_18_pmax,iPhone 18 Pro Max,iPhone,iPhone 18 Pro Max,美国版仍搭载 Qualcomm Snapdragon X80 基带，其他地区为 Apple C2（Apple 规格页 + TechInsights A3473 拆解）；印度首发日由 Foxconn/Tata 生产,2026-09-09,2026,在售,A20 Pro,"6.9"" LTPO OLED (SDC/LGD)",1299,Product
+iphone_duo,iPhone Duo,iPhone,iPhone Duo,苹果首款折叠屏（书本式内折）；2026-09-09 发布，10-16 预购、10-23 发售；Grade 5 钛金属外壳由 Perryman 供应（Apple 官方 2026-10-20）；不在印度生产。iPhone Ultra / iPhone Fold 为发布前传闻名,2026-09-09,2026,在售,A20 Pro,"7.6"" 可折叠 OLED(内) + 5.4"" OLED(外) (SDC)",1999,Product
 iphone_17,iPhone 17,iPhone,iPhone 17,,2025-09-09,2025,在售,A19,"6.3"" OLED (SDC/LGD/BOE)",799,Product
 iphone_17e,iPhone 17e,iPhone,iPhone 17e,2026-03 首发价 $599；Apple Store 美国 2026-12-30 现价 From $699,2026-03-02,2026,在售,A19 / C1X,"6.1"" 超视网膜 XDR OLED (Ceramic Shield 2)",699,Product
 iphone_17_air,iPhone 17 Air,iPhone,iPhone 17 Air,iPhone 17 Slim (发布前代号),2025-09-09,2025,在售,A19,"6.6"" OLED 超薄 (SDC/LGD/BOE)",999,Product
@@ -14,7 +14,7 @@ mbp_14_m5,"MacBook Pro 14"" (M5)",Mac,MacBook Pro 14-inch (M5),,2025-10-15,2025,
 mbp_16_m5,"MacBook Pro 16"" (M5)",Mac,MacBook Pro 16-inch (M5),,2026-03-04,2026,在售,M5 Pro/M5 Max,"16.2"" Mini-LED (Sharp/LGD)",2699,Product
 imac_24_m6,"iMac 24"" (M6)",Mac,iMac 24-inch (M6),"10 核 M6 $1499 起；12 核 $1699；替代 iMac 24"" (M4)",2026-10-27,2026,在售,M6,"24"" 4.5K Retina 500 尼特",1499,Product
 mbp_14_m6,"MacBook Pro 14"" (M6)",Mac,MacBook Pro 14-inch (M6),12 核 CPU / 12 核 GPU，续航最长 24 小时；Apple Store 美国 From $1999,2026-10-27,2026,在售,M6,"14.2"" Liquid Retina XDR（可选纳米纹理）",1999,Product
-mbp_proled_xdr,MacBook Pro (PROLED XDR 显示屏),Mac,MacBook Pro with PROLED XDR Display,"14""/16""，M5 Pro/M5 Max；Apple Store 美国 From $2899（14"" M5 Pro 起）",2026-10-28,2026,在售,M5 Pro/M5 Max,"14.2""/16.2"" 双层串联 OLED PROLED XDR 2000 尼特 120Hz",2899,Product
+mbp_proled_xdr,MacBook Pro (PROLED XDR 显示屏),Mac,MacBook Pro with PROLED XDR Display,"14""/16""，M5 Pro/M5 Max；Apple Store 美国 From $2899（14"" M5 Pro 起）；双层串联 OLED 面板由三星显示独家供应（TrendForce 2026-10-29）",2026-10-28,2026,在售,M5 Pro/M5 Max,"14.2""/16.2"" 双层串联 OLED PROLED XDR 2000 尼特 120Hz",2899,Product
 imac_24_m4,"iMac 24"" (M4)",Mac,iMac 24-inch (M4),"已被 iMac 24"" (M6) 取代下架（Apple Store 美国 2026-12-30 核）",2024-10-30,2024,停产,M4,"24"" 4.5K LCD 500 尼特（可选纳米纹理玻璃）",1499,Product
 macmini_2026,Mac mini (2026),Mac,Mac mini (2026),2026-08-25 官方新闻稿确认 M6 或 M5 Pro；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $899）,2026-08-25,2026,在售,M6/M5 Pro,-,899,Product
 macstudio_2026,Mac Studio (2026),Mac,Mac Studio (2026),2026-08-25 官方新闻稿确认 M5 Max / M5 Ultra；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $2499）,2026-08-25,2026,在售,M5 Max/M5 Ultra,-,2499,Product

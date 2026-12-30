@@ -11,7 +11,7 @@
 | 🔴 高估 | 7 |
 | ⚠️ 困境（亏损）·倍数失真 | 2 |
 |  基准（终端厂，非供应商） | 1 |
-|  定性（未上市/无倍数） | 50 |
+|  定性（未上市/无倍数） | 57 |
 
 ## 二、全部供应商估值速览
 
@@ -43,6 +43,7 @@
 | Catcher / 可成科技 | 2474.TW | Enclosure | - | - | - | - |  定性（未上市/无倍数） |
 | Changying / 长盈精密 | 300115.SZ | Enclosure | - | - | - | - |  定性（未上市/无倍数） |
 | Cirrus / 凌云逻辑 | CRUS | Semiconductor | - | - | - | - |  定性（未上市/无倍数） |
+| Coherent / 相干 | 未上市 | Laser/Optical | - | - | - | - |  定性（未上市/无倍数） |
 | Cowell / 高伟电子 | 1415.HK | Camera Module | - | - | - | - |  定性（未上市/无倍数） |
 | Crystal / 水晶光电 | 002273.SZ | Optical | - | - | - | - |  定性（未上市/无倍数） |
 | Desay / 德赛电池 | 000049.SZ | Battery | - | - | - | - |  定性（未上市/无倍数） |
@@ -61,19 +62,25 @@
 | Lens / 蓝思科技 | 300433.SZ | Glass/Enclosure | - | - | - | - |  定性（未上市/无倍数） |
 | Lingyi / 领益智造 | 002600.SZ | Enclosure/Module | - | - | - | - |  定性（未上市/无倍数） |
 | Mitsumi / 三美 | 6767.T | Mech/Actuator | - | - | - | - |  定性（未上市/无倍数） |
+| NXP / 恩智浦 | 未上市 | Semiconductor | - | - | - | - |  定性（未上市/无倍数） |
 | NYP / 南亚电路板 | 8046.TW | Substrate/PCB | - | - | - | - |  定性（未上市/无倍数） |
 | Pegatron / 和硕 | 4938.TW | Assembly | - | - | - | - |  定性（未上市/无倍数） |
+| Perryman / 佩里曼 | 未上市 | Material/Titanium | - | - | - | - |  定性（未上市/无倍数） |
+| Qnity | 未上市 | Material/Film | - | - | - | - |  定性（未上市/无倍数） |
+| Qorvo / 科沃 | 未上市 | Semiconductor/RF | - | - | - | - |  定性（未上市/无倍数） |
 | Quanta / 广达 | 2382.TW | Assembly | - | - | - | - |  定性（未上市/无倍数） |
 | SCC / 深南电路 | 002916.SZ | PCB | - | - | - | - |  定性（未上市/无倍数） |
 | SDC / 三星显示 | 未上市 | Display | - | - | - | - |  定性（未上市/无倍数） |
 | ST / 意法半导体 | STMPA.PA | Semiconductor | - | - | - | - |  定性（未上市/无倍数） |
 | SZS / 新日兴 | 未上市 | Mech/Hinge | - | - | - | - |  定性（未上市/无倍数） |
 | Sharp / 夏普 | 6753.T | Display | - | - | - | - |  定性（未上市/无倍数） |
+| Skyworks / 思佳讯 | 未上市 | Semiconductor/RF | - | - | - | - |  定性（未上市/无倍数） |
 | Sony / 索尼 | 6758.T | CIS/Optical | 148.1 | 21.6 | 2.7 | 11.3 |  困境（亏损）·倍数失真 |
 | Sunny / 舜宇光学 | 2382.HK | Optics | - | - | - | - |  定性（未上市/无倍数） |
 | Sunwoda / 欣旺达 | 300207.SZ | Battery | - | - | - | - |  定性（未上市/无倍数） |
 | TDK | 6762.T | Passive/Battery | - | - | - | - |  定性（未上市/无倍数） |
 | TI / 德州仪器 | TXN | Semiconductor | - | - | - | - |  定性（未上市/无倍数） |
+| Tata / 塔塔电子 | 未上市 | Assembly | - | - | - | - |  定性（未上市/无倍数） |
 | Token / 长信科技 | 未上市 | Glass | - | - | - | - |  定性（未上市/无倍数） |
 | USI / 环旭电子 | 未上市 | OSAT/SiP | - | - | - | - |  定性（未上市/无倍数） |
 | Unimicron / 欣兴电子 | 3037.TW | Substrate/PCB | - | - | - | - |  定性（未上市/无倍数） |

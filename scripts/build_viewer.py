@@ -141,7 +141,7 @@ def seo_text_html(risk):
     h += "<p><b>脆弱性模型：</b>零部件脆弱性 V = 1 / n（n = 供应商数；n=1 即单点依赖，V=1.0）；产品脆弱性 = 0.5×均值 + 0.3×最弱环节 + 0.2×单点率。</p>"
     if sps:
         h += "<p><b>单点依赖部件（独家供应商）：</b></p><ul>"
-        for name, sp, vuln in sps[:6]:
+        for name, sp, vuln in sps:
             # name / sp 来自数据集（AI 抓取的组件/供应商名），必须 HTML 转义，
             # 否则名称含 < & 等字符会破坏可索引文本甚至形成 HTML 注入。
             h += "<li>%s：由 %s 独家供应（脆弱性 %.2f）。</li>" % (html.escape(name), html.escape(sp), vuln if vuln is not None else 0.0)

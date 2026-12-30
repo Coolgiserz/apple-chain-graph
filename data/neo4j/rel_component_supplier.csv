@@ -1,13 +1,13 @@
 :START_ID(Component),:END_ID(Supplier),:TYPE,share,note,source
-soc,tsmc,SUPPLIED_BY,100,3nm N3E/N3P 独家代工；旧款 A16 在台积电亚利桑那厂,apple_supplier_list;techinsights
+soc,tsmc,SUPPLIED_BY,100,A20 Pro 2nm N2 + WMCM 先进封装（2026-09 首发）；M6 亦为 2nm；3nm N3E/N3P 代工 A19/M5 系列；亚利桑那厂 2026 年为 Apple 生产超 1 亿颗芯片（Apple 官方 2026-10-20）,apple_supplier_list;techinsights
 soc,arm,SUPPLIED_BY,,CPU 架构 IP 授权,apple_supplier_list;techinsights
 soc,apple,SUPPLIED_BY,,自研芯片设计,apple_supplier_list;techinsights
-display_panel,sdc,SUPPLIED_BY,,OLED/LTPO/Micro-OLED 面板,dscc;techinsights
-display_panel,lgd,SUPPLIED_BY,,OLED/AMOLED/Mini-LED 面板,dscc;techinsights
-display_panel,boe,SUPPLIED_BY,,OLED/LCD 面板(MacBook Air 51%),dscc;techinsights
+display_panel,sdc,SUPPLIED_BY,,"OLED/LTPO/Micro-OLED 面板；2026 独家供应 iPad mini (A20 Pro) 8.5"" OLED（OLED-Info / 财联社 / ETNews 多源一致）与折叠 iPhone 内屏",dscc;techinsights
+display_panel,lgd,SUPPLIED_BY,,OLED/AMOLED/Mini-LED 面板；据 ETNews/财联社 2026 独家供应 Apple Watch Series 12 OLED（媒体口径，约 3400 万片）,dscc;techinsights
+display_panel,boe,SUPPLIED_BY,,"OLED/LCD 面板(MacBook Air 51%)；2026 下半年未进入苹果主要 OLED 新机名单，2026-12 韩媒报道其获 2027 上半年 11"" iPad Air OLED 认证（尚未发布，未入图）",dscc;techinsights
 display_panel,sharp,SUPPLIED_BY,,Mini-LED(MacBook Pro),dscc;techinsights
 display_panel,sony,SUPPLIED_BY,,Micro-OLED 内屏(Vision Pro),dscc;techinsights
-cover_glass,corning,SUPPLIED_BY,,Ceramic Shield 玻璃基材,techinsights;ifixit
+cover_glass,corning,SUPPLIED_BY,,Ceramic Shield 玻璃基材；Apple 官方 2026-10-20 确认肯塔基 Harrodsburg 工厂到 2026 年底前生产全球销售的全部 iPhone（含 iPhone Duo）与 Apple Watch 盖板玻璃,techinsights;ifixit
 cover_glass,lens_tech,SUPPLIED_BY,,3D 玻璃盖板/金属中框,techinsights;ifixit
 cover_glass,berne,SUPPLIED_BY,,玻璃盖板,techinsights;ifixit
 cis,sony,SUPPLIED_BY,,CMOS 图像传感器(独占高端),techinsights;counterpoint
@@ -27,13 +27,14 @@ nand,skhynix,SUPPLIED_BY,,NAND,trendforce;counterpoint
 nand,kioxia,SUPPLIED_BY,,NAND(~35%),trendforce;counterpoint
 nand,wdc,SUPPLIED_BY,,NAND/SanDisk,trendforce;counterpoint
 nand,micron,SUPPLIED_BY,,NAND,trendforce;counterpoint
-modem,qualcomm,SUPPLIED_BY,,5G 基带(当前主力),techinsights;counterpoint
-modem,apple,SUPPLIED_BY,,C1 自研基带(过渡中),techinsights;counterpoint
+modem,apple,SUPPLIED_BY,,C1/C1X/C2 自研基带：C2 用于 iPhone 18 Pro、iPhone Duo 及非美版 iPhone 18 Pro Max（Apple 官方规格 + TechInsights 核验）,techinsights;counterpoint
+modem,qualcomm,SUPPLIED_BY,,5G 基带；TechInsights 拆解确认美国版 iPhone 18 Pro Max (A3473) 仍搭载 Snapdragon X80 / SDX80M,techinsights;counterpoint
+connectivity,apple,SUPPLIED_BY,,N1/N2 自研无线连接芯片（Wi-Fi 7 / 蓝牙 6 / Thread）；TechInsights A3473 拆解确认 N1 模块 339M00479,techinsights;counterpoint
 connectivity,broadcom,SUPPLIED_BY,,Wi-Fi/蓝牙/射频,techinsights;counterpoint
 connectivity,qualcomm,SUPPLIED_BY,,射频前端,techinsights;counterpoint
 audio_codec,cirrus,SUPPLIED_BY,,音频编解码/触觉,techinsights;apple_10k
-pmic,ti,SUPPLIED_BY,,电源管理 IC,techinsights;counterpoint
-pmic,st,SUPPLIED_BY,,电源/无线充电,techinsights;counterpoint
+pmic,ti,SUPPLIED_BY,,电源管理 IC（TechInsights A3473 拆解确认 CP3201A0R4 / TPS658A0M）,techinsights;counterpoint
+pmic,st,SUPPLIED_BY,,电源/无线充电（TechInsights A3473 拆解确认 STM1A3IP）,techinsights;counterpoint
 pmic,apple,SUPPLIED_BY,,PMIC,techinsights;counterpoint
 battery,desay,SUPPLIED_BY,,电池电芯/电源系统,counterpoint;techinsights
 battery,sunwoda,SUPPLIED_BY,,电池,counterpoint;techinsights
@@ -56,7 +57,7 @@ substrate,ibiden,SUPPLIED_BY,,ABF 载板,techinsights;counterpoint
 substrate,unimicron,SUPPLIED_BY,,载板,techinsights;counterpoint
 substrate,nanya_pcb,SUPPLIED_BY,,载板,techinsights;counterpoint
 osat,ase,SUPPLIED_BY,,先进封装/测试(InFO/CoWoS),techinsights;counterpoint
-osat,amkor,SUPPLIED_BY,,先进封装/测试,techinsights;counterpoint
+osat,amkor,SUPPLIED_BY,,先进封装/测试；Apple 官方 2026-10-20 确认亚利桑那 Peoria 新厂 Apple 将为首批客户之一（一期/二期预计支持 3500+ 本地岗位）,techinsights;counterpoint
 speaker,goertek,SUPPLIED_BY,,扬声器模组,techinsights;counterpoint
 speaker,aac,SUPPLIED_BY,,声学元件,techinsights;counterpoint
 speaker,luxshare,SUPPLIED_BY,,声学/模组,techinsights;counterpoint
@@ -90,3 +91,12 @@ hinge,lingyi,SUPPLIED_BY,,铰链精密结构件、屏幕支撑板、超薄均热
 hinge,yian_tech,SUPPLIED_BY,,铰链液态金属(非晶合金)主轴结构件（2026 半年报确认折叠屏铰链结构件批量供货、与安费诺合作；但未点名苹果，供苹果系推断）,apple_specs;cn_ir;cinno
 hinge,jingyan_tech,SUPPLIED_BY,,铰链 MIM 精密结构件（2026 半年报仅表述为对折叠屏行业的预期，未披露具体客户，属最弱一档）,apple_specs;cn_ir;cinno
 esim_module,st,SUPPLIED_BY,,eSIM 安全元件 ST33J（iPhone 13–16 系列 iFixit 拆解确认；2026 新品尚未拆解，按历史沿用推断）,ifixit;techinsights
+titanium_material,perryman,SUPPLIED_BY,,Apple 官方 AMP 公告（2026-10-20）：宾夕法尼亚州 Houston 工厂熔炼/锻造/轧制 Grade 5 钛，至少 80% 回收成分，用于 iPhone Duo 外壳；苹果三年承诺最高 1 亿美元,apple_amp_2026
+variable_aperture,qnity,SUPPLIED_BY,,Apple 官方 AMP 公告（2026-10-20）：美国生产 iPhone 18 Pro 48MP Fusion Main 可变光圈系统所需先进薄膜,apple_amp_2026
+vcsel,coherent,SUPPLIED_BY,,Apple 官方 AMP 公告（2026-10-20）：得州 Sherman 工厂供应 VCSEL 激光技术，用于 iPhone/iPad Face ID 与 iPhone 18 Pro/Pro Max 灵动岛,apple_amp_2026
+rf_frontend,broadcom,SUPPLIED_BY,,AFEM-8257 / AFEM-8267（TechInsights iPhone 18 Pro Max A3473 拆解确认）；科罗拉多 Fort Collins 15 亿美元扩产、多年协议 >150 亿颗美国制造射频芯片（Apple 官方 2026-10-20）,techinsights_18pro;apple_amp_2026
+rf_frontend,skyworks,SUPPLIED_BY,,SKY58480-14 射频前端模块（TechInsights A3473 拆解确认）,techinsights_18pro;apple_amp_2026
+rf_frontend,qorvo,SUPPLIED_BY,,QM6308A 射频前端模块（TechInsights A3473 拆解确认）,techinsights_18pro;apple_amp_2026
+rf_frontend,qualcomm,SUPPLIED_BY,,SDR875 射频收发器与 converged RF（TechInsights A3473 拆解确认）,techinsights_18pro;apple_amp_2026
+nfc_controller,nxp,SUPPLIED_BY,,NFC 控制器（45V306，TechInsights A3473 拆解确认）,techinsights_18pro
+tandem_oled,sdc,SUPPLIED_BY,,MacBook Pro with PROLED XDR Display 双层串联 OLED 独家面板供应商，韩国牙山 G8.6 A6 产线 Phase1 为 Apple 专线（TrendForce 2026-10-29；非排他协议，系技术/良率与先发形成的独家格局）,trendforce_oled_2026;apple_specs

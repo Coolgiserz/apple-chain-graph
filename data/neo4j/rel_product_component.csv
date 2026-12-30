@@ -22,6 +22,10 @@ iphone_18_pro,mic,USES_COMPONENT,techinsights;ifixit
 iphone_18_pro,sensor_motion,USES_COMPONENT,techinsights;ifixit
 iphone_18_pro,optical_filter,USES_COMPONENT,techinsights;ifixit
 iphone_18_pro,uwb,USES_COMPONENT,techinsights;ifixit
+iphone_18_pro,rf_frontend,USES_COMPONENT,techinsights;ifixit
+iphone_18_pro,nfc_controller,USES_COMPONENT,techinsights;ifixit
+iphone_18_pro,vcsel,USES_COMPONENT,techinsights;ifixit
+iphone_18_pro,variable_aperture,USES_COMPONENT,techinsights;ifixit
 iphone_18_pmax,soc,USES_COMPONENT,techinsights;ifixit
 iphone_18_pmax,display_panel,USES_COMPONENT,techinsights;ifixit
 iphone_18_pmax,cover_glass,USES_COMPONENT,techinsights;ifixit
@@ -45,6 +49,10 @@ iphone_18_pmax,mic,USES_COMPONENT,techinsights;ifixit
 iphone_18_pmax,sensor_motion,USES_COMPONENT,techinsights;ifixit
 iphone_18_pmax,optical_filter,USES_COMPONENT,techinsights;ifixit
 iphone_18_pmax,uwb,USES_COMPONENT,techinsights;ifixit
+iphone_18_pmax,rf_frontend,USES_COMPONENT,techinsights;ifixit
+iphone_18_pmax,nfc_controller,USES_COMPONENT,techinsights;ifixit
+iphone_18_pmax,vcsel,USES_COMPONENT,techinsights;ifixit
+iphone_18_pmax,variable_aperture,USES_COMPONENT,techinsights;ifixit
 iphone_duo,soc,USES_COMPONENT,techinsights;ifixit
 iphone_duo,display_panel,USES_COMPONENT,techinsights;ifixit
 iphone_duo,cover_glass,USES_COMPONENT,techinsights;ifixit
@@ -72,6 +80,7 @@ iphone_duo,foldable_panel,USES_COMPONENT,techinsights;ifixit
 iphone_duo,utg,USES_COMPONENT,techinsights;ifixit
 iphone_duo,hinge,USES_COMPONENT,techinsights;ifixit
 iphone_duo,esim_module,USES_COMPONENT,techinsights;ifixit
+iphone_duo,titanium_material,USES_COMPONENT,techinsights;ifixit
 iphone_17,soc,USES_COMPONENT,techinsights;ifixit
 iphone_17,display_panel,USES_COMPONENT,techinsights;ifixit
 iphone_17,cover_glass,USES_COMPONENT,techinsights;ifixit
@@ -300,7 +309,6 @@ mbp_14_m6,speaker,USES_COMPONENT,techinsights;ifixit
 mbp_14_m6,mic,USES_COMPONENT,techinsights;ifixit
 mbp_14_m6,sensor_motion,USES_COMPONENT,techinsights;ifixit
 mbp_proled_xdr,soc,USES_COMPONENT,techinsights;ifixit
-mbp_proled_xdr,display_panel,USES_COMPONENT,techinsights;ifixit
 mbp_proled_xdr,cover_glass,USES_COMPONENT,techinsights;ifixit
 mbp_proled_xdr,dram,USES_COMPONENT,techinsights;ifixit
 mbp_proled_xdr,nand,USES_COMPONENT,techinsights;ifixit
@@ -315,6 +323,7 @@ mbp_proled_xdr,osat,USES_COMPONENT,techinsights;ifixit
 mbp_proled_xdr,speaker,USES_COMPONENT,techinsights;ifixit
 mbp_proled_xdr,mic,USES_COMPONENT,techinsights;ifixit
 mbp_proled_xdr,sensor_motion,USES_COMPONENT,techinsights;ifixit
+mbp_proled_xdr,tandem_oled,USES_COMPONENT,techinsights;ifixit
 imac_24_m4,soc,USES_COMPONENT,techinsights;ifixit
 imac_24_m4,display_panel,USES_COMPONENT,techinsights;ifixit
 imac_24_m4,cover_glass,USES_COMPONENT,techinsights;ifixit

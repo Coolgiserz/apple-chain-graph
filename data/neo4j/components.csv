@@ -30,3 +30,9 @@ foldable_panel,可折叠显示面板,Foldable OLED Panel,Display,可折叠 OLED 
 utg,超薄柔性玻璃(UTG),Ultra-Thin Glass (UTG),Display,UTG / CPI 膜 / 屏幕支撑板,Component
 hinge,折叠铰链模组,Foldable Hinge Module,Mechanical,铰链模组 / 主轴 / MIM 结构件,Component
 esim_module,eSIM 模组(SiP 封装),eSIM Module (SiP),Semiconductor,eSIM SiP 模组,Component
+titanium_material,钛金属材料,Titanium Material,Material,Grade 5 钛（≥80% 回收成分），用于 iPhone Duo 外壳,Component
+variable_aperture,可变光圈组件与薄膜,Variable Aperture Film,Optics/Camera,48MP Fusion Main 可变光圈先进薄膜/光圈叶片,Component
+vcsel,VCSEL 激光器,VCSEL Laser,Optics/Camera,垂直腔面发射激光，Face ID / 灵动岛,Component
+rf_frontend,射频前端模块,RF Front-End Module,Connectivity,FEM 功率放大/滤波/切换，含毫米波前端,Component
+nfc_controller,NFC 控制器,NFC Controller,Connectivity,近场通信控制芯片,Component
+tandem_oled,双层串联 OLED 面板,Tandem OLED Panel,Display,PROLED XDR，氧化物 TFT + 双层串联发光 + 面板内嵌触控,Component

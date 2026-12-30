@@ -2,20 +2,20 @@
 
 - 生成时间：2026-12-30
 - 模型：`component_supplier_count_v1`（零部件供应商数量口径）
-- 数据规模：58 产品 / 31 组件 / 66 供应商
+- 数据规模：58 产品 / 37 组件 / 73 供应商
 - 产品综合权重：均值 0.5 / 最弱 0.3 / 单点率 0.2
 
 ## 一、产品线脆弱性排名（最脆弱在前）
 
 | 排名 | 产品线 | 产品数 | 平均脆弱性 | 风险等级 | 最弱环节均值 | 单点部件总数 | 单点占比 | 最脆弱产品 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | iPhone | 8 | 0.494 | 中 | 1.000 | 9 | 4.8% | iPhone Duo (0.511) |
-| 2 | Wearable | 6 | 0.320 | 中 | 0.500 | 0 | 0.0% | Apple Watch Series 12 (0.322) |
-| 3 | Audio | 5 | 0.316 | 中 | 0.500 | 0 | 0.0% | AirPods 5 (0.322) |
-| 4 | Home | 6 | 0.309 | 中 | 0.500 | 0 | 0.0% | HomePod mini 2 (0.311) |
-| 5 | iPad | 11 | 0.303 | 中 | 0.500 | 0 | 0.0% | iPad Pro 11" (M5) (0.303) |
-| 6 | Mac | 20 | 0.302 | 中 | 0.483 | 0 | 0.0% | MacBook Neo (0.308) |
-| 7 | Spatial | 2 | 0.301 | 中 | 0.500 | 0 | 0.0% | Apple Vision Pro (M2+R1) (0.301) |
+| 1 | iPhone | 8 | 0.506 | 中 | 1.000 | 16 | 8.1% | iPhone 18 Pro (0.542) |
+| 2 | Wearable | 6 | 0.313 | 中 | 0.500 | 0 | 0.0% | Apple Watch Series 12 (0.315) |
+| 3 | Mac | 20 | 0.307 | 中 | 0.508 | 1 | 0.3% | MacBook Pro (PROLED XDR 显示屏) (0.491) |
+| 4 | iPad | 11 | 0.303 | 中 | 0.500 | 0 | 0.0% | iPad Pro 11" (M5) (0.303) |
+| 5 | Spatial | 2 | 0.301 | 中 | 0.500 | 0 | 0.0% | Apple Vision Pro (M2+R1) (0.301) |
+| 6 | Audio | 5 | 0.285 | 低 | 0.433 | 0 | 0.0% | AirPods 5 (0.311) |
+| 7 | Home | 6 | 0.266 | 低 | 0.389 | 0 | 0.0% | Apple HomeView (桌面版) (0.303) |
 
 ## 二、最脆弱零部件 Top（单点依赖优先）
 
@@ -23,39 +23,39 @@
 |---|---|---|---|---|---|
 | 音频编解码与触觉芯片 | Semiconductor | 1 | 1.000 | ✓ | 1 |
 | eSIM 模组(SiP 封装) | Semiconductor | 1 | 1.000 | ✓ | 1 |
+| 钛金属材料 | Material | 1 | 1.000 | ✓ | 1 |
+| 可变光圈组件与薄膜 | Optics/Camera | 1 | 1.000 | ✓ | 1 |
+| VCSEL 激光器 | Optics/Camera | 1 | 1.000 | ✓ | 1 |
+| NFC 控制器 | Connectivity | 1 | 1.000 | ✓ | 1 |
+| 双层串联 OLED 面板 | Display | 1 | 1.000 | ✓ | 1 |
 | 光学防抖执行器 | Optics/Camera | 2 | 0.500 |  | 1 |
 | 5G 调制解调器 | Connectivity | 2 | 0.500 |  | 1 |
-| 无线连接芯片 | Connectivity | 2 | 0.500 |  | 1 |
 | 先进封装与测试 | Semiconductor | 2 | 0.500 |  | 2 |
 | 生物与健康传感器 | Sensor | 2 | 0.500 |  | 2 |
 | 光学滤光片与棱镜 | Optics/Camera | 2 | 0.500 |  | 1 |
 | 无线充电模组 | Power | 2 | 0.500 |  | 2 |
 | 触控模组 | Display | 2 | 0.500 |  | 2 |
 | 摄像头模组 | Optics/Camera | 2 | 0.500 |  | 2 |
-| 可折叠显示面板 | Display | 2 | 0.500 |  | 1 |
-| 超薄柔性玻璃(UTG) | Display | 2 | 0.500 |  | 1 |
-| Apple 自研 SoC 芯片 | Processor | 3 | 0.333 |  | 3 |
-| 盖板玻璃 | Display | 3 | 0.333 |  | 2 |
 
 ## 三、最脆弱产品 Top
 
 | 产品 | 产品线 | 部件数 | 脆弱性 | 风险等级 | 最弱环节 | 单点部件数 |
 |---|---|---|---|---|---|---|
-| iPhone Duo | iPhone | 27 | 0.511 | 中 | 音频编解码与触觉芯片 (1.000) | 2 |
-| iPhone 18 Pro | iPhone | 23 | 0.491 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
-| iPhone 18 Pro Max | iPhone | 23 | 0.491 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
-| iPhone 17 | iPhone | 23 | 0.491 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
-| iPhone 17e | iPhone | 23 | 0.491 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
-| iPhone 17 Air | iPhone | 23 | 0.491 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
-| iPhone 17 Pro | iPhone | 23 | 0.491 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
-| iPhone 17 Pro Max | iPhone | 23 | 0.491 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
-| AirPods 5 | Audio | 8 | 0.322 | 中 | 无线连接芯片 (0.500) | 0 |
-| AirPods 4 | Audio | 8 | 0.322 | 中 | 无线连接芯片 (0.500) | 0 |
-| Apple Watch Series 12 | Wearable | 12 | 0.322 | 中 | 生物与健康传感器 (0.500) | 0 |
-| Apple Watch Ultra 4 | Wearable | 12 | 0.322 | 中 | 生物与健康传感器 (0.500) | 0 |
-| Apple Watch Series 11 | Wearable | 12 | 0.322 | 中 | 生物与健康传感器 (0.500) | 0 |
-| Apple Watch Series 10 | Wearable | 12 | 0.322 | 中 | 生物与健康传感器 (0.500) | 0 |
-| Apple Watch Ultra 3 | Wearable | 12 | 0.322 | 中 | 生物与健康传感器 (0.500) | 0 |
+| iPhone 18 Pro | iPhone | 27 | 0.542 | 中 | 音频编解码与触觉芯片 (1.000) | 4 |
+| iPhone 18 Pro Max | iPhone | 27 | 0.542 | 中 | 音频编解码与触觉芯片 (1.000) | 4 |
+| iPhone Duo | iPhone | 28 | 0.526 | 中 | 音频编解码与触觉芯片 (1.000) | 3 |
+| MacBook Pro (PROLED XDR 显示屏) | Mac | 16 | 0.491 | 中 | 双层串联 OLED 面板 (1.000) | 1 |
+| iPhone 17 | iPhone | 23 | 0.488 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
+| iPhone 17e | iPhone | 23 | 0.488 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
+| iPhone 17 Air | iPhone | 23 | 0.488 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
+| iPhone 17 Pro | iPhone | 23 | 0.488 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
+| iPhone 17 Pro Max | iPhone | 23 | 0.488 | 中 | 音频编解码与触觉芯片 (1.000) | 1 |
+| Apple Watch Series 12 | Wearable | 12 | 0.315 | 中 | 生物与健康传感器 (0.500) | 0 |
+| Apple Watch Ultra 4 | Wearable | 12 | 0.315 | 中 | 生物与健康传感器 (0.500) | 0 |
+| Apple Watch Series 11 | Wearable | 12 | 0.315 | 中 | 生物与健康传感器 (0.500) | 0 |
+| Apple Watch Series 10 | Wearable | 12 | 0.315 | 中 | 生物与健康传感器 (0.500) | 0 |
+| Apple Watch Ultra 3 | Wearable | 12 | 0.315 | 中 | 生物与健康传感器 (0.500) | 0 |
+| AirPods 5 | Audio | 8 | 0.311 | 中 | 无线充电模组 (0.500) | 0 |
 
 ---
 
