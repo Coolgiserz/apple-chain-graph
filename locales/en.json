@@ -284,7 +284,7 @@
   "report.geo.p33": "Sorted by how many product models a supplier is directly or indirectly used in, reflecting how deeply embedded the supplier is within Apple's ecosystem.",
   "report.header.generated": "Structured data (CSV / JSON) attached",
   "report.header.neo4jLink": "See technical docs for Neo4j import",
-  "report.header.source": "Data source: public supply-chain reports and teardowns (2024–2026, incl. Counterpoint / Nikkei / TrendForce / TechInsights / Apple Newsroom) + Apple's 2024 Supplier List (187 core suppliers, ~98% of direct spend); this report models 73 key suppliers, 37 core components, 58 product models and 17 production bases. Time-sensitive valuation/sentiment data as of 2026-09-02; structural graph data as of 2026-12-30.",
+  "report.header.source": "Data source: public supply-chain reports and teardowns (2024–2026, incl. Counterpoint / Nikkei / TrendForce / TechInsights / Apple Newsroom) + Apple's 2024 Supplier List (187 core suppliers, ~98% of direct spend); this report models 73 key suppliers, 37 core components, 58 product models and 17 production bases. Time-sensitive valuation/sentiment data as of 2026-12-30; structural graph data as of 2026-12-30.",
   "report.header.subtitle": "Apple Product Supply-Chain Graph · Product Line × Component × Supplier × Production Base",
   "report.header.title": "Apple Product Supply-Chain Graph Report",
   "report.intro.products": "Covers seven product lines — iPhone / Mac / iPad / Apple Watch / Vision Pro / AirPods / Home (sorted by release date).",

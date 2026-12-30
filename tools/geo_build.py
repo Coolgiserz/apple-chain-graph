@@ -235,12 +235,12 @@ def make_arrow_metas(line_geoms, tier, start=0):
         brg = bearing(g["plat"], g["plng"], g["alat"], g["alng"])
         color = COLORS.get(g["styleId"], "#64748b") if tier == "up" else "#7c3aed"
         mid = [(g["plat"] + g["alat"]) / 2.0, (g["plng"] + g["alng"]) / 2.0]
-    metas.append({
-        "id": f"A{idx}", "styleId": f"A{idx}", "tier": tier,
-        "start": [g["plat"], g["plng"]], "end": [g["alat"], g["alng"]],
-        "mid": mid, "src": arrow_svg(color, brg),
-        "supplier": g.get("supplier"),
-    })
+        metas.append({
+            "id": f"A{idx}", "styleId": f"A{idx}", "tier": tier,
+            "start": [g["plat"], g["plng"]], "end": [g["alat"], g["alng"]],
+            "mid": mid, "src": arrow_svg(color, brg),
+            "supplier": g.get("supplier"),
+        })
     return metas
 
 # 品类粗分组（用于地图过滤 UI）。返回稳定 slug，UI 文案走 i18n（geo.cat.*）。

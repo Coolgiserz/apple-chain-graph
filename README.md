@@ -5,7 +5,7 @@
 > 配套零依赖的交互式可视化与各供应商基本面 / 估值 / 舆情分析。
 >
 > 数据基于公开供应链报告、拆解资料与厂商披露交叉核对，结构域截至 2026-12-30，
-> 估值与舆情时效域截至 2026-09-02；全部产物可由生成脚本从单一数据源复现，详见「数据来源与口径」。
+> 估值与舆情时效域截至 2026-12-30；全部产物可由生成脚本从单一数据源复现，详见「数据来源与口径」。
 
 **An open, reproducible map of Apple's product supply chain** — from finished
 product models down to components and suppliers, exportable to Neo4j, with

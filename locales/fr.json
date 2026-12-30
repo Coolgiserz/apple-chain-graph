@@ -284,7 +284,7 @@
   "report.geo.p33": "Triés selon le nombre de modèles de produits utilisant directement ou indirectement un fournisseur, reflétant à quel point celui-ci est intégré à l'écosystème Apple.",
   "report.header.generated": "Données structurées (CSV / JSON) jointes",
   "report.header.neo4jLink": "Voir les docs techniques pour l'import Neo4j",
-  "report.header.source": "Source des données : rapports publics et démontages de la chaîne (2024–2026, dont Counterpoint / Nikkei / TrendForce / TechInsights / Apple Newsroom) + liste 2024 des fournisseurs Apple (187 fournisseurs clés, ~98 % des dépenses directes) ; ce rapport en modélise 73 fournisseurs clés, 37 composants centraux, 58 modèles de produits et 17 sites de production. Données tactiles valorisation/sentiment au 2026-09-02 ; données structurelles au 2026-12-30.",
+  "report.header.source": "Source des données : rapports publics et démontages de la chaîne (2024–2026, dont Counterpoint / Nikkei / TrendForce / TechInsights / Apple Newsroom) + liste 2024 des fournisseurs Apple (187 fournisseurs clés, ~98 % des dépenses directes) ; ce rapport en modélise 73 fournisseurs clés, 37 composants centraux, 58 modèles de produits et 17 sites de production. Données tactiles valorisation/sentiment au 2026-12-30 ; données structurelles au 2026-12-30.",
   "report.header.subtitle": "Graphe de la chaîne d'approvisionnement Apple · Gamme × Composant × Fournisseur × Site de production",
   "report.header.title": "Rapport sur le graphe de la chaîne d'approvisionnement des produits Apple",
   "report.intro.products": "Couvre sept gammes — iPhone / Mac / iPad / Apple Watch / Vision Pro / AirPods / Maison (tri par date de sortie).",

@@ -14,7 +14,7 @@ CSV 里本来就有 as_of 列（supplier_id -> as_of），analysis.py 的每条 
    不是 CSV 里的真实日期；
 3. 模板第 69 行 + 4 个 locale 文件都硬编码 ``2026-08-10``。
 
-后果：CSV 一刷新（as_of 已到 2026-09-02），页面日期纹丝不动——「数据已更新」
+后果：CSV 一刷新（as_of 已到 2026-12-30），页面日期纹丝不动——「数据已更新」
 的信号丢失，读者会以为页面还是 8 月的数据。这正是上轮「刷新 15 家估值」做完后
 用户指出的缺口：数据新了，但页面没说它新。
 
@@ -32,7 +32,7 @@ CSV 里本来就有 as_of 列（supplier_id -> as_of），analysis.py 的每条 
 
 本文件要防的回归
 ----------------
-E1  上游单一数据日期：CSV 所有 as_of 去重后必须恰好 1 个（当前 2026-09-02）。
+E1  上游单一数据日期：CSV 所有 as_of 去重后必须恰好 1 个（当前 2026-12-30）。
     将来若某家供应商的数据日期与其余不同，这里先红，逼你决定怎么标注，
     而不是页面悄悄显示一个谁都不代表的日期。
 E2  新函数 ``analysis.latest_as_of()`` 返回该单一日期。
@@ -40,7 +40,7 @@ E3  meta.as_of 默认取 CSV：不传 --as_of 跑 run_analysis，输出 JSON 的
     ``meta.as_of`` 必须等于 CSV 单一日期，而不是占位串。
 E4  看板生成器读 meta：``build_dashboard_data.load_meta()`` 返回
     ``{"as_of": ..., "count": ...}``，as_of 与 CSV 一致、count 为正整数。
-E5  产物日期真实：看板产物里必须含 ``2026-09-02``，不得含硬编码
+E5  产物日期真实：看板产物里必须含 ``2026-12-30``，不得含硬编码
     ``2026-08-10``，也不得残留 ``__AS_OF__`` / ``__SUPPLIER_COUNT__`` 占位符。
 E6  模板占位符防御：模板里 ``__AS_OF__`` 与 ``__SUPPLIER_COUNT__`` 必须各恰好
     1 次（build_dashboard.py 的「0 或 2 次即 exit 1」守卫依赖这个前提）。
@@ -69,7 +69,7 @@ TPL = ROOT / "templates" / "supplier_dashboard_template.html"
 PRODUCT = ROOT / "tools" / "visualizations" / "supplier_dashboard.html"
 
 # 当前 CSV 的统一数据日期；数据刷新后统一改这里即可，测试不写死「15 家」
-CURRENT_AS_OF = "2026-09-02"
+CURRENT_AS_OF = "2026-12-30"
 
 
 def _csv_as_ofs():
@@ -127,7 +127,7 @@ class AsOfUpstream(unittest.TestCase):
         from supplier_research import analysis, report
 
         records = analysis.build_dataset()
-        js = report.render_json(records, {"as_of": CURRENT_AS_OF, "generated": "2026-09-02"})
+        js = report.render_json(records, {"as_of": CURRENT_AS_OF, "generated": "2026-12-30"})
         funded = [s for s in js["suppliers"] if s.get("market_cap_usd_b") is not None]
         missing = [s.get("id") for s in funded if s.get("as_of") != CURRENT_AS_OF]
         self.assertEqual(missing, [],

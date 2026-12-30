@@ -284,7 +284,7 @@
   "report.geo.p33": "下表按「被多少款产品型号直接或间接使用」排序，反映供应商在苹果体系中的嵌入深度。",
   "report.header.generated": "结构化数据（CSV / JSON）已随附",
   "report.header.neo4jLink": "导入 Neo4j 的方法见技术文档",
-  "report.header.source": "数据来源：公开供应链报告与拆解（2024–2026，含 Counterpoint / Nikkei / TrendForce / TechInsights / Apple 官方 Newsroom 等）+ 苹果 2024 年供应商名单（187 家核心供应商，约占直接支出 98%）；本报告据此建模其中 73 家重点供应商、37 个核心零部件、58 款产品型号与 17 个生产基地。估值/舆情时效域数据截至 2026-09-02，结构域数据截至 2026-12-30。",
+  "report.header.source": "数据来源：公开供应链报告与拆解（2024–2026，含 Counterpoint / Nikkei / TrendForce / TechInsights / Apple 官方 Newsroom 等）+ 苹果 2024 年供应商名单（187 家核心供应商，约占直接支出 98%）；本报告据此建模其中 73 家重点供应商、37 个核心零部件、58 款产品型号与 17 个生产基地。估值/舆情时效域数据截至 2026-12-30，结构域数据截至 2026-12-30。",
   "report.header.subtitle": "苹果产品供应链图谱 · 产品线 × 零部件 × 供应商 × 生产基地",
   "report.header.title": "苹果产业链供应商分析报告：73 家企业供应关系与脆弱性排名",
   "report.intro.products": "覆盖 iPhone / Mac / iPad / Apple Watch / Vision Pro / AirPods / 智能家居七大产品线（按发布时间排序）。",
