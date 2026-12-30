@@ -2,7 +2,8 @@
   "region": {
     "East Asia": "east_asia",
     "Europe": "europe",
-    "North America": "north_america"
+    "North America": "north_america",
+    "South Asia": "south_asia"
   },
   "product_line": {
     "Audio": "audio",
@@ -52,7 +53,11 @@
     "Sensor": "sensor",
     "Substrate": "substrate",
     "Substrate/PCB": "substrate_pcb",
-    "Touch/Display": "touch_display"
+    "Touch/Display": "touch_display",
+    "Material/Titanium": "material_titanium",
+    "Material/Film": "material_film",
+    "Laser/Optical": "laser_optical",
+    "Semiconductor/RF": "semiconductor_rf"
   },
   "country": {
     "Austria": "austria",
@@ -65,7 +70,9 @@
     "Taiwan/China": "taiwan_china",
     "UK": "uk",
     "USA": "usa",
-    "USA/Korea": "usa_korea"
+    "USA/Korea": "usa_korea",
+    "India": "india",
+    "Netherlands": "netherlands"
   },
   "subcategory": {
     "A/M 系列自研芯片": "am_self_chip",
@@ -94,7 +101,13 @@
     "运动 / 气压 / IMU": "motion_imu",
     "镜头 / Pancake 光学": "lens_pancake",
     "音频 / 触觉引擎": "audio_haptic",
-    "麦克风": "microphone"
+    "麦克风": "microphone",
+    "Grade 5 钛（≥80% 回收成分），用于 iPhone Duo 外壳": "grade5_titanium_recycled",
+    "48MP Fusion Main 可变光圈先进薄膜/光圈叶片": "variable_aperture_film",
+    "垂直腔面发射激光，Face ID / 灵动岛": "vcsel_laser",
+    "FEM 功率放大/滤波/切换，含毫米波前端": "rf_fem",
+    "近场通信控制芯片": "nfc_controller",
+    "PROLED XDR，氧化物 TFT + 双层串联发光 + 面板内嵌触控": "tandem_oled_proled"
   },
   "status": {
     "在售": "onsale",

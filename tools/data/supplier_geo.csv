@@ -54,6 +54,12 @@ micron,Micron / 美光,马纳萨斯(美国弗吉尼亚),US,美国,-77.47,38.75,D
 micron,Micron / 美光,广岛(日本),JP,日本,132.45,34.4,DRAM/NAND,高估,1050.0,Memory,True
 micron,Micron / 美光,台中(中国台湾),TW,中国台湾,120.67374,24.14719,DRAM 封测,高估,1050.0,Memory,True
 micron,Micron / 美光,新加坡,SG,新加坡,103.82,1.35,NAND 制造,高估,1050.0,Memory,True
+perryman,Perryman / 佩里曼,休斯敦(宾夕法尼亚州),US,美国,-80.22,40.24,Grade 5 钛熔炼/锻造/轧制（iPhone Duo 外壳）,定性（未上市/无倍数）,,Material/Titanium,True
+coherent,Coherent / 相干,谢尔曼(得克萨斯州),US,美国,-96.61,33.64,VCSEL 激光器（Face ID / 灵动岛）,定性（未上市/无倍数）,,Laser/Optical,True
+corning,Corning / 康宁,哈罗兹堡(肯塔基州),US,美国,-85.68,37.77,iPhone/Apple Watch 全部盖板玻璃（2026 年底前）,高估,125.4,Material,True
+broadcom,Broadcom / 博通,柯林斯堡(科罗拉多州),US,美国,-105.08,40.58,射频芯片扩产（15 亿美元 / >150 亿颗美国制造芯片）,高估,1760.0,Semiconductor,True
+amkor,Amkor / 安靠,皮奥里亚(亚利桑那州),US,美国,-112.19,33.58,先进封装测试新厂（Apple 首批客户）,定性（未上市/无倍数）,,OSAT,True
+tata,Tata / 塔塔电子,霍苏尔(印度),IN,印度,77.82,12.72,iPhone 18 Pro/Pro Max 组装（与 Foxconn 并列）,定性（未上市/无倍数）,,Assembly,True
 pegatron,Pegatron / 和硕,台北,TW,中国台湾,121.52389,25.04717,总部/代表据点,定性（未上市/无倍数）,,Assembly,False
 quanta,Quanta / 广达,桃园,TW,中国台湾,121.22397,24.98724,总部/代表据点,定性（未上市/无倍数）,,Assembly,False
 wistron,Wistron / 纬创,台北,TW,中国台湾,121.54383,25.02711,总部/代表据点,定性（未上市/无倍数）,,Assembly,False

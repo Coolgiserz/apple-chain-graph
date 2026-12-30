@@ -12,29 +12,29 @@
       "medium": 0.3
     },
     "n_products": 58,
-    "n_components": 31,
-    "n_suppliers": 66,
+    "n_components": 37,
+    "n_suppliers": 73,
     "as_of": "见图谱 meta.source"
   },
   "product_lines": [
     {
       "product_line": "iPhone",
       "n_products": 8,
-      "mean_product_vuln": 0.49378019323671496,
+      "mean_product_vuln": 0.506071117053907,
       "tier": "中",
       "mean_weakest": 1.0,
-      "single_point_total": 9,
-      "single_point_rate": 0.047872340425531915,
+      "single_point_total": 16,
+      "single_point_rate": 0.08121827411167512,
       "worst_product": {
-        "product_id": "iphone_duo",
-        "name": "iPhone Duo",
-        "product_vuln": 0.5111111111111111
+        "product_id": "iphone_18_pro",
+        "name": "iPhone 18 Pro",
+        "product_vuln": 0.542283950617284
       }
     },
     {
       "product_line": "Wearable",
       "n_products": 6,
-      "mean_product_vuln": 0.3203009259259259,
+      "mean_product_vuln": 0.313125,
       "tier": "中",
       "mean_weakest": 0.5,
       "single_point_total": 0,
@@ -42,35 +42,21 @@
       "worst_product": {
         "product_id": "watch_s12",
         "name": "Apple Watch Series 12",
-        "product_vuln": 0.32152777777777775
+        "product_vuln": 0.3145833333333333
       }
     },
     {
-      "product_line": "Audio",
-      "n_products": 5,
-      "mean_product_vuln": 0.31604166666666667,
+      "product_line": "Mac",
+      "n_products": 20,
+      "mean_product_vuln": 0.3065208333333333,
       "tier": "中",
-      "mean_weakest": 0.5,
-      "single_point_total": 0,
-      "single_point_rate": 0.0,
+      "mean_weakest": 0.5083333333333333,
+      "single_point_total": 1,
+      "single_point_rate": 0.003246753246753247,
       "worst_product": {
-        "product_id": "airpods_5",
-        "name": "AirPods 5",
-        "product_vuln": 0.321875
-      }
-    },
-    {
-      "product_line": "Home",
-      "n_products": 6,
-      "mean_product_vuln": 0.30890652557319226,
-      "tier": "中",
-      "mean_weakest": 0.5,
-      "single_point_total": 0,
-      "single_point_rate": 0.0,
-      "worst_product": {
-        "product_id": "homepod_mini_2",
-        "name": "HomePod mini 2",
-        "product_vuln": 0.3107142857142857
+        "product_id": "mbp_proled_xdr",
+        "name": "MacBook Pro (PROLED XDR 显示屏)",
+        "product_vuln": 0.49062500000000003
       }
     },
     {
@@ -88,20 +74,6 @@
       }
     },
     {
-      "product_line": "Mac",
-      "n_products": 20,
-      "mean_product_vuln": 0.30183333333333334,
-      "tier": "中",
-      "mean_weakest": 0.4833333333333333,
-      "single_point_total": 0,
-      "single_point_rate": 0.0,
-      "worst_product": {
-        "product_id": "macbook_neo",
-        "name": "MacBook Neo",
-        "product_vuln": 0.30833333333333335
-      }
-    },
-    {
       "product_line": "Spatial",
       "n_products": 2,
       "mean_product_vuln": 0.30052083333333335,
@@ -114,20 +86,48 @@
         "name": "Apple Vision Pro (M2+R1)",
         "product_vuln": 0.30052083333333335
       }
+    },
+    {
+      "product_line": "Audio",
+      "n_products": 5,
+      "mean_product_vuln": 0.28460648148148143,
+      "tier": "低",
+      "mean_weakest": 0.4333333333333333,
+      "single_point_total": 0,
+      "single_point_rate": 0.0,
+      "worst_product": {
+        "product_id": "airpods_5",
+        "name": "AirPods 5",
+        "product_vuln": 0.3114583333333333
+      }
+    },
+    {
+      "product_line": "Home",
+      "n_products": 6,
+      "mean_product_vuln": 0.2663414902998236,
+      "tier": "低",
+      "mean_weakest": 0.38888888888888884,
+      "single_point_total": 0,
+      "single_point_rate": 0.0,
+      "worst_product": {
+        "product_id": "homeview_desktop",
+        "name": "Apple HomeView (桌面版)",
+        "product_vuln": 0.303125
+      }
     }
   ],
   "products": [
     {
-      "product_id": "iphone_duo",
-      "name": "iPhone Duo",
+      "product_id": "iphone_18_pro",
+      "name": "iPhone 18 Pro",
       "product_line": "iPhone",
       "n_components": 27,
-      "mean_v": 0.3925925925925926,
+      "mean_v": 0.4253086419753086,
       "weakest": 1.0,
       "weakest_component": "audio_codec",
-      "sp_count": 2,
-      "sp_rate": 0.07407407407407407,
-      "product_vuln": 0.5111111111111111,
+      "sp_count": 4,
+      "sp_rate": 0.14814814814814814,
+      "product_vuln": 0.542283950617284,
       "tier": "中",
       "components": [
         {
@@ -196,8 +196,416 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "audio_codec",
+          "name": "音频编解码与触觉芯片",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
           "vuln": 0.5,
           "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "optical_filter",
+          "name": "光学滤光片与棱镜",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "uwb",
+          "name": "超宽带芯片",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "rf_frontend",
+          "name": "射频前端模块",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "nfc_controller",
+          "name": "NFC 控制器",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
+        },
+        {
+          "component_id": "vcsel",
+          "name": "VCSEL 激光器",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
+        },
+        {
+          "component_id": "variable_aperture",
+          "name": "可变光圈组件与薄膜",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
+        }
+      ]
+    },
+    {
+      "product_id": "iphone_18_pmax",
+      "name": "iPhone 18 Pro Max",
+      "product_line": "iPhone",
+      "n_components": 27,
+      "mean_v": 0.4253086419753086,
+      "weakest": 1.0,
+      "weakest_component": "audio_codec",
+      "sp_count": 4,
+      "sp_rate": 0.14814814814814814,
+      "product_vuln": 0.542283950617284,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "cis",
+          "name": "摄像头图像传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "lens",
+          "name": "镜头",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "ois",
+          "name": "光学防抖执行器",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "modem",
+          "name": "5G 调制解调器",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "audio_codec",
+          "name": "音频编解码与触觉芯片",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "optical_filter",
+          "name": "光学滤光片与棱镜",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "uwb",
+          "name": "超宽带芯片",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "rf_frontend",
+          "name": "射频前端模块",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "nfc_controller",
+          "name": "NFC 控制器",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
+        },
+        {
+          "component_id": "vcsel",
+          "name": "VCSEL 激光器",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
+        },
+        {
+          "component_id": "variable_aperture",
+          "name": "可变光圈组件与薄膜",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
+        }
+      ]
+    },
+    {
+      "product_id": "iphone_duo",
+      "name": "iPhone Duo",
+      "product_line": "iPhone",
+      "n_components": 28,
+      "mean_v": 0.4083333333333333,
+      "weakest": 1.0,
+      "weakest_component": "audio_codec",
+      "sp_count": 3,
+      "sp_rate": 0.10714285714285714,
+      "product_vuln": 0.5255952380952381,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "cis",
+          "name": "摄像头图像传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "lens",
+          "name": "镜头",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "ois",
+          "name": "光学防抖执行器",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "modem",
+          "name": "5G 调制解调器",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
@@ -318,20 +726,27 @@
           "vuln": 1.0,
           "n_suppliers": 1,
           "single_point": true
+        },
+        {
+          "component_id": "titanium_material",
+          "name": "钛金属材料",
+          "vuln": 1.0,
+          "n_suppliers": 1,
+          "single_point": true
         }
       ]
     },
     {
-      "product_id": "iphone_18_pro",
-      "name": "iPhone 18 Pro",
-      "product_line": "iPhone",
-      "n_components": 23,
-      "mean_v": 0.3652173913043478,
+      "product_id": "mbp_proled_xdr",
+      "name": "MacBook Pro (PROLED XDR 显示屏)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.35625,
       "weakest": 1.0,
-      "weakest_component": "audio_codec",
+      "weakest_component": "tandem_oled",
       "sp_count": 1,
-      "sp_rate": 0.043478260869565216,
-      "product_vuln": 0.49130434782608695,
+      "sp_rate": 0.0625,
+      "product_vuln": 0.49062500000000003,
       "tier": "中",
       "components": [
         {
@@ -342,38 +757,10 @@
           "single_point": false
         },
         {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
           "component_id": "cover_glass",
           "name": "盖板玻璃",
           "vuln": 0.3333333333333333,
           "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "cis",
-          "name": "摄像头图像传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "lens",
-          "name": "镜头",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "ois",
-          "name": "光学防抖执行器",
-          "vuln": 0.5,
-          "n_suppliers": 2,
           "single_point": false
         },
         {
@@ -391,25 +778,11 @@
           "single_point": false
         },
         {
-          "component_id": "modem",
-          "name": "5G 调制解调器",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
-        },
-        {
-          "component_id": "audio_codec",
-          "name": "音频编解码与触觉芯片",
-          "vuln": 1.0,
-          "n_suppliers": 1,
-          "single_point": true
         },
         {
           "component_id": "pmic",
@@ -482,194 +855,11 @@
           "single_point": false
         },
         {
-          "component_id": "optical_filter",
-          "name": "光学滤光片与棱镜",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "uwb",
-          "name": "超宽带芯片",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "iphone_18_pmax",
-      "name": "iPhone 18 Pro Max",
-      "product_line": "iPhone",
-      "n_components": 23,
-      "mean_v": 0.3652173913043478,
-      "weakest": 1.0,
-      "weakest_component": "audio_codec",
-      "sp_count": 1,
-      "sp_rate": 0.043478260869565216,
-      "product_vuln": 0.49130434782608695,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "cis",
-          "name": "摄像头图像传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "lens",
-          "name": "镜头",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "ois",
-          "name": "光学防抖执行器",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "modem",
-          "name": "5G 调制解调器",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "audio_codec",
-          "name": "音频编解码与触觉芯片",
+          "component_id": "tandem_oled",
+          "name": "双层串联 OLED 面板",
           "vuln": 1.0,
           "n_suppliers": 1,
           "single_point": true
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "optical_filter",
-          "name": "光学滤光片与棱镜",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "uwb",
-          "name": "超宽带芯片",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
         }
       ]
     },
@@ -678,12 +868,12 @@
       "name": "iPhone 17",
       "product_line": "iPhone",
       "n_components": 23,
-      "mean_v": 0.3652173913043478,
+      "mean_v": 0.3579710144927536,
       "weakest": 1.0,
       "weakest_component": "audio_codec",
       "sp_count": 1,
       "sp_rate": 0.043478260869565216,
-      "product_vuln": 0.49130434782608695,
+      "product_vuln": 0.48768115942028983,
       "tier": "中",
       "components": [
         {
@@ -752,8 +942,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
@@ -854,12 +1044,12 @@
       "name": "iPhone 17e",
       "product_line": "iPhone",
       "n_components": 23,
-      "mean_v": 0.3652173913043478,
+      "mean_v": 0.3579710144927536,
       "weakest": 1.0,
       "weakest_component": "audio_codec",
       "sp_count": 1,
       "sp_rate": 0.043478260869565216,
-      "product_vuln": 0.49130434782608695,
+      "product_vuln": 0.48768115942028983,
       "tier": "中",
       "components": [
         {
@@ -928,8 +1118,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
@@ -1030,12 +1220,12 @@
       "name": "iPhone 17 Air",
       "product_line": "iPhone",
       "n_components": 23,
-      "mean_v": 0.3652173913043478,
+      "mean_v": 0.3579710144927536,
       "weakest": 1.0,
       "weakest_component": "audio_codec",
       "sp_count": 1,
       "sp_rate": 0.043478260869565216,
-      "product_vuln": 0.49130434782608695,
+      "product_vuln": 0.48768115942028983,
       "tier": "中",
       "components": [
         {
@@ -1104,8 +1294,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
@@ -1206,12 +1396,12 @@
       "name": "iPhone 17 Pro",
       "product_line": "iPhone",
       "n_components": 23,
-      "mean_v": 0.3652173913043478,
+      "mean_v": 0.3579710144927536,
       "weakest": 1.0,
       "weakest_component": "audio_codec",
       "sp_count": 1,
       "sp_rate": 0.043478260869565216,
-      "product_vuln": 0.49130434782608695,
+      "product_vuln": 0.48768115942028983,
       "tier": "中",
       "components": [
         {
@@ -1280,8 +1470,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
@@ -1382,12 +1572,12 @@
       "name": "iPhone 17 Pro Max",
       "product_line": "iPhone",
       "n_components": 23,
-      "mean_v": 0.3652173913043478,
+      "mean_v": 0.3579710144927536,
       "weakest": 1.0,
       "weakest_component": "audio_codec",
       "sp_count": 1,
       "sp_rate": 0.043478260869565216,
-      "product_vuln": 0.49130434782608695,
+      "product_vuln": 0.48768115942028983,
       "tier": "中",
       "components": [
         {
@@ -1456,8 +1646,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
@@ -1554,158 +1744,16 @@
       ]
     },
     {
-      "product_id": "airpods_5",
-      "name": "AirPods 5",
-      "product_line": "Audio",
-      "n_components": 8,
-      "mean_v": 0.34375,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.321875,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "wireless_charging",
-          "name": "无线充电模组",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "airpods_4",
-      "name": "AirPods 4",
-      "product_line": "Audio",
-      "n_components": 8,
-      "mean_v": 0.34375,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.321875,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "wireless_charging",
-          "name": "无线充电模组",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        }
-      ]
-    },
-    {
       "product_id": "watch_s12",
       "name": "Apple Watch Series 12",
       "product_line": "Wearable",
       "n_components": 12,
-      "mean_v": 0.3430555555555555,
+      "mean_v": 0.32916666666666666,
       "weakest": 0.5,
       "weakest_component": "sensor_bio",
       "sp_count": 0,
       "sp_rate": 0.0,
-      "product_vuln": 0.32152777777777775,
+      "product_vuln": 0.3145833333333333,
       "tier": "中",
       "components": [
         {
@@ -1788,8 +1836,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         }
       ]
@@ -1799,12 +1847,12 @@
       "name": "Apple Watch Ultra 4",
       "product_line": "Wearable",
       "n_components": 12,
-      "mean_v": 0.3430555555555555,
+      "mean_v": 0.32916666666666666,
       "weakest": 0.5,
       "weakest_component": "sensor_bio",
       "sp_count": 0,
       "sp_rate": 0.0,
-      "product_vuln": 0.32152777777777775,
+      "product_vuln": 0.3145833333333333,
       "tier": "中",
       "components": [
         {
@@ -1887,8 +1935,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         }
       ]
@@ -1898,12 +1946,12 @@
       "name": "Apple Watch Series 11",
       "product_line": "Wearable",
       "n_components": 12,
-      "mean_v": 0.3430555555555555,
+      "mean_v": 0.32916666666666666,
       "weakest": 0.5,
       "weakest_component": "sensor_bio",
       "sp_count": 0,
       "sp_rate": 0.0,
-      "product_vuln": 0.32152777777777775,
+      "product_vuln": 0.3145833333333333,
       "tier": "中",
       "components": [
         {
@@ -1986,8 +2034,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         }
       ]
@@ -1997,12 +2045,12 @@
       "name": "Apple Watch Series 10",
       "product_line": "Wearable",
       "n_components": 12,
-      "mean_v": 0.3430555555555555,
+      "mean_v": 0.32916666666666666,
       "weakest": 0.5,
       "weakest_component": "sensor_bio",
       "sp_count": 0,
       "sp_rate": 0.0,
-      "product_vuln": 0.32152777777777775,
+      "product_vuln": 0.3145833333333333,
       "tier": "中",
       "components": [
         {
@@ -2085,8 +2133,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         }
       ]
@@ -2096,12 +2144,12 @@
       "name": "Apple Watch Ultra 3",
       "product_line": "Wearable",
       "n_components": 12,
-      "mean_v": 0.3430555555555555,
+      "mean_v": 0.32916666666666666,
       "weakest": 0.5,
       "weakest_component": "sensor_bio",
       "sp_count": 0,
       "sp_rate": 0.0,
-      "product_vuln": 0.32152777777777775,
+      "product_vuln": 0.3145833333333333,
       "tier": "中",
       "components": [
         {
@@ -2184,183 +2232,20 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         }
       ]
     },
     {
-      "product_id": "airpods_pro3",
-      "name": "AirPods Pro 3",
-      "product_line": "Audio",
-      "n_components": 9,
-      "mean_v": 0.3333333333333333,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.31666666666666665,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "wireless_charging",
-          "name": "无线充电模组",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "uwb",
-          "name": "超宽带芯片",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "watch_se3",
-      "name": "Apple Watch SE (3rd)",
-      "product_line": "Wearable",
-      "n_components": 10,
-      "mean_v": 0.3283333333333333,
-      "weakest": 0.5,
-      "weakest_component": "wireless_charging",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.31416666666666665,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "wireless_charging",
-          "name": "无线充电模组",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "airpodsmax_2",
-      "name": "AirPods Max 2",
+      "product_id": "airpods_5",
+      "name": "AirPods 5",
       "product_line": "Audio",
       "n_components": 8,
       "mean_v": 0.32291666666666663,
       "weakest": 0.5,
-      "weakest_component": "connectivity",
+      "weakest_component": "wireless_charging",
       "sp_count": 0,
       "sp_rate": 0.0,
       "product_vuln": 0.3114583333333333,
@@ -2404,8 +2289,8 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
@@ -2416,2505 +2301,34 @@
           "single_point": false
         },
         {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
+          "component_id": "wireless_charging",
+          "name": "无线充电模组",
+          "vuln": 0.5,
+          "n_suppliers": 2,
           "single_point": false
         }
       ]
     },
     {
-      "product_id": "homepod_mini_2",
-      "name": "HomePod mini 2",
-      "product_line": "Home",
-      "n_components": 7,
-      "mean_v": 0.32142857142857145,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.3107142857142857,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "uwb",
-          "name": "超宽带芯片",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "homepod_2",
-      "name": "HomePod (2nd gen)",
-      "product_line": "Home",
-      "n_components": 7,
-      "mean_v": 0.32142857142857145,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.3107142857142857,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "uwb",
-          "name": "超宽带芯片",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "homepod_mini",
-      "name": "HomePod mini",
-      "product_line": "Home",
-      "n_components": 7,
-      "mean_v": 0.32142857142857145,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.3107142857142857,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "uwb",
-          "name": "超宽带芯片",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "macbook_neo",
-      "name": "MacBook Neo",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mba_13_m5",
-      "name": "MacBook Air 13\" (M5)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mba_15_m5",
-      "name": "MacBook Air 15\" (M5)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mbp_14_m5",
-      "name": "MacBook Pro 14\" (M5)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mbp_16_m5",
-      "name": "MacBook Pro 16\" (M5)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "imac_24_m6",
-      "name": "iMac 24\" (M6)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mbp_14_m6",
-      "name": "MacBook Pro 14\" (M6)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mbp_proled_xdr",
-      "name": "MacBook Pro (PROLED XDR 显示屏)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "imac_24_m4",
-      "name": "iMac 24\" (M4)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "macmini_2026",
-      "name": "Mac mini (2026)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "macstudio_2026",
-      "name": "Mac Studio (2026)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mba_13_m4",
-      "name": "MacBook Air 13\" (M4)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mba_15_m4",
-      "name": "MacBook Air 15\" (M4)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mbp_14_m4",
-      "name": "MacBook Pro 14\" (M4)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "mbp_16_m4",
-      "name": "MacBook Pro 16\" (M4)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "macmini_m4",
-      "name": "Mac mini (M4)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "macstudio_m4",
-      "name": "Mac Studio (M4 Max)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "macpro_m2u",
-      "name": "Mac Pro (M2 Ultra)",
-      "product_line": "Mac",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "connectivity",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "battery",
-          "name": "电池与电源系统",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "substrate",
-          "name": "ABF 封装载板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "osat",
-          "name": "先进封装与测试",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "airpodsmax_usbc",
-      "name": "AirPods Max (USB-C)",
+      "product_id": "airpods_4",
+      "name": "AirPods 4",
       "product_line": "Audio",
-      "n_components": 5,
-      "mean_v": 0.31666666666666665,
+      "n_components": 8,
+      "mean_v": 0.32291666666666663,
       "weakest": 0.5,
-      "weakest_component": "connectivity",
+      "weakest_component": "wireless_charging",
       "sp_count": 0,
       "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
+      "product_vuln": 0.3114583333333333,
       "tier": "中",
       "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
         {
           "component_id": "speaker",
           "name": "扬声器模组",
@@ -4923,10 +2337,10 @@
           "single_point": false
         },
         {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
@@ -4946,91 +2360,6 @@
         {
           "component_id": "connectivity",
           "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "homeview_desktop",
-      "name": "Apple HomeView (桌面版)",
-      "product_line": "Home",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "optical_filter",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "cis",
-          "name": "摄像头图像传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "lens",
-          "name": "镜头",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "optical_filter",
-          "name": "光学滤光片与棱镜",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
           "vuln": 0.3333333333333333,
           "n_suppliers": 3,
           "single_point": false
@@ -5043,180 +2372,25 @@
           "single_point": false
         },
         {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
+          "component_id": "wireless_charging",
+          "name": "无线充电模组",
+          "vuln": 0.5,
+          "n_suppliers": 2,
           "single_point": false
         }
       ]
     },
     {
-      "product_id": "homeview_wall",
-      "name": "Apple HomeView (壁挂版)",
-      "product_line": "Home",
-      "n_components": 16,
-      "mean_v": 0.31666666666666665,
-      "weakest": 0.5,
-      "weakest_component": "optical_filter",
-      "sp_count": 0,
-      "sp_rate": 0.0,
-      "product_vuln": 0.30833333333333335,
-      "tier": "中",
-      "components": [
-        {
-          "component_id": "soc",
-          "name": "Apple 自研 SoC 芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "display_panel",
-          "name": "显示面板",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "cover_glass",
-          "name": "盖板玻璃",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "cis",
-          "name": "摄像头图像传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "lens",
-          "name": "镜头",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "optical_filter",
-          "name": "光学滤光片与棱镜",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
-          "single_point": false
-        },
-        {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
-          "single_point": false
-        },
-        {
-          "component_id": "pmic",
-          "name": "电源管理芯片",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "enclosure",
-          "name": "中框与结构件",
-          "vuln": 0.16666666666666666,
-          "n_suppliers": 6,
-          "single_point": false
-        },
-        {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
-          "vuln": 0.25,
-          "n_suppliers": 4,
-          "single_point": false
-        },
-        {
-          "component_id": "speaker",
-          "name": "扬声器模组",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "mic",
-          "name": "MEMS 麦克风",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        },
-        {
-          "component_id": "sensor_motion",
-          "name": "运动与环境传感器",
-          "vuln": 0.3333333333333333,
-          "n_suppliers": 3,
-          "single_point": false
-        }
-      ]
-    },
-    {
-      "product_id": "appletv_4k_4",
-      "name": "Apple TV 4K (第 4 代)",
-      "product_line": "Home",
+      "product_id": "airpods_pro3",
+      "name": "AirPods Pro 3",
+      "product_line": "Audio",
       "n_components": 9,
-      "mean_v": 0.30925925925925923,
+      "mean_v": 0.31481481481481477,
       "weakest": 0.5,
-      "weakest_component": "connectivity",
+      "weakest_component": "wireless_charging",
       "sp_count": 0,
       "sp_rate": 0.0,
-      "product_vuln": 0.3046296296296296,
+      "product_vuln": 0.30740740740740735,
       "tier": "中",
       "components": [
         {
@@ -5227,29 +2401,36 @@
           "single_point": false
         },
         {
-          "component_id": "dram",
-          "name": "DRAM 运行内存",
+          "component_id": "speaker",
+          "name": "扬声器模组",
           "vuln": 0.3333333333333333,
           "n_suppliers": 3,
           "single_point": false
         },
         {
-          "component_id": "nand",
-          "name": "NAND 闪存",
-          "vuln": 0.2,
-          "n_suppliers": 5,
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
           "single_point": false
         },
         {
-          "component_id": "connectivity",
-          "name": "无线连接芯片",
-          "vuln": 0.5,
-          "n_suppliers": 2,
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
           "single_point": false
         },
         {
           "component_id": "pmic",
           "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
           "vuln": 0.3333333333333333,
           "n_suppliers": 3,
           "single_point": false
@@ -5262,22 +2443,100 @@
           "single_point": false
         },
         {
-          "component_id": "fpc",
-          "name": "柔性印刷电路板",
+          "component_id": "wireless_charging",
+          "name": "无线充电模组",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "uwb",
+          "name": "超宽带芯片",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "watch_se3",
+      "name": "Apple Watch SE (3rd)",
+      "product_line": "Wearable",
+      "n_components": 10,
+      "mean_v": 0.31166666666666665,
+      "weakest": 0.5,
+      "weakest_component": "wireless_charging",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.3058333333333333,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
           "vuln": 0.3333333333333333,
           "n_suppliers": 3,
           "single_point": false
         },
         {
-          "component_id": "pcb",
-          "name": "刚性 PCB / 载板",
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
           "vuln": 0.25,
           "n_suppliers": 4,
           "single_point": false
         },
         {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
           "component_id": "mic",
           "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "wireless_charging",
+          "name": "无线充电模组",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
           "vuln": 0.3333333333333333,
           "n_suppliers": 3,
           "single_point": false
@@ -6451,6 +3710,2419 @@
       ]
     },
     {
+      "product_id": "macbook_neo",
+      "name": "MacBook Neo",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mba_13_m5",
+      "name": "MacBook Air 13\" (M5)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mba_15_m5",
+      "name": "MacBook Air 15\" (M5)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mbp_14_m5",
+      "name": "MacBook Pro 14\" (M5)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mbp_16_m5",
+      "name": "MacBook Pro 16\" (M5)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "imac_24_m6",
+      "name": "iMac 24\" (M6)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mbp_14_m6",
+      "name": "MacBook Pro 14\" (M6)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "imac_24_m4",
+      "name": "iMac 24\" (M4)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "macmini_2026",
+      "name": "Mac mini (2026)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "macstudio_2026",
+      "name": "Mac Studio (2026)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mba_13_m4",
+      "name": "MacBook Air 13\" (M4)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mba_15_m4",
+      "name": "MacBook Air 15\" (M4)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mbp_14_m4",
+      "name": "MacBook Pro 14\" (M4)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "mbp_16_m4",
+      "name": "MacBook Pro 16\" (M4)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "macmini_m4",
+      "name": "Mac mini (M4)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "macstudio_m4",
+      "name": "Mac Studio (M4 Max)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "macpro_m2u",
+      "name": "Mac Pro (M2 Ultra)",
+      "product_line": "Mac",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "osat",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "substrate",
+          "name": "ABF 封装载板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "osat",
+          "name": "先进封装与测试",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "homeview_desktop",
+      "name": "Apple HomeView (桌面版)",
+      "product_line": "Home",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "optical_filter",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "cis",
+          "name": "摄像头图像传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "lens",
+          "name": "镜头",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "optical_filter",
+          "name": "光学滤光片与棱镜",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "homeview_wall",
+      "name": "Apple HomeView (壁挂版)",
+      "product_line": "Home",
+      "n_components": 16,
+      "mean_v": 0.30624999999999997,
+      "weakest": 0.5,
+      "weakest_component": "optical_filter",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.303125,
+      "tier": "中",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "display_panel",
+          "name": "显示面板",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "cover_glass",
+          "name": "盖板玻璃",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "cis",
+          "name": "摄像头图像传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "lens",
+          "name": "镜头",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "optical_filter",
+          "name": "光学滤光片与棱镜",
+          "vuln": 0.5,
+          "n_suppliers": 2,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
       "product_id": "visionpro_m2",
       "name": "Apple Vision Pro (M2+R1)",
       "product_line": "Spatial",
@@ -6705,6 +6377,347 @@
       ]
     },
     {
+      "product_id": "airpodsmax_2",
+      "name": "AirPods Max 2",
+      "product_line": "Audio",
+      "n_components": 8,
+      "mean_v": 0.3020833333333333,
+      "weakest": 0.3333333333333333,
+      "weakest_component": "soc",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.25104166666666666,
+      "tier": "低",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "sensor_motion",
+          "name": "运动与环境传感器",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "homepod_mini_2",
+      "name": "HomePod mini 2",
+      "product_line": "Home",
+      "n_components": 7,
+      "mean_v": 0.29761904761904756,
+      "weakest": 0.3333333333333333,
+      "weakest_component": "soc",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.24880952380952376,
+      "tier": "低",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "uwb",
+          "name": "超宽带芯片",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "homepod_2",
+      "name": "HomePod (2nd gen)",
+      "product_line": "Home",
+      "n_components": 7,
+      "mean_v": 0.29761904761904756,
+      "weakest": 0.3333333333333333,
+      "weakest_component": "soc",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.24880952380952376,
+      "tier": "低",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "uwb",
+          "name": "超宽带芯片",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "homepod_mini",
+      "name": "HomePod mini",
+      "product_line": "Home",
+      "n_components": 7,
+      "mean_v": 0.29761904761904756,
+      "weakest": 0.3333333333333333,
+      "weakest_component": "soc",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.24880952380952376,
+      "tier": "低",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "uwb",
+          "name": "超宽带芯片",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        }
+      ]
+    },
+    {
+      "product_id": "appletv_4k_4",
+      "name": "Apple TV 4K (第 4 代)",
+      "product_line": "Home",
+      "n_components": 9,
+      "mean_v": 0.29074074074074074,
+      "weakest": 0.3333333333333333,
+      "weakest_component": "soc",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.24537037037037035,
+      "tier": "低",
+      "components": [
+        {
+          "component_id": "soc",
+          "name": "Apple 自研 SoC 芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "dram",
+          "name": "DRAM 运行内存",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "nand",
+          "name": "NAND 闪存",
+          "vuln": 0.2,
+          "n_suppliers": 5,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "fpc",
+          "name": "柔性印刷电路板",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "pcb",
+          "name": "刚性 PCB / 载板",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "mic",
+          "name": "MEMS 麦克风",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
+    },
+    {
       "product_id": "studiodisplay_2026",
       "name": "Studio Display (2026)",
       "product_line": "Mac",
@@ -6873,6 +6886,56 @@
           "single_point": false
         }
       ]
+    },
+    {
+      "product_id": "airpodsmax_usbc",
+      "name": "AirPods Max (USB-C)",
+      "product_line": "Audio",
+      "n_components": 5,
+      "mean_v": 0.2833333333333333,
+      "weakest": 0.3333333333333333,
+      "weakest_component": "speaker",
+      "sp_count": 0,
+      "sp_rate": 0.0,
+      "product_vuln": 0.24166666666666664,
+      "tier": "低",
+      "components": [
+        {
+          "component_id": "speaker",
+          "name": "扬声器模组",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "enclosure",
+          "name": "中框与结构件",
+          "vuln": 0.16666666666666666,
+          "n_suppliers": 6,
+          "single_point": false
+        },
+        {
+          "component_id": "battery",
+          "name": "电池与电源系统",
+          "vuln": 0.25,
+          "n_suppliers": 4,
+          "single_point": false
+        },
+        {
+          "component_id": "pmic",
+          "name": "电源管理芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        },
+        {
+          "component_id": "connectivity",
+          "name": "无线连接芯片",
+          "vuln": 0.3333333333333333,
+          "n_suppliers": 3,
+          "single_point": false
+        }
+      ]
     }
   ],
   "components": [
@@ -6909,6 +6972,86 @@
       ]
     },
     {
+      "component_id": "titanium_material",
+      "name": "钛金属材料",
+      "category": "Material",
+      "n_suppliers": 1,
+      "vuln": 1.0,
+      "single_point": true,
+      "missing_data": false,
+      "suppliers": [
+        "perryman"
+      ],
+      "distinct_countries": 1,
+      "countries": [
+        "USA"
+      ]
+    },
+    {
+      "component_id": "variable_aperture",
+      "name": "可变光圈组件与薄膜",
+      "category": "Optics/Camera",
+      "n_suppliers": 1,
+      "vuln": 1.0,
+      "single_point": true,
+      "missing_data": false,
+      "suppliers": [
+        "qnity"
+      ],
+      "distinct_countries": 1,
+      "countries": [
+        "USA"
+      ]
+    },
+    {
+      "component_id": "vcsel",
+      "name": "VCSEL 激光器",
+      "category": "Optics/Camera",
+      "n_suppliers": 1,
+      "vuln": 1.0,
+      "single_point": true,
+      "missing_data": false,
+      "suppliers": [
+        "coherent"
+      ],
+      "distinct_countries": 1,
+      "countries": [
+        "USA"
+      ]
+    },
+    {
+      "component_id": "nfc_controller",
+      "name": "NFC 控制器",
+      "category": "Connectivity",
+      "n_suppliers": 1,
+      "vuln": 1.0,
+      "single_point": true,
+      "missing_data": false,
+      "suppliers": [
+        "nxp"
+      ],
+      "distinct_countries": 1,
+      "countries": [
+        "Netherlands"
+      ]
+    },
+    {
+      "component_id": "tandem_oled",
+      "name": "双层串联 OLED 面板",
+      "category": "Display",
+      "n_suppliers": 1,
+      "vuln": 1.0,
+      "single_point": true,
+      "missing_data": false,
+      "suppliers": [
+        "sdc"
+      ],
+      "distinct_countries": 1,
+      "countries": [
+        "South Korea"
+      ]
+    },
+    {
       "component_id": "ois",
       "name": "光学防抖执行器",
       "category": "Optics/Camera",
@@ -6934,24 +7077,7 @@
       "single_point": false,
       "missing_data": false,
       "suppliers": [
-        "qualcomm",
-        "apple"
-      ],
-      "distinct_countries": 1,
-      "countries": [
-        "USA"
-      ]
-    },
-    {
-      "component_id": "connectivity",
-      "name": "无线连接芯片",
-      "category": "Connectivity",
-      "n_suppliers": 2,
-      "vuln": 0.5,
-      "single_point": false,
-      "missing_data": false,
-      "suppliers": [
-        "broadcom",
+        "apple",
         "qualcomm"
       ],
       "distinct_countries": 1,
@@ -7179,6 +7305,24 @@
       ]
     },
     {
+      "component_id": "connectivity",
+      "name": "无线连接芯片",
+      "category": "Connectivity",
+      "n_suppliers": 3,
+      "vuln": 0.3333333333333333,
+      "single_point": false,
+      "missing_data": false,
+      "suppliers": [
+        "apple",
+        "broadcom",
+        "qualcomm"
+      ],
+      "distinct_countries": 1,
+      "countries": [
+        "USA"
+      ]
+    },
+    {
       "component_id": "pmic",
       "name": "电源管理芯片",
       "category": "Semiconductor",
@@ -7373,6 +7517,25 @@
         "Japan",
         "Switzerland/France",
         "Taiwan/China",
+        "USA"
+      ]
+    },
+    {
+      "component_id": "rf_frontend",
+      "name": "射频前端模块",
+      "category": "Connectivity",
+      "n_suppliers": 4,
+      "vuln": 0.25,
+      "single_point": false,
+      "missing_data": false,
+      "suppliers": [
+        "broadcom",
+        "skyworks",
+        "qorvo",
+        "qualcomm"
+      ],
+      "distinct_countries": 1,
+      "countries": [
         "USA"
       ]
     },

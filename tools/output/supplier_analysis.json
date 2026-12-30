@@ -994,7 +994,7 @@
           "EV/EBITDA 8.3 × vs 同业中位 18.8 × (比值 0.44)"
         ],
         "peer_group": "Assembly",
-        "peer_count": 6,
+        "peer_count": 7,
         "fallback": false
       },
       "trend": "iPhone组装基本盘 向EV(裕隆/MIH)与AI服务器(GB200机柜)转型",
@@ -1027,7 +1027,7 @@
           "EV/EBITDA 18.8 × vs 同业中位 8.3 × (比值 2.27)"
         ],
         "peer_group": "Assembly",
-        "peer_count": 6,
+        "peer_count": 7,
         "fallback": false
       },
       "trend": "苹果链新星 AirPods/Apple Watch/iPhone/Vision Pro组装与连接器份额提升 2026年7月H股IPO",
@@ -2022,6 +2022,216 @@
           "非公开上市或缺少估值倍数，仅作定性判断。"
         ],
         "peer_group": "OSAT/SiP",
+        "peer_count": 0
+      },
+      "trend": "",
+      "recent": "",
+      "source": ""
+    },
+    {
+      "id": "perryman",
+      "name": "Perryman Company",
+      "short_name": "Perryman / 佩里曼",
+      "ticker": "",
+      "category": "Material/Titanium",
+      "peer_group": "Material/Titanium",
+      "as_of": "",
+      "market_cap_usd_b": null,
+      "revenue_ttm_usd_b": null,
+      "net_income_ttm_usd_b": null,
+      "gross_margin_pct": null,
+      "net_margin_pct": null,
+      "roe_pct": null,
+      "pe": null,
+      "pb": null,
+      "ev_ebitda": null,
+      "valuation": {
+        "verdict": "定性（未上市/无倍数）",
+        "score": null,
+        "detail": [
+          "非公开上市或缺少估值倍数，仅作定性判断。"
+        ],
+        "peer_group": "Material/Titanium",
+        "peer_count": 0
+      },
+      "trend": "",
+      "recent": "",
+      "source": ""
+    },
+    {
+      "id": "qnity",
+      "name": "Qnity Electronics",
+      "short_name": "Qnity",
+      "ticker": "",
+      "category": "Material/Film",
+      "peer_group": "Material/Film",
+      "as_of": "",
+      "market_cap_usd_b": null,
+      "revenue_ttm_usd_b": null,
+      "net_income_ttm_usd_b": null,
+      "gross_margin_pct": null,
+      "net_margin_pct": null,
+      "roe_pct": null,
+      "pe": null,
+      "pb": null,
+      "ev_ebitda": null,
+      "valuation": {
+        "verdict": "定性（未上市/无倍数）",
+        "score": null,
+        "detail": [
+          "非公开上市或缺少估值倍数，仅作定性判断。"
+        ],
+        "peer_group": "Material/Film",
+        "peer_count": 0
+      },
+      "trend": "",
+      "recent": "",
+      "source": ""
+    },
+    {
+      "id": "coherent",
+      "name": "相干公司",
+      "short_name": "Coherent / 相干",
+      "ticker": "",
+      "category": "Laser/Optical",
+      "peer_group": "Laser/Optical",
+      "as_of": "",
+      "market_cap_usd_b": null,
+      "revenue_ttm_usd_b": null,
+      "net_income_ttm_usd_b": null,
+      "gross_margin_pct": null,
+      "net_margin_pct": null,
+      "roe_pct": null,
+      "pe": null,
+      "pb": null,
+      "ev_ebitda": null,
+      "valuation": {
+        "verdict": "定性（未上市/无倍数）",
+        "score": null,
+        "detail": [
+          "非公开上市或缺少估值倍数，仅作定性判断。"
+        ],
+        "peer_group": "Laser/Optical",
+        "peer_count": 0
+      },
+      "trend": "",
+      "recent": "",
+      "source": ""
+    },
+    {
+      "id": "skyworks",
+      "name": "思佳讯解决方案公司",
+      "short_name": "Skyworks / 思佳讯",
+      "ticker": "",
+      "category": "Semiconductor/RF",
+      "peer_group": "Semiconductor/RF",
+      "as_of": "",
+      "market_cap_usd_b": null,
+      "revenue_ttm_usd_b": null,
+      "net_income_ttm_usd_b": null,
+      "gross_margin_pct": null,
+      "net_margin_pct": null,
+      "roe_pct": null,
+      "pe": null,
+      "pb": null,
+      "ev_ebitda": null,
+      "valuation": {
+        "verdict": "定性（未上市/无倍数）",
+        "score": null,
+        "detail": [
+          "非公开上市或缺少估值倍数，仅作定性判断。"
+        ],
+        "peer_group": "Semiconductor/RF",
+        "peer_count": 0
+      },
+      "trend": "",
+      "recent": "",
+      "source": ""
+    },
+    {
+      "id": "qorvo",
+      "name": "科沃公司",
+      "short_name": "Qorvo / 科沃",
+      "ticker": "",
+      "category": "Semiconductor/RF",
+      "peer_group": "Semiconductor/RF",
+      "as_of": "",
+      "market_cap_usd_b": null,
+      "revenue_ttm_usd_b": null,
+      "net_income_ttm_usd_b": null,
+      "gross_margin_pct": null,
+      "net_margin_pct": null,
+      "roe_pct": null,
+      "pe": null,
+      "pb": null,
+      "ev_ebitda": null,
+      "valuation": {
+        "verdict": "定性（未上市/无倍数）",
+        "score": null,
+        "detail": [
+          "非公开上市或缺少估值倍数，仅作定性判断。"
+        ],
+        "peer_group": "Semiconductor/RF",
+        "peer_count": 0
+      },
+      "trend": "",
+      "recent": "",
+      "source": ""
+    },
+    {
+      "id": "nxp",
+      "name": "恩智浦半导体公司",
+      "short_name": "NXP / 恩智浦",
+      "ticker": "",
+      "category": "Semiconductor",
+      "peer_group": "Semiconductor",
+      "as_of": "",
+      "market_cap_usd_b": null,
+      "revenue_ttm_usd_b": null,
+      "net_income_ttm_usd_b": null,
+      "gross_margin_pct": null,
+      "net_margin_pct": null,
+      "roe_pct": null,
+      "pe": null,
+      "pb": null,
+      "ev_ebitda": null,
+      "valuation": {
+        "verdict": "定性（未上市/无倍数）",
+        "score": null,
+        "detail": [
+          "非公开上市或缺少估值倍数，仅作定性判断。"
+        ],
+        "peer_group": "Semiconductor",
+        "peer_count": 0
+      },
+      "trend": "",
+      "recent": "",
+      "source": ""
+    },
+    {
+      "id": "tata",
+      "name": "塔塔电子私人有限公司",
+      "short_name": "Tata / 塔塔电子",
+      "ticker": "",
+      "category": "Assembly",
+      "peer_group": "Assembly",
+      "as_of": "",
+      "market_cap_usd_b": null,
+      "revenue_ttm_usd_b": null,
+      "net_income_ttm_usd_b": null,
+      "gross_margin_pct": null,
+      "net_margin_pct": null,
+      "roe_pct": null,
+      "pe": null,
+      "pb": null,
+      "ev_ebitda": null,
+      "valuation": {
+        "verdict": "定性（未上市/无倍数）",
+        "score": null,
+        "detail": [
+          "非公开上市或缺少估值倍数，仅作定性判断。"
+        ],
+        "peer_group": "Assembly",
         "peer_count": 0
       },
       "trend": "",

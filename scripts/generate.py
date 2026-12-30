@@ -108,6 +108,37 @@ SOURCES = {
    "publisher": "中国经济网 / 《财经》 / 格隆汇",
    "url": "https://www.jingjiribao.cn/static/detail.jsp?id=689936",
    "kind": "analyst"},
+ # ---- 2026-12 供应链更新新增来源（官方一手 / 拆解实证 / 面板研究）----
+ "apple_amp_2026": {
+   "title": "Apple Newsroom — Apple announces new American Manufacturing Program partners for iPhone Duo and iPhone 18 Pro（2026-10-20）",
+   "publisher": "Apple Inc.",
+   "url": "https://www.apple.com/newsroom/2026/10/apple-announces-american-manufacturing-program-partners-for-latest-iphone-lineup/",
+   "kind": "official"},
+ "apple_houston_2026": {
+   "title": "Apple Newsroom — Apple begins Mac mini final assembly in Houston（2026-12-15）",
+   "publisher": "Apple Inc.",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston",
+   "kind": "official"},
+ "techinsights_18pro": {
+   "title": "TechInsights — iPhone 18 Pro Max (A3473) 初步拆解芯片清单（2026-09，经新浪财经/SuppliersMap 交叉核对）",
+   "publisher": "TechInsights（拆解）/ 新浪财经·云核变量 / SuppliersMap",
+   "url": "https://finance.sina.cn/cj/2026-09-20/detail-inisnnkv2493482.d.html",
+   "kind": "analyst"},
+ "trendforce_oled_2026": {
+   "title": "TrendForce 集邦咨询 — MacBook Pro 新机入局，预估 2027 年全球 OLED 笔记本出货年增逾 40%（2026-10-29）",
+   "publisher": "TrendForce 集邦咨询",
+   "url": "https://www.trendforce.cn/presscenter/news/20261029-13288.html",
+   "kind": "analyst"},
+ "oled_info_2026": {
+   "title": "OLED-Info — Apple launches its 2026 iPad Mini tablet, with an 8.5\" AMOLED display（2026-10）",
+   "publisher": "OLED-Info",
+   "url": "https://www.oled-info.com/apple-launches-its-2026-ipad-mini-tablet-85-amoled-display",
+   "kind": "analyst"},
+ "etnews_oled_2026": {
+   "title": "财联社援引 ETNews — 三星显示和 LG 显示启动下半年苹果 OLED 面板量产（2026-06）",
+   "publisher": "财联社 / ETNews",
+   "url": "https://www.cls.cn/detail/2406717",
+   "kind": "media"},
 }
 # ---------------------------------------------------------------------------
 # 生产基地来源注册表（BASE_SOURCES） —— 产品线×生产基地关系溯源
@@ -213,6 +244,16 @@ BASE_SOURCES = {
    "publisher": "经济日报 / 中国经济网",
    "url": "https://www.jingjiribao.cn/static/detail.jsp?id=689936",
    "kind": "state"},
+ "base_apple_houston": {
+   "title": "Apple Newsroom — Apple begins Mac mini final assembly in Houston（2026-12-15，官方已出货）",
+   "publisher": "Apple Inc.",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston",
+   "kind": "official"},
+ "base_india_2026": {
+   "title": "India Today / Economic Times — iPhone 18 Pro is made in India, Apple shipping globally including US on charter planes（2026-09-17；Foxconn 与 Tata 两厂）",
+   "publisher": "India Today / The Economic Times（援引 Counterpoint、Gartner）",
+   "url": "https://www.indiatoday.in/technology/news/story/iphone-18-pro-is-made-in-india-apple-shipping-globally-including-us-on-charter-planes-2996578-2026-09-17",
+   "kind": "media"},
 }
 # 组件 -> 该组件供应商关系的默认来源集合（每条 SUPPLIED_BY 边继承所属组件的来源）
 COMP_SOURCE = {
@@ -248,6 +289,13 @@ COMP_SOURCE = {
  "utg":             ["cn_ir", "apple_specs"],
  "hinge":           ["apple_specs", "cn_ir", "cinno"],
  "esim_module":     ["ifixit", "techinsights"],
+ # ---- 2026-12 新增零部件（官方 AMP 公告 / 拆解实证 / 面板研究）----
+ "titanium_material": ["apple_amp_2026"],
+ "variable_aperture": ["apple_amp_2026"],
+ "vcsel":             ["apple_amp_2026"],
+ "rf_frontend":       ["techinsights_18pro", "apple_amp_2026"],
+ "nfc_controller":    ["techinsights_18pro"],
+ "tandem_oled":       ["trendforce_oled_2026", "apple_specs"],
 }
 # 关系级别默认来源集合
 SRC_ASSEMBLY = ["apple_supplier_list", "nikkei"]      # 代工关系
@@ -334,6 +382,16 @@ SUPPLIERS = {
  "jingyan_tech":  {"name": "江苏精研科技股份有限公司",  "english_name": "Jiangsu Gian Technology Co., Ltd.",                    "short_name": "Gian / 精研科技",     "country": "China",         "region": "East Asia",     "category": "Mech/MIM",         "tier": 2},
  "changxin_tech": {"name": "芜湖长信科技股份有限公司",  "english_name": "Wuhu Token Technology Co., Ltd.",                      "short_name": "Token / 长信科技",    "country": "China",         "region": "East Asia",     "category": "Glass",            "tier": 2},
  "usi":           {"name": "环旭电子股份有限公司",      "english_name": "Universal Scientific Industrial (Shanghai) Co., Ltd.",  "short_name": "USI / 环旭电子",      "country": "Taiwan/China",  "region": "East Asia",     "category": "OSAT/SiP",         "tier": 1},
+ # ---- 2026-12 供应链更新新增供应商 ----
+ # 前 3 家来自 Apple 官方 2026-10-20 AMP 新闻稿；中 3 家来自 TechInsights iPhone 18 Pro Max 拆解；
+ # tata 来自 Economic Times / India Today 等多源一致的印度 iPhone 18 Pro 组装报道。
+ "perryman":      {"name": "Perryman Company",           "english_name": "Perryman Company",                               "short_name": "Perryman / 佩里曼",  "country": "USA",           "region": "North America", "category": "Material/Titanium", "tier": 1},
+ "qnity":         {"name": "Qnity Electronics",          "english_name": "Qnity Electronics, Inc.",                        "short_name": "Qnity",               "country": "USA",           "region": "North America", "category": "Material/Film",     "tier": 1},
+ "coherent":      {"name": "相干公司",                    "english_name": "Coherent Corp.",                                 "short_name": "Coherent / 相干",   "country": "USA",           "region": "North America", "category": "Laser/Optical",     "tier": 1},
+ "skyworks":      {"name": "思佳讯解决方案公司",          "english_name": "Skyworks Solutions, Inc.",                       "short_name": "Skyworks / 思佳讯", "country": "USA",           "region": "North America", "category": "Semiconductor/RF",  "tier": 1},
+ "qorvo":         {"name": "科沃公司",                    "english_name": "Qorvo, Inc.",                                    "short_name": "Qorvo / 科沃",     "country": "USA",           "region": "North America", "category": "Semiconductor/RF",  "tier": 1},
+ "nxp":           {"name": "恩智浦半导体公司",            "english_name": "NXP Semiconductors N.V.",                        "short_name": "NXP / 恩智浦",     "country": "Netherlands",   "region": "Europe",        "category": "Semiconductor",     "tier": 2},
+ "tata":          {"name": "塔塔电子私人有限公司",        "english_name": "Tata Electronics Pvt. Ltd.",                     "short_name": "Tata / 塔塔电子",  "country": "India",         "region": "South Asia",    "category": "Assembly",          "tier": 1},
 }
 
 # ---------------------------------------------------------------------------
@@ -373,28 +431,35 @@ COMPONENTS = {
  "utg":             {"name": "超薄柔性玻璃(UTG)",     "english_name": "Ultra-Thin Glass (UTG)",  "category": "Display",         "subcategory": "UTG / CPI 膜 / 屏幕支撑板"},
  "hinge":           {"name": "折叠铰链模组",          "english_name": "Foldable Hinge Module",   "category": "Mechanical",      "subcategory": "铰链模组 / 主轴 / MIM 结构件"},
  "esim_module":     {"name": "eSIM 模组(SiP 封装)",   "english_name": "eSIM Module (SiP)",       "category": "Semiconductor",   "subcategory": "eSIM SiP 模组"},
+ # ---- 2026-12 新增零部件（官方规格 / AMP 公告 / TechInsights 拆解 / TrendForce 面板研究）----
+ "titanium_material": {"name": "钛金属材料",           "english_name": "Titanium Material",       "category": "Material",        "subcategory": "Grade 5 钛（≥80% 回收成分），用于 iPhone Duo 外壳"},
+ "variable_aperture": {"name": "可变光圈组件与薄膜",    "english_name": "Variable Aperture Film",  "category": "Optics/Camera",   "subcategory": "48MP Fusion Main 可变光圈先进薄膜/光圈叶片"},
+ "vcsel":           {"name": "VCSEL 激光器",           "english_name": "VCSEL Laser",             "category": "Optics/Camera",   "subcategory": "垂直腔面发射激光，Face ID / 灵动岛"},
+ "rf_frontend":     {"name": "射频前端模块",            "english_name": "RF Front-End Module",     "category": "Connectivity",    "subcategory": "FEM 功率放大/滤波/切换，含毫米波前端"},
+ "nfc_controller":  {"name": "NFC 控制器",             "english_name": "NFC Controller",          "category": "Connectivity",    "subcategory": "近场通信控制芯片"},
+ "tandem_oled":     {"name": "双层串联 OLED 面板",      "english_name": "Tandem OLED Panel",       "category": "Display",         "subcategory": "PROLED XDR，氧化物 TFT + 双层串联发光 + 面板内嵌触控"},
 }
 
 # component id -> list of (supplier_id, share_or_None, note)
 COMP_SUP = {
- "soc":            [("tsmc", 100, "3nm N3E/N3P 独家代工；旧款 A16 在台积电亚利桑那厂"), ("arm", None, "CPU 架构 IP 授权"), ("apple", None, "自研芯片设计")],
- "display_panel":  [("sdc", None, "OLED/LTPO/Micro-OLED 面板"), ("lgd", None, "OLED/AMOLED/Mini-LED 面板"), ("boe", None, "OLED/LCD 面板(MacBook Air 51%)"), ("sharp", None, "Mini-LED(MacBook Pro)"), ("sony", None, "Micro-OLED 内屏(Vision Pro)")],
- "cover_glass":    [("corning", None, "Ceramic Shield 玻璃基材"), ("lens_tech", None, "3D 玻璃盖板/金属中框"), ("berne", None, "玻璃盖板")],
+ "soc":            [("tsmc", 100, "A20 Pro 2nm N2 + WMCM 先进封装（2026-09 首发）；M6 亦为 2nm；3nm N3E/N3P 代工 A19/M5 系列；亚利桑那厂 2026 年为 Apple 生产超 1 亿颗芯片（Apple 官方 2026-10-20）"), ("arm", None, "CPU 架构 IP 授权"), ("apple", None, "自研芯片设计")],
+ "display_panel":  [("sdc", None, "OLED/LTPO/Micro-OLED 面板；2026 独家供应 iPad mini (A20 Pro) 8.5\" OLED（OLED-Info / 财联社 / ETNews 多源一致）与折叠 iPhone 内屏"), ("lgd", None, "OLED/AMOLED/Mini-LED 面板；据 ETNews/财联社 2026 独家供应 Apple Watch Series 12 OLED（媒体口径，约 3400 万片）"), ("boe", None, "OLED/LCD 面板(MacBook Air 51%)；2026 下半年未进入苹果主要 OLED 新机名单，2026-12 韩媒报道其获 2027 上半年 11\" iPad Air OLED 认证（尚未发布，未入图）"), ("sharp", None, "Mini-LED(MacBook Pro)"), ("sony", None, "Micro-OLED 内屏(Vision Pro)")],
+ "cover_glass":    [("corning", None, "Ceramic Shield 玻璃基材；Apple 官方 2026-10-20 确认肯塔基 Harrodsburg 工厂到 2026 年底前生产全球销售的全部 iPhone（含 iPhone Duo）与 Apple Watch 盖板玻璃"), ("lens_tech", None, "3D 玻璃盖板/金属中框"), ("berne", None, "玻璃盖板")],
  "cis":            [("sony", None, "CMOS 图像传感器(独占高端)"), ("samsung_elec", None, "未来替代供应商"), ("viseira", None, "CIS 后段彩色滤光膜(CF)与晶圆级制程（台积电子公司，承接 Sony iPhone CIS 后段）")],
  "lens":           [("largan", None, "手机镜头"), ("genius", None, "镜头/Pancake 光学(Vision Pro)"), ("sunny", None, "镜头"), ("zhaowei", None, "Vision Pro 瞳距(IPD)调节模组独家供应商（微型驱动/齿轮箱，移动光学组件）")],
  "ois":            [("alps", None, "OIS/VCM 执行器"), ("mitsumi", None, "OIS/VCM 执行器")],
  "dram":           [("samsung_elec", None, "DRAM 第一大供应商(~60-70%)"), ("skhynix", None, "DRAM"), ("micron", None, "DRAM")],
  "nand":           [("samsung_elec", None, "NAND"), ("skhynix", None, "NAND"), ("kioxia", None, "NAND(~35%)"), ("wdc", None, "NAND/SanDisk"), ("micron", None, "NAND")],
- "modem":          [("qualcomm", None, "5G 基带(当前主力)"), ("apple", None, "C1 自研基带(过渡中)")],
- "connectivity":   [("broadcom", None, "Wi-Fi/蓝牙/射频"), ("qualcomm", None, "射频前端")],
+ "modem":          [("apple", None, "C1/C1X/C2 自研基带：C2 用于 iPhone 18 Pro、iPhone Duo 及非美版 iPhone 18 Pro Max（Apple 官方规格 + TechInsights 核验）"), ("qualcomm", None, "5G 基带；TechInsights 拆解确认美国版 iPhone 18 Pro Max (A3473) 仍搭载 Snapdragon X80 / SDX80M")],
+ "connectivity":   [("apple", None, "N1/N2 自研无线连接芯片（Wi-Fi 7 / 蓝牙 6 / Thread）；TechInsights A3473 拆解确认 N1 模块 339M00479"), ("broadcom", None, "Wi-Fi/蓝牙/射频"), ("qualcomm", None, "射频前端")],
  "audio_codec":    [("cirrus", None, "音频编解码/触觉")],
- "pmic":           [("ti", None, "电源管理 IC"), ("st", None, "电源/无线充电"), ("apple", None, "PMIC")],
+ "pmic":           [("ti", None, "电源管理 IC（TechInsights A3473 拆解确认 CP3201A0R4 / TPS658A0M）"), ("st", None, "电源/无线充电（TechInsights A3473 拆解确认 STM1A3IP）"), ("apple", None, "PMIC")],
  "battery":        [("desay", None, "电池电芯/电源系统"), ("sunwoda", None, "电池"), ("atl", None, "电池"), ("tdk", None, "电池/被动件")],
  "enclosure":      [("catcher", None, "金属机壳"), ("lens_tech", None, "金属中框/玻璃"), ("changying", None, "结构件"), ("lingyi", None, "结构件/模组"), ("byd_e", None, "结构件/组装"), ("foxconn", None, "金属机身")],
  "fpc":            [("zhending", None, "柔性电路板 FPC"), ("flexium", None, "FPC"), ("dongshan", None, "FPC/组件")],
  "pcb":            [("unimicron", None, "PCB/载板"), ("nanya_pcb", None, "PCB"), ("shennan", None, "PCB"), ("ibiden", None, "ABF 载板")],
  "substrate":      [("ibiden", None, "ABF 载板"), ("unimicron", None, "载板"), ("nanya_pcb", None, "载板")],
- "osat":           [("ase", None, "先进封装/测试(InFO/CoWoS)"), ("amkor", None, "先进封装/测试")],
+ "osat":           [("ase", None, "先进封装/测试(InFO/CoWoS)"), ("amkor", None, "先进封装/测试；Apple 官方 2026-10-20 确认亚利桑那 Peoria 新厂 Apple 将为首批客户之一（一期/二期预计支持 3500+ 本地岗位）")],
  "speaker":        [("goertek", None, "扬声器模组"), ("aac", None, "声学元件"), ("luxshare", None, "声学/模组")],
  "mic":            [("knowles", None, "MEMS 麦克风"), ("goertek", None, "MEMS 麦克风(歌尔微)"), ("aac", None, "麦克风")],
  "sensor_motion":  [("bosch", None, "运动/气压传感器"), ("st", None, "传感器"), ("tdk", None, "传感器/IMU")],
@@ -425,6 +490,19 @@ COMP_SUP = {
  # 应用于智能手机」），2026 半年报与 7 月机构调研亦无 eSIM 模组业务表述；
  # 该传闻源头为互相转载的荐股社区帖，不予采信。环旭改挂 uwb（见上，拆解确认）。
  "esim_module":    [("st", None, "eSIM 安全元件 ST33J（iPhone 13–16 系列 iFixit 拆解确认；2026 新品尚未拆解，按历史沿用推断）")],
+ # ---- 2026-12 新增零部件的供应关系 ----
+ # 前 3 条为 Apple 官方 2026-10-20 AMP 新闻稿点名（高置信）；
+ # rf_frontend / nfc_controller 来自 TechInsights A3473 拆解确认（具体型号级）；
+ # tandem_oled 来自 TrendForce 2026-10-29 与多家韩媒交叉确认。
+ "titanium_material": [("perryman", None, "Apple 官方 AMP 公告（2026-10-20）：宾夕法尼亚州 Houston 工厂熔炼/锻造/轧制 Grade 5 钛，至少 80% 回收成分，用于 iPhone Duo 外壳；苹果三年承诺最高 1 亿美元")],
+ "variable_aperture": [("qnity", None, "Apple 官方 AMP 公告（2026-10-20）：美国生产 iPhone 18 Pro 48MP Fusion Main 可变光圈系统所需先进薄膜")],
+ "vcsel":           [("coherent", None, "Apple 官方 AMP 公告（2026-10-20）：得州 Sherman 工厂供应 VCSEL 激光技术，用于 iPhone/iPad Face ID 与 iPhone 18 Pro/Pro Max 灵动岛")],
+ "rf_frontend":     [("broadcom", None, "AFEM-8257 / AFEM-8267（TechInsights iPhone 18 Pro Max A3473 拆解确认）；科罗拉多 Fort Collins 15 亿美元扩产、多年协议 >150 亿颗美国制造射频芯片（Apple 官方 2026-10-20）"),
+                     ("skyworks", None, "SKY58480-14 射频前端模块（TechInsights A3473 拆解确认）"),
+                     ("qorvo", None, "QM6308A 射频前端模块（TechInsights A3473 拆解确认）"),
+                     ("qualcomm", None, "SDR875 射频收发器与 converged RF（TechInsights A3473 拆解确认）")],
+ "nfc_controller":  [("nxp", None, "NFC 控制器（45V306，TechInsights A3473 拆解确认）")],
+ "tandem_oled":     [("sdc", None, "MacBook Pro with PROLED XDR Display 双层串联 OLED 独家面板供应商，韩国牙山 G8.6 A6 产线 Phase1 为 Apple 专线（TrendForce 2026-10-29；非排他协议，系技术/良率与先发形成的独家格局）")],
 }
 
 # ---------------------------------------------------------------------------
@@ -461,12 +539,12 @@ PRODUCTION_BASES = [
   "country": "中国台湾", "operator": "quanta", "products": ["Mac", "Wearable"], "role": "MacBook / Mac Studio 总装；亦参与 Apple Watch 总装", "confidence": "high",
   "sources": ["base_appleinsider", "base_ifeng"]},
  {"id": "base_tamilnadu_in", "name": "泰米尔纳德邦（Foxconn Sriperumbudur；Tata Pegatron 金奈）", "city": "Sriperumbudur/Chennai", "province": "Tamil Nadu",
-  "country": "印度", "operator": "foxconn", "products": ["iPhone", "iPad"], "role": "印度 iPhone 主力基地之一（Foxconn 占印度出口约 52%）；Tata Pegatron 金奈厂总装标准版 iPhone + iPad", "confidence": "high",
-  "sources": ["base_hindustantimes", "base_outlookbiz", "base_nfnews"]},
+  "country": "印度", "operator": "foxconn", "products": ["iPhone", "iPad"], "role": "印度 iPhone 主力基地之一（Foxconn 占印度出口约 52%）；2026-09 起与 Tata 共同承担 iPhone 18 Pro/Pro Max 首发日生产并包机出口（约 80–90% 出口）；Tata Pegatron 金奈厂总装标准版 iPhone + iPad", "confidence": "high",
+  "sources": ["base_hindustantimes", "base_outlookbiz", "base_nfnews", "base_india_2026"]},
  {"id": "base_karnataka_in", "name": "卡纳塔克邦（Foxconn Devanahalli；Tata Narasapura/Hosur）", "city": "Bengaluru/Narasapura/Hosur", "province": "Karnataka",
-  "country": "印度", "operator": "foxconn", "products": ["iPhone", "iPad"], "role": "Foxconn Devanahalli 为富士康全球第二大厂，保印度约 20% iPhone 产能；Tata 整合原纬创厂 + Hosur 外壳", "confidence": "medium",
-  "sources": ["base_outlookbiz", "base_nfnews", "base_deluair"],
-  "notes": "Tata 经收购纬创(2024)与参股和硕印度(2025.1)整合三家印度 iPhone 组装厂，图中 operator 仍记为 foxconn（代工主体），Tata 仅于 notes 说明。"},
+  "country": "印度", "operator": "foxconn", "products": ["iPhone", "iPad"], "role": "Foxconn Devanahalli 为富士康全球第二大厂，保印度约 20% iPhone 产能；Tata 整合原纬创厂 + Hosur 外壳，参与 iPhone 18 Pro/Pro Max 组装（海得拉巴 Foxconn 新厂在建）", "confidence": "medium",
+  "sources": ["base_outlookbiz", "base_nfnews", "base_deluair", "base_india_2026"],
+  "notes": "Tata 经收购纬创(2024)与参股和硕印度(2025.1)整合三家印度 iPhone 组装厂，并在 iPhone 18 Pro/Pro Max 的 ASSEMBLED_BY 边中单列为供应商节点；本基地 operator 仍记为 foxconn（该邦主要代工主体）。"},
  {"id": "base_telangana_in", "name": "特伦甘纳邦海得拉巴（Foxconn Hyderabad）", "city": "Hyderabad", "province": "Telangana",
   "country": "印度", "operator": "foxconn", "products": ["Audio"], "role": "自 2025-03 起总装 AirPods 4 与 AirPods Pro 3；亦规划 iPhone/组件", "confidence": "high",
   "sources": ["base_appleinsider", "base_deluair"]},
@@ -487,10 +565,10 @@ PRODUCTION_BASES = [
  {"id": "base_haiphong_vn", "name": "海防市（和硕 Pegatron Nam Dinh Vu）", "city": "Hai Phong", "province": "Hai Phong",
   "country": "越南", "operator": "pegatron", "products": ["Mac", "iPad"], "role": "Pegatron 越南计算/电信产线", "confidence": "low",
   "sources": ["base_sav"]},
- {"id": "base_houston_us", "name": "休斯顿（Foxconn Texas）", "city": "Houston", "province": "Texas",
-  "country": "美国", "operator": "foxconn", "products": ["Mac"], "role": "自 2026 年底起总装 Mac mini（供美国内需）；同期组装 AI 服务器", "confidence": "high",
-  "sources": ["base_stheadline", "base_tomshardware", "base_cool3c"],
-  "notes": "前瞻：2026 年底启动；亚洲（中国/越南）产线继续供应其他地区。"},
+ {"id": "base_houston_us", "name": "休斯顿（Apple 园区 / Foxconn Texas）", "city": "Houston", "province": "Texas",
+  "country": "美国", "operator": "foxconn", "products": ["Mac"], "role": "2026-12-15 Apple 官方宣布 Mac mini 已在此启动最终组装并出货美国客户（M6/M5 Pro）；园区同时生产 AI 服务器，8 月启用先进制造中心（AMC）", "confidence": "high",
+  "sources": ["base_stheadline", "base_tomshardware", "base_cool3c", "base_apple_houston"],
+  "notes": "Apple 官方 Newsroom 2026-12-15 确认首发美国本土组装；Foxconn 运营产线（MacRumors 引 Apple 2026-02 公告）；美国本土产能占全部 Mac mini 比例未披露，亚洲产线继续供应其他地区。"},
  {"id": "base_cork_ie", "name": "科克（Apple 自有工厂）", "city": "Cork", "province": "",
   "country": "爱尔兰", "operator": "apple", "products": ["Mac"], "role": "为欧洲/中东/非洲市场总装定制配置 iMac（标准配置仍由中国伙伴总装）", "confidence": "high",
   "sources": ["base_appleinsider", "base_ifeng"]},
@@ -528,7 +606,11 @@ PAD_COMP   = ["soc","display_panel","cover_glass","dram","nand","pmic","battery"
 # iPhone Duo：在直板机基础上叠加折叠屏专属四件。
 # 保留 display_panel / cover_glass —— 它们代表 5.4" 外屏及其盖板；
 # foldable_panel / utg 专指 7.6" 可折叠内屏与超薄柔性玻璃。
-DUO_COMP   = PHONE_COMP + ["foldable_panel", "utg", "hinge", "esim_module"]
+DUO_COMP   = PHONE_COMP + ["foldable_panel", "utg", "hinge", "esim_module", "titanium_material"]
+# iPhone 18 Pro 系列（TechInsights A3473 拆解确认的射频前端/NFC/VCSEL/可变光圈）
+PHONE_18PRO_COMP = PHONE_COMP + ["rf_frontend", "nfc_controller", "vcsel", "variable_aperture"]
+# MacBook Pro PROLED XDR：以双层串联 OLED 替代常规 display_panel（触控内嵌于面板，不外挂触控模组）
+TANDEM_MAC_COMP = [c for c in MAC_COMP if c != "display_panel"] + ["tandem_oled"]
 # 2026-12 新增 BOM 模板（按官方规格中明确存在的部件归纳，仍属模板套用，非逐型号拆解）
 HOME_HUB_COMP = ["soc","display_panel","cover_glass","cis","lens","optical_filter","dram","nand",
                  "connectivity","pmic","enclosure","fpc","pcb","speaker","mic","sensor_motion"]
@@ -541,9 +623,9 @@ PRODUCTS = [
  # ---- iPhone ----
  # 2026-09-09 发布（Apple Park，新任 CEO John Ternus 首场发布会，主题 Surprise and Shine）
  # 本代起标准版 iPhone 18 / 18e / Air 2 推迟至 2027 年春季，秋季仅发 Pro 系列与折叠屏。
- P("iphone_18_pro",  "iPhone 18 Pro",        "iPhone", "iPhone 18 Pro", "", "2026-09-09", 2026, "在售", "A20 Pro", "6.3\" LTPO OLED (SDC/LGD)", 1199, ["foxconn","luxshare","pegatron"], PHONE_COMP),
- P("iphone_18_pmax", "iPhone 18 Pro Max",    "iPhone", "iPhone 18 Pro Max", "", "2026-09-09", 2026, "在售", "A20 Pro", "6.9\" LTPO OLED (SDC/LGD)", 1299, ["foxconn","luxshare","pegatron"], PHONE_COMP),
- P("iphone_duo",     "iPhone Duo",           "iPhone", "iPhone Duo", "苹果首款折叠屏（书本式内折）；2026-09-09 发布，10-16 预购、10-23 发售（Apple 官网）。iPhone Ultra / iPhone Fold 为发布前传闻名", "2026-09-09", 2026, "在售", "A20 Pro", "7.6\" 可折叠 OLED(内) + 5.4\" OLED(外) (SDC)", 1999, ["foxconn"], DUO_COMP),
+ P("iphone_18_pro",  "iPhone 18 Pro",        "iPhone", "iPhone 18 Pro", "A20 Pro 2nm + C2 自研基带 + N1；可变光圈 48MP Fusion Main；印度首发日由 Foxconn/Tata 生产并出口（Economic Times/India Today）", "2026-09-09", 2026, "在售", "A20 Pro", "6.3\" LTPO OLED (SDC/LGD)", 1199, ["foxconn","luxshare","pegatron","tata"], PHONE_18PRO_COMP),
+ P("iphone_18_pmax", "iPhone 18 Pro Max",    "iPhone", "iPhone 18 Pro Max", "美国版仍搭载 Qualcomm Snapdragon X80 基带，其他地区为 Apple C2（Apple 规格页 + TechInsights A3473 拆解）；印度首发日由 Foxconn/Tata 生产", "2026-09-09", 2026, "在售", "A20 Pro", "6.9\" LTPO OLED (SDC/LGD)", 1299, ["foxconn","luxshare","pegatron","tata"], PHONE_18PRO_COMP),
+ P("iphone_duo",     "iPhone Duo",           "iPhone", "iPhone Duo", "苹果首款折叠屏（书本式内折）；2026-09-09 发布，10-16 预购、10-23 发售；Grade 5 钛金属外壳由 Perryman 供应（Apple 官方 2026-10-20）；不在印度生产。iPhone Ultra / iPhone Fold 为发布前传闻名", "2026-09-09", 2026, "在售", "A20 Pro", "7.6\" 可折叠 OLED(内) + 5.4\" OLED(外) (SDC)", 1999, ["foxconn"], DUO_COMP),
  P("iphone_17",      "iPhone 17",            "iPhone", "iPhone 17", "", "2025-09-09", 2025, "在售", "A19",      "6.3\" OLED (SDC/LGD/BOE)", 799, ["foxconn","luxshare","pegatron"], PHONE_COMP),
  # 2026-03-02 发布、03-11 发售（Apple 官方 Newsroom）；A19 + C1X 自研基带，256GB 起步。
  # 价格：首发 $599，Apple Store 美国 2026-12-30 现价 From $699。
@@ -567,7 +649,7 @@ P("macbook_neo",    "MacBook Neo",            "Mac", "MacBook Neo (A18 Pro)", ""
  P("mbp_14_m6",      "MacBook Pro 14\" (M6)", "Mac", "MacBook Pro 14-inch (M6)", "12 核 CPU / 12 核 GPU，续航最长 24 小时；Apple Store 美国 From $1999", "2026-10-27", 2026, "在售", "M6", "14.2\" Liquid Retina XDR（可选纳米纹理）", 1999, ["foxconn","wistron"], MAC_COMP),
  # 2026-10-28 发布、11-06 发售：官方名称 MacBook Pro with PROLED XDR Display；
  # 14\"/16\" 两种尺寸，配 M5 Pro / M5 Max，并非 M6；双层串联 OLED、触控、2000 尼特峰值、10,000,000:1 对比度。
- P("mbp_proled_xdr", "MacBook Pro (PROLED XDR 显示屏)", "Mac", "MacBook Pro with PROLED XDR Display", "14\"/16\"，M5 Pro/M5 Max；Apple Store 美国 From $2899（14\" M5 Pro 起）", "2026-10-28", 2026, "在售", "M5 Pro/M5 Max", "14.2\"/16.2\" 双层串联 OLED PROLED XDR 2000 尼特 120Hz", 2899, ["foxconn","wistron"], MAC_COMP),
+ P("mbp_proled_xdr", "MacBook Pro (PROLED XDR 显示屏)", "Mac", "MacBook Pro with PROLED XDR Display", "14\"/16\"，M5 Pro/M5 Max；Apple Store 美国 From $2899（14\" M5 Pro 起）；双层串联 OLED 面板由三星显示独家供应（TrendForce 2026-10-29）", "2026-10-28", 2026, "在售", "M5 Pro/M5 Max", "14.2\"/16.2\" 双层串联 OLED PROLED XDR 2000 尼特 120Hz", 2899, ["foxconn","wistron"], TANDEM_MAC_COMP),
  P("imac_24_m4",     "iMac 24\" (M4)",        "Mac", "iMac 24-inch (M4)", "已被 iMac 24\" (M6) 取代下架（Apple Store 美国 2026-12-30 核）", "2024-10-30", 2024, "停产", "M4", "24\" 4.5K LCD 500 尼特（可选纳米纹理玻璃）", 1499, ["foxconn"], MAC_COMP),
  P("macmini_2026",   "Mac mini (2026)",        "Mac", "Mac mini (2026)", "2026-08-25 官方新闻稿确认 M6 或 M5 Pro；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $899）", "2026-08-25", 2026, "在售", "M6/M5 Pro", "-", 899, ["foxconn"], MAC_COMP),
  P("macstudio_2026", "Mac Studio (2026)",      "Mac", "Mac Studio (2026)", "2026-08-25 官方新闻稿确认 M5 Max / M5 Ultra；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $2499）", "2026-08-25", 2026, "在售", "M5 Max/M5 Ultra", "-", 2499, ["foxconn"], MAC_COMP),

@@ -351,11 +351,14 @@ def model_section(G):
                "</defs>")
 
     ym = y + h / 2
+    # 关系计数全部从当前图数据实算，避免数据更新后 SVG 标签滞留旧数字
+    ecounts = {k: len(G["edges"].get(k, [])) for k in
+               ("uses_component", "supplied_by", "assembled_by", "manufactured_at", "operated_by")}
     # 相邻层直连箭头
     straight = [
-        (x0 + w, x0 + (w + gap), "#0a66c2", "arB", "USES_COMPONENT", 402),
-        (x0 + 2 * (w + gap) + w, x0 + 3 * (w + gap), "#0e7c4f", "arG", "SUPPLIED_BY", 80),
-        (x0 + 3 * (w + gap) + w, x0 + 4 * (w + gap), "#b06a00", "arA", "OPERATED_BY", 17),
+        (x0 + w, x0 + (w + gap), "#0a66c2", "arB", "USES_COMPONENT", ecounts["uses_component"]),
+        (x0 + 2 * (w + gap) + w, x0 + 3 * (w + gap), "#0e7c4f", "arG", "SUPPLIED_BY", ecounts["supplied_by"]),
+        (x0 + 3 * (w + gap) + w, x0 + 4 * (w + gap), "#b06a00", "arA", "OPERATED_BY", ecounts["operated_by"]),
     ]
     for x1, x2, col, mk, label, n in straight:
         svg.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-width='2' marker-end='url(#%s)'/>"
@@ -367,11 +370,13 @@ def model_section(G):
     xr0, xl2, xr3 = x0 + w, x0 + 2 * (w + gap), x0 + 3 * (w + gap) + w
     svg.append("<path d='M%d,%d Q400,32 %d,%d' fill='none' stroke='#b06a00' stroke-width='2' "
                "stroke-dasharray='5 3' marker-end='url(#arA)'/>" % (xr0, ym - 6, xl2 + 4, ym - 6))
-    svg.append("<text x='400' y='28' text-anchor='middle' font-size='9.5' fill='#b06a00'>ASSEMBLED_BY（EMS 总装）· 45</text>")
+    svg.append("<text x='400' y='28' text-anchor='middle' font-size='9.5' fill='#b06a00'>"
+               "ASSEMBLED_BY（EMS 总装）· %d</text>" % ecounts["assembled_by"])
     # 跨层直达（虚线弧）：MANUFACTURED_AT 量产（产品→生产基地，下方）
     svg.append("<path d='M%d,%d Q400,322 %d,%d' fill='none' stroke='#6d28d9' stroke-width='2' "
                "stroke-dasharray='5 3' marker-end='url(#arP)'/>" % (xr0, ym + 6, xr3 - 4, ym + 6))
-    svg.append("<text x='400' y='336' text-anchor='middle' font-size='9.5' fill='#6d28d9'>MANUFACTURED_AT（量产基地）· 33</text>")
+    svg.append("<text x='400' y='336' text-anchor='middle' font-size='9.5' fill='#6d28d9'>"
+               "MANUFACTURED_AT（量产基地）· %d</text>" % ecounts["manufactured_at"])
 
     svg.append("</svg>")
     svg_html = "".join(svg)
