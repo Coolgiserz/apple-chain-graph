@@ -10,7 +10,8 @@
     "Spatial": "spatial",
     "Wearable": "wearable",
     "iPad": "ipad",
-    "iPhone": "iphone"
+    "iPhone": "iphone",
+    "Home": "home"
   },
   "tier": {
     "1": "tier_1",

@@ -8,8 +8,8 @@ base_taiwan_quanta,quanta,OPERATED_BY,base_appleinsider;base_ifeng
 base_tamilnadu_in,foxconn,OPERATED_BY,base_hindustantimes;base_outlookbiz;base_nfnews
 base_karnataka_in,foxconn,OPERATED_BY,base_outlookbiz;base_nfnews;base_deluair
 base_telangana_in,foxconn,OPERATED_BY,base_appleinsider;base_deluair
-base_bacninh_vn,foxconn,OPERATED_BY,base_sav;base_itpc;base_itpc_goertek
-base_bacgiang_vn,luxshare,OPERATED_BY,base_deluair;base_itpc;base_aiqicha
+base_bacninh_vn,foxconn,OPERATED_BY,base_sav;base_itpc;base_itpc_goertek;base_home_media
+base_bacgiang_vn,luxshare,OPERATED_BY,base_deluair;base_itpc;base_aiqicha;base_home_media
 base_nghean_vn,luxshare,OPERATED_BY,base_itpc
 base_quangninh_vn,foxconn,OPERATED_BY,base_aiqicha;base_itpc
 base_haiphong_vn,pegatron,OPERATED_BY,base_sav

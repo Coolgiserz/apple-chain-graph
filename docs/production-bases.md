@@ -153,7 +153,7 @@ ProductionBase -[OPERATED_BY {source}]-> Supplier (EMS: foxconn/pegatron/luxshar
 1. **成都（iPad / Mac）升级为 high**：中国网、经济日报、成都高新区等多源官方/半官方媒体交叉确认占比，置信度由 medium 上调。
 2. **深圳剔除 Spatial（Vision Pro）归属**：Vision Pro 成品总装不在深圳（初稿属弱源推断），已删除；深圳保留 iPhone / iPad（high），notes 说明其研发+组装重镇定位。
 3. **成都剔除 iPhone 归属**：初稿「历史上亦参与 iPhone 总装」证据偏弱，未纳入集成数据（成都产品线定为 iPad / Mac / Wearable）。
-4. **产品线归一化为图谱枚举**：`iPhone / Mac / iPad / Wearable / Spatial / Audio`（对应原 Apple Watch / Vision Pro / AirPods 等表述）。
+4. **产品线归一化为图谱枚举**：`iPhone / Mac / iPad / Wearable / Spatial / Audio / Home`（对应原 Apple Watch / Vision Pro / AirPods·HomePod 等表述）。
 5. **运营商归一到既有 Supplier id**：`foxconn / pegatron / luxshare / quanta / byd_e / apple`；**未新建** `tata` / `inventec` 供应商，
    仅在 `notes` 中说明（如印度 Tata 整合纬创+和硕印度产线、AirPods/HomePod 涉及 Inventec 等）。
 6. **共 17 个基地节点**入图，默认隐藏，与上述交互开关 / 邻接展开联动。

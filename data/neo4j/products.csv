@@ -3,6 +3,7 @@ iphone_18_pro,iPhone 18 Pro,iPhone,iPhone 18 Pro,,2026-09-09,2026,在售,A20 Pro
 iphone_18_pmax,iPhone 18 Pro Max,iPhone,iPhone 18 Pro Max,,2026-09-09,2026,在售,A20 Pro,"6.9"" LTPO OLED (SDC/LGD)",1299,Product
 iphone_duo,iPhone Duo,iPhone,iPhone Duo,苹果首款折叠屏（书本式内折）；2026-09-09 发布，10-16 预购、10-23 发售（Apple 官网）。iPhone Ultra / iPhone Fold 为发布前传闻名,2026-09-09,2026,在售,A20 Pro,"7.6"" 可折叠 OLED(内) + 5.4"" OLED(外) (SDC)",1999,Product
 iphone_17,iPhone 17,iPhone,iPhone 17,,2025-09-09,2025,在售,A19,"6.3"" OLED (SDC/LGD/BOE)",799,Product
+iphone_17e,iPhone 17e,iPhone,iPhone 17e,2026-03 首发价 $599；Apple Store 美国 2026-12-30 现价 From $699,2026-03-02,2026,在售,A19 / C1X,"6.1"" 超视网膜 XDR OLED (Ceramic Shield 2)",699,Product
 iphone_17_air,iPhone 17 Air,iPhone,iPhone 17 Air,iPhone 17 Slim (发布前代号),2025-09-09,2025,在售,A19,"6.6"" OLED 超薄 (SDC/LGD/BOE)",999,Product
 iphone_17_pro,iPhone 17 Pro,iPhone,iPhone 17 Pro,,2025-09-09,2025,停产,A19 Pro,"6.3"" LTPO OLED (SDC/LGD/BOE)",1099,Product
 iphone_17_pmax,iPhone 17 Pro Max,iPhone,iPhone 17 Pro Max,,2025-09-09,2025,停产,A19 Pro,"6.9"" LTPO OLED (SDC/LGD)",1199,Product
@@ -11,9 +12,14 @@ mba_13_m5,"MacBook Air 13"" (M5)",Mac,MacBook Air 13-inch (M5),,2026-03-04,2026,
 mba_15_m5,"MacBook Air 15"" (M5)",Mac,MacBook Air 15-inch (M5),,2026-03-04,2026,在售,M5,"15.3"" LCD (BOE)",1499,Product
 mbp_14_m5,"MacBook Pro 14"" (M5)",Mac,MacBook Pro 14-inch (M5),,2025-10-15,2025,在售,M5/M5 Pro/M5 Max,"14.2"" Mini-LED (Sharp/LGD)",1999,Product
 mbp_16_m5,"MacBook Pro 16"" (M5)",Mac,MacBook Pro 16-inch (M5),,2026-03-04,2026,在售,M5 Pro/M5 Max,"16.2"" Mini-LED (Sharp/LGD)",2699,Product
-imac_24_m4,"iMac 24"" (M4)",Mac,iMac 24-inch (M4),,2024-10-30,2024,在售,M4,"24"" 4.5K LCD 500 尼特（可选纳米纹理玻璃）",1499,Product
-macmini_2026,Mac mini (2026),Mac,Mac mini (2026),Apple 官网 Mac 产品页已确认「M6 chip or M5 Pro chip」（2026-09-15 核）；当前为预售 Pre-order,2026-08-25,2026,在售,M5 Pro/M6,-,899,Product
-macstudio_2026,Mac Studio (2026),Mac,Mac Studio (2026),当前为预售 Pre-order（Apple 官网 2026-09-15 核）；芯片型号待官方确认,2026-08-26,2026,在售,M5 Max/M5 Ultra/M6,-,2499,Product
+imac_24_m6,"iMac 24"" (M6)",Mac,iMac 24-inch (M6),"10 核 M6 $1499 起；12 核 $1699；替代 iMac 24"" (M4)",2026-10-27,2026,在售,M6,"24"" 4.5K Retina 500 尼特",1499,Product
+mbp_14_m6,"MacBook Pro 14"" (M6)",Mac,MacBook Pro 14-inch (M6),12 核 CPU / 12 核 GPU，续航最长 24 小时；Apple Store 美国 From $1999,2026-10-27,2026,在售,M6,"14.2"" Liquid Retina XDR（可选纳米纹理）",1999,Product
+mbp_proled_xdr,MacBook Pro (PROLED XDR 显示屏),Mac,MacBook Pro with PROLED XDR Display,"14""/16""，M5 Pro/M5 Max；Apple Store 美国 From $2899（14"" M5 Pro 起）",2026-10-28,2026,在售,M5 Pro/M5 Max,"14.2""/16.2"" 双层串联 OLED PROLED XDR 2000 尼特 120Hz",2899,Product
+imac_24_m4,"iMac 24"" (M4)",Mac,iMac 24-inch (M4),"已被 iMac 24"" (M6) 取代下架（Apple Store 美国 2026-12-30 核）",2024-10-30,2024,停产,M4,"24"" 4.5K LCD 500 尼特（可选纳米纹理玻璃）",1499,Product
+macmini_2026,Mac mini (2026),Mac,Mac mini (2026),2026-08-25 官方新闻稿确认 M6 或 M5 Pro；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $899）,2026-08-25,2026,在售,M6/M5 Pro,-,899,Product
+macstudio_2026,Mac Studio (2026),Mac,Mac Studio (2026),2026-08-25 官方新闻稿确认 M5 Max / M5 Ultra；2026-09-22 发售（Apple Store 美国 2026-12-30 现价 From $2499）,2026-08-25,2026,在售,M5 Max/M5 Ultra,-,2499,Product
+studiodisplay_2026,Studio Display (2026),Mac,Studio Display,"27"" 5K 600 尼特、12MP Center Stage 摄像头、雷雳 5；组装按 Apple 显示器代工体系沿用推断",2026-03-03,2026,在售,-,"27"" 5K Liquid Retina LCD 600 尼特",1599,Product
+studiodisplay_xdr,Studio Display XDR,Mac,Studio Display XDR,取代 Pro Display XDR；$3299 为含可调倾斜/高度支架配置（VESA 版 $2899）；组装按 Apple 显示器代工体系沿用推断,2026-03-03,2026,在售,-,"27"" 5K mini-LED 2304 分区 2000 尼特 HDR 120Hz",3299,Product
 mba_13_m4,"MacBook Air 13"" (M4)",Mac,MacBook Air 13-inch (M4),,2025-03-05,2025,停产,M4,"13.6"" LCD (BOE)",999,Product
 mba_15_m4,"MacBook Air 15"" (M4)",Mac,MacBook Air 15-inch (M4),,2025-03-05,2025,停产,M4,"15.3"" LCD (BOE)",1199,Product
 mbp_14_m4,"MacBook Pro 14"" (M4)",Mac,MacBook Pro 14-inch (M4),,2024-10-30,2024,停产,M4/M4 Pro/M4 Max,"14.2"" Mini-LED (Sharp/LGD)",1599,Product
@@ -29,10 +35,11 @@ ipadair_11_m3,"iPad Air 11"" (M3)",iPad,iPad Air 11-inch (M3),,2025-03-04,2025,�
 ipadair_13_m3,"iPad Air 13"" (M3)",iPad,iPad Air 13-inch (M3),,2025-03-04,2025,停产,M3,"13"" LCD",799,Product
 ipadair_11_m4,"iPad Air 11"" (M4)",iPad,iPad Air 11-inch (M4),官网在售价 From $749（2026-09-15 核）,2026-03-11,2026,在售,M4,"11"" Liquid Retina LCD",749,Product
 ipadair_13_m4,"iPad Air 13"" (M4)",iPad,iPad Air 13-inch (M4),价格按 11 到 13 英寸价差结构推断，待官网单列价核实,2026-03-11,2026,在售,M4,"13"" Liquid Retina LCD",949,Product
-ipadmini_a17,iPad mini (A17 Pro),iPad,iPad mini (A17 Pro),官网在售价 From $599（2026-09-15 核）,2024-10-15,2024,在售,A17 Pro,"8.3"" LCD",599,Product
+ipadmini_a20pro,iPad mini (A20 Pro),iPad,iPad mini (A20 Pro),第 8 代大改款；Apple Store 美国 2026-12-30 From $699,2026-10-26,2026,在售,A20 Pro,"8.5"" 超视网膜 XDR OLED 1200 尼特",699,Product
+ipadmini_a17,iPad mini (A17 Pro),iPad,iPad mini (A17 Pro),已被 iPad mini (A20 Pro) 取代下架（Apple Store 美国 2026-12-30 核）,2024-10-15,2024,停产,A17 Pro,"8.3"" LCD",599,Product
 ipad_11_a16,iPad (A16),iPad,"iPad (11-inch, 2025)",官网在售价 From $449（2026-09-15 核）；首发价为 $349,2025-03-04,2025,在售,A16,"11"" Liquid Retina LCD",449,Product
-watch_s12,Apple Watch Series 12,Wearable,Apple Watch Series 12,当前为预售 Pre-order，非在售（Apple 官网 2026-09-15 核）,2026-09-09,2026,在售,S11 SiP,LTPO3 OLED 全天候视网膜屏 2000 尼特 (LGD),399,Product
-watch_ultra4,Apple Watch Ultra 4,Wearable,Apple Watch Ultra 4,当前为预售 Pre-order，非在售（Apple 官网 2026-09-15 核）,2026-09-09,2026,在售,S11 SiP,LTPO3 OLED 3000 尼特 (LGD),799,Product
+watch_s12,Apple Watch Series 12,Wearable,Apple Watch Series 12,2026-09-18 发售（Apple Store 美国 2026-12-30 现价 From $399）,2026-09-09,2026,在售,S11 SiP,LTPO3 OLED 全天候视网膜屏 2000 尼特 (LGD),399,Product
+watch_ultra4,Apple Watch Ultra 4,Wearable,Apple Watch Ultra 4,2026-09-18 发售（Apple Store 美国 2026-12-30 现价 From $799）,2026-09-09,2026,在售,S11 SiP,LTPO3 OLED 3000 尼特 (LGD),799,Product
 watch_s11,Apple Watch Series 11,Wearable,Apple Watch Series 11,已被 Series 12 取代下架（2026-09 核）,2025-09-09,2025,停产,S10 SiP,LTPO3 OLED 全天候视网膜屏 2000 尼特 (LGD),399,Product
 watch_s10,Apple Watch Series 10,Wearable,Apple Watch Series 10,Apple Watch X (发布前传闻名),2024-09-09,2024,停产,S10 SiP,LTPO3 OLED (LGD/JDI),399,Product
 watch_ultra3,Apple Watch Ultra 3,Wearable,Apple Watch Ultra 3,已被 Ultra 4 取代下架（2026-09 核）,2025-09-09,2025,停产,S? SiP,OLED (LGD),799,Product
@@ -41,7 +48,12 @@ visionpro_m2,Apple Vision Pro (M2+R1),Spatial,Apple Vision Pro (M2+R1),Apple Vis
 visionpro_m5,Apple Vision Pro (M5),Spatial,Apple Vision Pro (M5),Apple Vision Pro (2nd gen),2025-10-15,2025,在售,M5+R1,Micro-OLED + AMOLED 外屏 (LGD),3499,Product
 airpods_5,AirPods 5,Audio,AirPods 5,,2026-09-09,2026,在售,H2,-,129,Product
 airpods_pro3,AirPods Pro 3,Audio,AirPods Pro 3,,2025-09-09,2025,在售,H2,-,249,Product
-airpods_4,AirPods 4,Audio,AirPods 4,,2024-09-09,2024,在售,H2,-,129,Product
-airpodsmax_usbc,AirPods Max (USB-C),Audio,AirPods Max (USB-C),,2024-09-09,2024,在售,-,-,549,Product
-homepod_2,HomePod (2nd gen),Audio,HomePod (2nd generation),,2023-01-18,2023,在售,-,-,299,Product
-homepod_mini,HomePod mini,Audio,HomePod mini,,2020-10-13,2020,在售,-,-,99,Product
+airpods_4,AirPods 4,Audio,AirPods 4,Apple Store 美国 2026-12-30 AirPods 分类仅列 AirPods Pro 3 / AirPods 5 / AirPods Max 2,2024-09-09,2024,停产,H2,-,129,Product
+airpodsmax_usbc,AirPods Max (USB-C),Audio,AirPods Max (USB-C),已被 AirPods Max 2 取代下架（Apple Store 美国 2026-12-30 核）,2024-09-09,2024,停产,-,-,549,Product
+airpodsmax_2,AirPods Max 2,Audio,AirPods Max 2,H2 芯片；Apple Store 美国 $549,2026-03-16,2026,在售,H2,-,549,Product
+homeview_desktop,Apple HomeView (桌面版),Home,Apple HomeView (Tabletop),"型号 A3218；7"" Liquid Retina IPS 1088×1088、A18、12MP Center Stage、双全频+下射低音+双被动辐射器；桌面版/壁挂版同价 $299；欧盟及中国大陆暂不销售；组装据产业链报道为比亚迪电子等，未官宣",2026-10-13,2026,在售,A18,"7"" Liquid Retina IPS 1088×1088 500 尼特",299,Product
+homeview_wall,Apple HomeView (壁挂版),Home,Apple HomeView (Wall-mounted),"型号 A3300；7"" Liquid Retina IPS、A18、双全频扬声器；支持 USB-C/交流/PoE（施耐德 Home 支架另购）；$299；组装据产业链报道为比亚迪电子等，未官宣",2026-10-13,2026,在售,A18,"7"" Liquid Retina IPS 1088×1088 500 尼特",299,Product
+appletv_4k_4,Apple TV 4K (第 4 代),Home,Apple TV 4K (4th generation),A19（新增 AV1 解码器）、首次内置远场三麦克风、Wi-Fi 7/Thread、Home Hub；可配 4 台 HomePod 组成四扬声器环绕；$299；组装据产业链报道为立讯精密等，未官宣,2026-10-13,2026,在售,A19,-,299,Product
+homepod_mini_2,HomePod mini 2,Home,HomePod mini 2,S10 芯片、Sound Glow 灯效、Wi-Fi 6E/Thread/UWB、5 色；$149（国行 ¥1099）；组装/声学据产业链报道为歌尔股份与立讯精密，未官宣,2026-10-13,2026,在售,S10,-,149,Product
+homepod_2,HomePod (2nd gen),Home,HomePod (2nd generation),Apple Store 美国 2026-12-30 现价 $349,2023-01-18,2023,在售,S5,-,349,Product
+homepod_mini,HomePod mini,Home,HomePod mini,已被 HomePod mini 2 取代下架（Apple Store 美国 2026-12-30 核）,2020-10-13,2020,停产,S5,-,99,Product

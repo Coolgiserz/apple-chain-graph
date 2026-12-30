@@ -465,7 +465,7 @@ export function exitIso() {
 }
 
 // 产品线的展示名（与 build_viewer.LINE_ZH 对齐）
-var LINE_DISPLAY = { iPhone: "iPhone", Mac: "Mac", iPad: "iPad", Wearable: "Apple Watch", Spatial: "Vision Pro", Audio: "AirPods", HomePod: "HomePod" };
+var LINE_DISPLAY = { iPhone: "iPhone", Mac: "Mac", iPad: "iPad", Wearable: "Apple Watch", Spatial: "Vision Pro", Audio: "AirPods", Home: "智能家居" };
 
 // 从内联 SUPPLY_DATA 找出某零部件的（代表）供应商显示名
 function compSupplierName(compId) {

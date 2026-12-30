@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT = os.path.join(ROOT, "data", "apple_supply_chain.json")
 
-VALID_LINES = {"iPhone", "Mac", "iPad", "Wearable", "Spatial", "Audio"}
+VALID_LINES = {"iPhone", "Mac", "iPad", "Wearable", "Spatial", "Audio", "Home"}
 VALID_TIERS = {1, 2, "1", "2"}
 
 
