@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.15.0](https://github.com/Coolgiserz/apple-chain-graph/compare/v1.14.0...v1.15.0) (2026-12-30)
+
+
+### Features
+
+* **data:** update Apple supply chain graph to 2026-12-30 ([94cb394](https://github.com/Coolgiserz/apple-chain-graph/commit/94cb3942f3efce312563b46b3ea0d87762df9e61))
+* **data:** update Apple supply chain graph to 2026-12-30 ([0fe68ec](https://github.com/Coolgiserz/apple-chain-graph/commit/0fe68ece46b2d1423365d5ec0e7bbc3c29203891))
+
 ## [1.14.0](https://github.com/Coolgiserz/apple-chain-graph/compare/v1.13.0...v1.14.0) (2026-09-17)
 
 
