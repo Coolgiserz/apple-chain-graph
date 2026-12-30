@@ -687,8 +687,8 @@ __TOPNAV__
 {panel}
 <script>
   // 地图后端选择：serviceHost 仍为本地 127.0.0.1 占位符（未配腾讯代理）时，
-  // 默认用 Leaflet + OpenStreetMap（纯前端、免 Key、免代理，GitHub Pages 等静态托管直接可用）；
-  // 若已配置真实代理域名（自建签名代理 + Key），则保留腾讯地图 GL 原样式。
+  // 使用 Leaflet + 天地图影像底图（国家地理信息公共服务平台，需自行申请 key）；
+  // 若已配置真实代理域名（自建签名代理 + Key），则使用腾讯地图 GL 卫星底图。
   const __SH = 'http://127.0.0.1:__WB_HTTP_PORT__/_TMapService/_wbt/__WB_TMAP_SECRET__';
   const __USE_TMAP = !__SH.includes('127.0.0.1') && typeof TMap !== 'undefined';
   const __HEX = {{ '低估':'#2563eb', '高估':'#dc2626', '困境':'#d97706', '基准':'#111827', '其他':'#64748b', 'market':'#f59e0b', 'downstream':'#7c3aed' }};
@@ -802,10 +802,21 @@ __TOPNAV__
   const searchEl = document.getElementById('supSearch');
   if (searchEl) searchEl.addEventListener('input', function () {{ doSearch(searchEl.value); }});
 
-  // ---------- Leaflet 后端（默认，静态托管可用） ----------
+  // ---------- Leaflet 后端（静态托管：天地图卫星影像底图） ----------
   function initLeaflet() {{
     const map = L.map('map', {{ zoomControl: true }}).setView([28, 112], 3);
-    L.tileLayer('https://{{s}}.basemaps.cartocdn.com/dark_all/{{z}}/{{x}}/{{y}}.png', {{ maxZoom: 19, attribution: '© OpenStreetMap © CARTO' }}).addTo(map);
+    // key="请在天地图开放平台自行申请 key 并替换此占位符"
+    const TIANDITU_KEY = "请在天地图开放平台自行申请 key 并替换此占位符";
+    if (TIANDITU_KEY.indexOf('请') >= 0) {{
+      const tip = document.createElement('div');
+      tip.style.cssText = 'position:fixed;left:50%;top:64px;transform:translateX(-50%);z-index:9999;padding:8px 14px;border-radius:6px;background:#1d1d22;color:#e8e8e6;border:1px solid #3a3a44';
+      tip.textContent = '卫星影像底图需配置天地图 key：请在 supplier_geo.html 中替换 TIANDITU_KEY 占位符';
+      document.body.appendChild(tip);
+    }} else {{
+      const tdUrl = (layer) => 'https://t{{s}}.tianditu.gov.cn/' + layer + '_w/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=' + layer + '&STYLE=default&TILEMATRIXSET=w&FORMAT=tiles&TILEMATRIX={{z}}&TILEROW={{y}}&TILECOL={{x}}&tk=' + encodeURIComponent(TIANDITU_KEY);
+      L.tileLayer(tdUrl('Img'), {{ subdomains: ['0','1','2','3','4','5','6','7'], maxZoom: 18, attribution: '© 天地图（国家地理信息公共服务平台）' }}).addTo(map);
+      L.tileLayer(tdUrl('Cva'), {{ subdomains: ['0','1','2','3','4','5','6','7'], maxZoom: 18 }}).addTo(map);
+    }}
     const supLayer = L.layerGroup().addTo(map);
     const upLayer = L.layerGroup().addTo(map);
     const downLayer = L.layerGroup().addTo(map);
@@ -879,9 +890,9 @@ __TOPNAV__
     }};
   }}
 
-  // ---------- 腾讯地图后端（配置了真实代理 + Key 时） ----------
+  // ---------- 腾讯地图后端（配置了真实代理 + Key 时，卫星影像底图） ----------
   function initTMap() {{
-    const map = new TMap.Map('map', {{ zoom: 3, center: new TMap.LatLng(28, 112), mapStyleId: 'style1' }});
+    const map = new TMap.Map('map', {{ zoom: 3, center: new TMap.LatLng(28, 112), baseMap: {{ type: 'satellite' }} }});
     const markers = new TMap.MultiMarker({{ map: map, styles: {{{styles_js}\n        , dim: new TMap.MarkerStyle({{ width: 22, height: 22, src: '{dim_marker_svg()}' }}) }}, geometries: GEOMS.map(g => ({{ id: g.id, styleId: (focusSid && g.sid !== focusSid) ? 'dim' : g.styleId, position: new TMap.LatLng(g.lat, g.lng), properties: {{ name: g.name, cat: g.cat }} }})) }});
     const info = new TMap.InfoWindow({{ map: map, position: new TMap.LatLng(28, 112), content: '', visible: false }});
     markers.on('click', (e) => {{ const g = GEOMS.find(x => x.id === e.geometry.id); if (!g) return; info.setPosition(e.geometry.position); info.setContent(supHtml(g)); info.open(); setFocus(g.sid); }});

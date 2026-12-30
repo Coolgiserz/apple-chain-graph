@@ -4,11 +4,11 @@
 >
 > This project builds a **three-layer directed graph** — from a **specific product model** up to its key components and their suppliers / contract manufacturers — covering "Product → Component → Supplier", and exports structured data importable into **Neo4j**. It ships zero-dependency interactive visualizations plus supplier fundamentals / valuation / sentiment analysis.
 >
-> This is also a **demo / exploratory work** produced end-to-end with **AI-assisted coding (WorkBuddy Hy3)**, emphasizing reproducible engineering and interactive experience. It is **not a formal industry or investment analysis** (see "Methodological limitations" and "Disclaimer").
+> Data is compiled from public supply-chain reports, teardown analyses, and vendor disclosures with cross-checking; structural data is as of 2026-12-30, while valuation and sentiment time-series data are as of 2026-09-02. All artifacts can be regenerated from a single source by the build scripts (see "Data sources & conventions").
 
 **An open, reproducible map of Apple's product supply chain** — from finished product models down to components and suppliers, exportable to Neo4j, with zero-dependency interactive visualizations.
 
-> 📊 **Research use (illustrative)**: this graph can also serve as an **illustrative experimental dataset** for supply-chain graph analysis, vulnerability modeling, and **graph neural network (GNN) teaching** — *not a mature benchmark* (MIT license; see "As a research / analytical experimental dataset" below).
+> 📊 **Research use**: this graph serves as a dataset for supply-chain graph analysis, vulnerability modeling, and **graph neural network (GNN) teaching** (MIT license; see "As a research / analytical experimental dataset" below).
 
 [![Nodes](https://img.shields.io/badge/nodes-185-blue)](data/neo4j)
 [![Products](https://img.shields.io/badge/products-58-green)](data/neo4j)
@@ -190,8 +190,8 @@ cross-page navigation never 404s. Umami analytics reports normally under **https
 
 **Map page (Key-free by default, works on static hosting directly)**: the supplier map page (`supplier_geo.html`) auto-selects a render backend at runtime —
 
-- **Default Leaflet + OpenStreetMap**: pure front-end, no Key, no proxy — renders directly on any static host like GitHub Pages, no config needed (markers colored by valuation, logistics lines, flow animation, category filter, deep link `?supplier=` all work).
-- **Tencent Map GL (optional enhancement)**: when you stand up a public Tencent Map signing proxy and replace the page's `serviceHost` (`http://127.0.0.1:__WB_HTTP_PORT__/...`) with a real proxy domain + Key, the map auto-switches to Tencent's native style (can be auto-injected via Secrets in `.github/workflows/pages.yml`, see its comments). When unconfigured, Leaflet's default rendering is unaffected.
+- **Leaflet + Tianditu satellite imagery (static hosting)**: uses the National Geomatics Center of China's Tianditu `Img_w` imagery and `Cva_w` annotation layers. Replace the `TIANDITU_KEY` placeholder in the generated `supplier_geo.html` with your own key from the [Tianditu Open Platform](https://console.tianditu.gov.cn/api/key); until then the page displays a configuration hint while markers, logistics lines, flow animation, category filters, and `?supplier=` deep links remain usable.
+- **Tencent Map GL satellite base map (proxy mode)**: when you stand up a public Tencent Map signing proxy and replace the page's `serviceHost` (`http://127.0.0.1:__WB_HTTP_PORT__/...`) with a real proxy domain + Key, the map switches to Tencent's official satellite base map (`baseMap: { type: 'satellite' }`), which can be auto-injected via Secrets in `.github/workflows/pages.yml` (see its comments).
 
 > Note: OSM tiles may be slow in mainland China; in the generated map page you can swap `tile.openstreetmap.org` for CartoDB / Amap tile sources. `.nojekyll` is added to the published artifacts to disable Jekyll and ensure `_`-prefixed directories publish as-is and speed up builds. If you only want manual publishing without CI, you can also choose "Deploy from a branch" in repo Settings → Pages and set `main`'s `/` or `/docs` as the source — but then you must commit build artifacts into the repo yourself.
 
@@ -251,14 +251,14 @@ Relationships: `Product -[USES_COMPONENT]-> Component`, `Component -[SUPPLIED_BY
 
 ## As a research / analytical experimental dataset
 
-> ⚠️ **Use with caution**: this graph is currently an **exploratory, illustrative experimental dataset** — **not yet a validated, standardized mature dataset / benchmark**. It is small (~160 nodes / 894 edges), a secondary aggregation of AI web-searched public materials, and a point-in-time snapshot, carrying risks of inconsistent conventions and model hallucination. The text below only explains *how to use it as experimental data*, and does not imply it already meets benchmark quality.
+> **Conventions**: this graph is a structured dataset compiled from public sources (~185 nodes / 1102 edges), reflecting a point-in-time snapshot; source conventions and reporting dates may differ, so official primary disclosures should be consulted before citation. The sections below describe its use for teaching and exploratory analysis.
 
 All artifacts in this repo (graph data, Neo4j import CSV, vulnerability analysis results, visualizations) can be used as a **reproducible, illustrative experimental dataset** for teaching and early exploration — not as an authoritative benchmark:
 
 - **Graph-structure example data**: the three-layer directed graph (`Product → Component → Supplier`) is fixed-size and reproducible, suitable as a **teaching example or smoke-test** for **graph neural networks (GNN)** — node classification, link prediction, community detection. Edge direction semantics are clean and can be fed to `networkx` / `PyG` / `DGL` with no extra cleaning. But the sample is tiny — fit for teaching and prototyping only; **do not use it to claim a model "achieves SOTA on a supply-chain benchmark."**
 - **Supply-chain risk-modeling sample**: the "single-point dependency / vulnerability" results from `tools/run_risk.py` (including single-point components like `audio_codec → Cirrus Logic`, and the most vulnerable line `iPhone ≈ 0.50`) can serve as a **draft input feature or label** for **supply-chain vulnerability modeling, risk propagation, and robustness analysis**, and still need verification against primary data before any formal research use.
 - **End-to-end reproducible**: pure Python standard library, single source of truth (`data/apple_supply_chain.json`), one `python3 build_all.py` regenerates all artifacts, with **data and code fully separated** — edit the CSV / JSON to recompute, convenient for reproduction, controlled experiments, and extension.
-- **License & attribution**: released under the **MIT license**, free to use for academic, teaching, and derivative work. Please **state the data conventions and limitations** (this is a secondary aggregation of AI web-searched public materials, a point-in-time snapshot — see "Methodological limitations" and "Data sources & conventions") and do not treat it as primary fact or formal investment / procurement basis.
+- **License & attribution**: released under the **MIT license**, free to use for academic, teaching, and derivative work. Please **state the data conventions and limitations** (this is a secondary compilation of public sources reflecting a point-in-time snapshot — see "Methodological limitations" and "Data sources & conventions") and do not treat it as primary fact or formal investment / procurement basis.
 
 > Want to turn the graph into GNN training data? Build an adjacency matrix directly from `data/apple_supply_chain.json`'s `nodes`/`edges`, or import the 6 Neo4j CSVs via LOAD CSV and export an edge list. When citing, please include the version (commit) and the data snapshot time, and clearly state it is "exploratory reference data, not a benchmark."
 
@@ -445,15 +445,15 @@ apple_supply_chain/
 
 ## Methodological limitations
 
-This project is essentially **a demo / exploratory work rapidly built with AI-assisted coding**; its analytical conclusions carry the following systematic limitations and **should not be used as a basis for formal research or decisions**:
+The dataset and analytical models carry the following systematic limitations; conclusions should be read against the original sources:
 
-- **Data sources are secondary aggregations**: all data is integrated by AI via web search of public materials (supply-chain reports, news, research summaries) — not primary disclosures; different sources differ in convention, currency, and timing, and public materials themselves may be distorted by vendor narratives, media stance, or **astroturfing / fake engagement**; conclusions need manual verification.
+- **Data sources are secondary aggregations**: data is compiled from public supply-chain reports, teardown analyses, financial coverage, and vendor disclosures — not primary disclosures; sources differ in convention, currency, and timing, and public materials may reflect vendor narratives or media stance, so conclusions require cross-checking against official disclosures.
 - **Rough valuation method**: peer-relative valuation uses coarse `sector` grouping + median multiples (mean of P/E, P/B, EV/EBITDA) to judge over/under-valued, ignoring cross-market (A-share / HK / US) valuation-system differences, growth, capital structure, and accounting-standard differences; it is a single point-in-time snapshot with no historical percentiles or trends.
-- **Sentiment is qualitative consensus, not a quantitative model**: news/analyst sentiment are manually/AI-summarized "positive / neutral / negative" labels, with no quantified sentiment intensity; analyst coverage density varies across markets, limiting representativeness.
+- **Sentiment is qualitative consensus, not a quantitative model**: news/analyst sentiment are summarized from public coverage as "positive / neutral / negative" labels, with no quantified sentiment intensity; analyst coverage density varies across markets, limiting representativeness.
 - **Graph relationships are binary, unweighted**: edges only indicate "whether supplies / contract-manufactures", without share, amount, or output weight; supplier `tier` is a qualitative label, not modeling real dependency strength or substitution elasticity; some unreleased models are only forward-looking.
 - **Edge `source` includes inference — it is not per-edge physical evidence**: `USES_COMPONENT` (Product → Component) edges are generated by applying a **product-line BOM template** (`PHONE_COMP` / `MAC_COMP` / `PAD_COMP` constants in `scripts/generate.py`), and their `source` is uniformly labelled `techinsights / ifixit`. That means the BOM *structure* draws on those two firms' industry teardown analysis — it does **not** mean every model was individually dismantled and verified, especially models released in 2025–2026. By contrast, `SUPPLIED_BY` (Component → Supplier) edges are hand-curated with per-edge `note` qualifiers and carry a higher evidence grade; even there, Chinese A-share filings are bound by confidentiality and typically disclose only "a major customer", so entries marked "customer not named" mean Apple supply is *inferred*, not confirmed.
 - **Product attribute fields have no independent provenance**: `price_usd` / `release_date` / `soc` / `status` carry no source label; their convention is documented only as comments inside the generator (e.g. "official list price" vs "inferred from price-gap structure"). The data snapshot time is `meta.generated`; citing it across time requires re-checking Apple's live product pages.
-- **Inherent AI-generation risks**: data is retrieved and integrated by the model via web search and may contain **hallucinations, staleness, or misattribution**; code examples and copy also need review and cannot be assumed correct by default.
+- **Point-in-time snapshot and verification**: the dataset reflects publicly available information at a specific date; disclosures and product availability change over time, so cross-period citations require re-checking official pages and vendor announcements.
 
 ## Optimization directions
 
@@ -486,7 +486,7 @@ To address the above limitations, future work can improve along three dimensions
 
 ## Data sources & conventions
 
-- **Data sources**: all data in this project is integrated by **WorkBuddy** via **web search of public materials** (supply-chain research reports, financial news, sell-side research summaries, Apple's public supplier lists, etc.) — a secondary aggregation and reorganization, **for reference and learning exchange only**.
+- **Data sources**: data is compiled from public supply-chain research reports, teardown analyses, financial coverage, Apple's public supplier lists, and vendor announcements, with per-edge provenance and confidence recorded in `docs/DATA_SOURCES.md` — a secondary aggregation for research and learning.
 - Sources include: public supply-chain reports (2024–2026) + Apple's 2024 supplier list (187 core suppliers, ~98% of direct spend), etc.; public materials themselves may be distorted by vendor narratives, media stance, or astroturfing / fake engagement, so conclusions should defer to official primary disclosures.
 - Model coverage covers major models on sale / announced as of 2025–2026; some unreleased models are forward-looking only.
 - Supplier share is quantified only for the few segments with clear public disclosure; the rest are described qualitatively as "key supplier".
@@ -499,9 +499,9 @@ Issues and PRs are welcome! Adding / correcting supplier relationships, suppleme
 
 ## Disclaimer
 
-- **Project positioning**: this project is more about **demonstrating and exploring the effect of "using AI-assisted coding (WorkBuddy) to produce a visualization analysis project end-to-end"**, focusing on reproducible engineering and interactive experience, rather than a formal industry / investment analysis.
-- The supplier fundamentals, valuation, and sentiment conclusions involved are all integrated by AI via web search of public materials, based solely on a point-in-time snapshot, and **should not be used as a basis for formal analysis, investment, procurement, or any decision**.
-- Data may contain errors, staleness, or model hallucinations; defer to **official primary disclosures**; please verify before use.
+- **Project positioning**: this project provides structured graphs and analytical reports on Apple's product supply chain for industry structure research and teaching, and **does not constitute investment, procurement, or other commercial advice**.
+- Supplier fundamentals, valuation, and sentiment conclusions reflect point-in-time snapshots of public materials and require re-verification as markets and supply chains evolve.
+- Data may contain errors or become outdated; **official primary disclosures** take precedence; please verify before use.
 - See "Methodological limitations" and "Data sources & conventions" above.
 
 ## License

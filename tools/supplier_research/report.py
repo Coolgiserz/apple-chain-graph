@@ -16,7 +16,7 @@ def render_markdown(records, meta=None):
     meta = meta or {}
     lines = []
     lines.append("# 苹果供应商基本面与估值分析\n")
-    lines.append(f"> 生成时间：{meta.get('generated','')} ｜ 数据截至(as_of)：{meta.get('as_of','')}  ")
+    lines.append(f"> 数据截至(as_of)：{meta.get('as_of','')}  ")
     lines.append(f"> 方法：同业相对估值（当前倍数 vs 同业组中位，见 `valuation.py`）\n")
 
     # 概览表

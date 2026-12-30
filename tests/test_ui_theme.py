@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""暗色主题统一（方案 A：全站统一暗色 + 腾讯地图 style1 墨渊）测试设计文档。
+"""暗色主题统一（全站统一暗色 + 合规卫星影像底图）测试设计文档。
 
 背景
 ----
 ui-audit-report.md 主题债：index/table 已是暗色，dashboard 与 geo 页仍是浅色，
-跨页跳转时亮暗突变。方案评估后确认「统一暗色 + TMap style1 + Leaflet CartoDB
-dark_all」路线，暗色板对齐 index 现有令牌（bg #0c1020 / card #131a2e /
+跨页跳转时亮暗突变。方案评估后确认「统一暗色 + 腾讯地图卫星底图 + Leaflet 天地图影像」
+路线，暗色板对齐 index 现有令牌（bg #0c1020 / card #131a2e /
 ink #e8ecf4 / muted #9fb0d0 / line #2a3450 / soft #1b2340），为未来加亮色
 切换层（[data-theme="light"]）预留 CSS 变量化基础。
 
@@ -17,8 +17,8 @@ T2  dashboard 浅色特征值绝迹：--bg:#f5f7fa / --card:#ffffff / --soft:#ee
 T3  dashboard Chart.js 暗色适配：Chart.defaults.color 为暗色可读色；#f0f0f0
     网格与 '#eee' 网格绝迹；verdict 颜色映射 C 使用暗底亮色变体
     （#6ea0ff/#f87171/#4ade80/#fbbf24）；环形图 borderColor 不再是白色。
-T4  geo 页 TMap 初始化带 mapStyleId: 'style1'（墨渊深色官方样式）。
-T5  geo 页 Leaflet 兜底瓦片换 CartoDB dark_all；openstreetmap 瓦片 URL 绝迹。
+T4  geo 页 TMap 初始化带 baseMap: { type: 'satellite' }（官方卫星影像底图），不使用 mapStyleId。
+T5  geo 页 Leaflet 静态托管用天地图影像底图（tianditu.gov.cn + TIANDITU_KEY 占位符）；境外瓦片 URL 绝迹。
 T6  geo 页浅色特征绝迹：#f8fafc / #fffbeb / #fef2f2 / #fff7ed / #fde68a /
     rgba(255,255,255,0.96)（面板白底）/ rgba(255,255,255,0.92)（poi 白底）。
 T7  geo 页暗色特征存在：面板深底 rgba(19,26,46,0.96)、主文字 #e8ecf4、
@@ -138,17 +138,21 @@ class DashboardDarkTheme(unittest.TestCase):
 class GeoDarkTheme(unittest.TestCase):
     """T4–T8：geo 页地图样式 + 面板/控件暗色化。"""
 
-    def test_t4_tmap_style1(self):
+    def test_t4_tmap_satellite_basemap(self):
         s = _read(GEO)
-        self.assertIn("mapStyleId: 'style1'", s,
-                      "TMap 初始化应带 mapStyleId:'style1'（墨渊深色）")
+        self.assertIn("baseMap: {{ type: 'satellite' }}", s,
+                      "TMap 初始化应使用官方卫星底图")
+        self.assertNotIn("mapStyleId:", s,
+                         "卫星底图不应叠加自定义样式 ID")
 
-    def test_t5_leaflet_dark_tiles(self):
+    def test_t5_leaflet_tianditu_imagery(self):
         s = _read(GEO)
-        self.assertIn("basemaps.cartocdn.com/dark_all", s,
-                      "Leaflet 兜底瓦片应换 CartoDB dark_all")
-        self.assertNotIn("tile.openstreetmap.org", s,
-                         "OSM 标准瓦片 URL 应绝迹")
+        self.assertIn("tianditu.gov.cn", s,
+                      "Leaflet 静态底图应使用天地图影像服务")
+        self.assertIn("TIANDITU_KEY", s,
+                      "天地图 key 应保留显式占位符，不得内嵌密钥")
+        for bad in ("basemaps.cartocdn.com", "tile.openstreetmap.org"):
+            self.assertNotIn(bad, s, f"境外瓦片源 {bad} 应绝迹")
 
     def test_t6_light_traits_gone(self):
         # 排除 :root —— 令牌定义里合法地存着亮色（如 --warn-ink:#fde68a），
